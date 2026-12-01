@@ -1,7 +1,5 @@
 # Open problems in computational science
 
-**Rahil Banthia**
-
 I use teams of research agents and a GPU at home to work on open problems in quantum computing, physics, scheduling and engineering.
 
 ## Some of the experiments
@@ -40,3 +38,5 @@ I use teams of research agents and a GPU at home to work on open problems in qua
 | Signal recovery | We proved that Fourier magnitudes locate up to 12 sign flips in a particular 599-entry sequence, up to its inherent symmetry. A related search ruled out one family of constructions for the open Hadamard matrix of order 2,396. [Decoder](paley-recovery/) · [Matrix search](hadamard-2396/) |
 | Fast transforms | We built an eight-point Walsh–Hadamard transform with 21 adders in five layers. On the FPGA toolchain we tested, Alman and Rao’s published circuit used fewer cells and had a higher estimated clock speed. [Circuit and hardware comparison](walsh-hadamard/) |
 | Optical glass data | We traced ultraviolet reflectance readings above 100% to eight ISUZU filter-glass workbooks and proposed adding notes on the 32 affected wavelengths. [Source comparison and proposed correction](https://github.com/polyanskiy/refractiveindex.info-database/pull/88) |
+
+<sub>© 2026 Rahil Banthia</sub>
