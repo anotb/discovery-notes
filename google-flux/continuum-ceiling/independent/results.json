@@ -1,0 +1,201 @@
+{
+  "references": [
+    {
+      "scale": 1000000000000000,
+      "graph_event_count": 27,
+      "symmetric_dimension": 24,
+      "angle": "exact_notebook_minimum",
+      "projected_eigenvalues": 24,
+      "ground_fidelity_squared": [
+        999952174669823,
+        999952174669824
+      ],
+      "ground_event_probability": [
+        7758676987,
+        7758676988
+      ],
+      "coordinate_all_time_upper": 25241621849,
+      "center_all_time_upper": 22640446263,
+      "center_t2.7": [
+        11378854092,
+        11378854093
+      ],
+      "center_digital_t2.7": [
+        14382035167590,
+        14382035167591
+      ],
+      "center_field_first_digital_t2.7": [
+        10897191642656,
+        10897191642657
+      ],
+      "angle_ranges": [
+        {
+          "radius": "1e-05",
+          "continuous_upper": 22757147830,
+          "digital_lower": 14379097763999,
+          "field_first_digital_lower": 10894634779753,
+          "integer_ratio_lower": 631,
+          "field_first_integer_ratio_lower": 478
+        },
+        {
+          "radius": "0.0005",
+          "continuous_upper": 28843024611,
+          "digital_lower": 14235532488035,
+          "field_first_digital_lower": 10769715997511,
+          "integer_ratio_lower": 493,
+          "field_first_integer_ratio_lower": 373
+        }
+      ],
+      "sharp": {
+        "scale": 1000000000000000000000000,
+        "supremum": [
+          22352370406610835819,
+          22352370406610835820
+        ],
+        "digital_to_supremum_ratio": [
+          643423265898317885228378809,
+          643423265898317885228378810
+        ],
+        "theta": [
+          178682028919132907947079,
+          178682028919132907947080
+        ],
+        "signs_in_increasing_energy_order": [
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "irreducible_mod": 53,
+        "degree_1_and_23_mod": 521
+      }
+    },
+    {
+      "scale": 1000000000000000,
+      "graph_event_count": 27,
+      "symmetric_dimension": 24,
+      "angle": "0.17868203",
+      "projected_eigenvalues": 24,
+      "ground_fidelity_squared": [
+        999952174670408,
+        999952174670409
+      ],
+      "ground_event_probability": [
+        7758676987,
+        7758676988
+      ],
+      "coordinate_all_time_upper": 25241621840,
+      "center_all_time_upper": 22640446225,
+      "center_t2.7": [
+        11378854274,
+        11378854275
+      ],
+      "center_digital_t2.7": [
+        14382035187298,
+        14382035187299
+      ],
+      "center_field_first_digital_t2.7": [
+        10897191643420,
+        10897191643421
+      ],
+      "angle_ranges": [
+        {
+          "radius": "1e-05",
+          "continuous_upper": 22757147792,
+          "digital_lower": 14379097783705,
+          "field_first_digital_lower": 10894634780517,
+          "integer_ratio_lower": 631,
+          "field_first_integer_ratio_lower": 478
+        },
+        {
+          "radius": "0.0005",
+          "continuous_upper": 28843024567,
+          "digital_lower": 14235532507643,
+          "field_first_digital_lower": 10769715998270,
+          "integer_ratio_lower": 493,
+          "field_first_integer_ratio_lower": 373
+        }
+      ]
+    },
+    {
+      "scale": 1000000000000000,
+      "graph_event_count": 27,
+      "symmetric_dimension": 24,
+      "angle": "0.17832413",
+      "projected_eigenvalues": 24,
+      "ground_fidelity_squared": [
+        999951790105589,
+        999951790105590
+      ],
+      "ground_event_probability": [
+        7758676987,
+        7758676988
+      ],
+      "coordinate_all_time_upper": 25244152758,
+      "center_all_time_upper": 22653043011,
+      "center_t2.7": [
+        11319949355,
+        11319949356
+      ],
+      "center_digital_t2.7": [
+        14375509984951,
+        14375509984952
+      ],
+      "center_field_first_digital_t2.7": [
+        10896941187230,
+        10896941187231
+      ],
+      "angle_ranges": [
+        {
+          "radius": "1e-05",
+          "continuous_upper": 22769776997,
+          "digital_lower": 14372573247825,
+          "field_first_digital_lower": 10894384353712,
+          "integer_ratio_lower": 631,
+          "field_first_integer_ratio_lower": 478
+        },
+        {
+          "radius": "0.0005",
+          "continuous_upper": 28857242314,
+          "digital_lower": 14229040628650,
+          "field_first_digital_lower": 10769467011320,
+          "integer_ratio_lower": 493,
+          "field_first_integer_ratio_lower": 373
+        }
+      ]
+    }
+  ],
+  "continuous_angle_interval": {
+    "range": [
+      "0.178310",
+      "0.178710"
+    ],
+    "equal_cells": 20,
+    "scale": 1000000000000000,
+    "continuous_upper": 22769920132,
+    "digital_lower": 14372497965897,
+    "field_first_digital_lower": 10894381494848,
+    "integer_ratio_lower": 631,
+    "field_first_integer_ratio_lower": 478
+  }
+}

@@ -6,6 +6,8 @@ At the final time and strongest matter–gauge coupling, **20.51%** of accepted 
 
 ## What went into the count
 
+A separate calculation isolates the effect of the digital time steps in the zero-coupling, no-string preparation. Nine ideal circuit steps give **1.4382%** connectivity. The largest probability the continuous Hamiltonian can approach, even given arbitrarily long evolution, is **0.00223524%**. Both numbers are for the noiseless model. [Exact ceiling, circuit calculation and figure](continuum-ceiling/)
+
 The internal grid has 12 vertices and 17 measured links. Two fixed exterior links attach at physical vertex labels 2 and 32. The prepared route uses links 7, 13, 19, 23 and 27. For each measured link configuration we tested whether a path of occupied links joins the attachment vertices. A shot with two possible routes counts once. We applied the authors’ selection requiring all 18 Trotter ancillas to read zero and weighted the 30 randomized compilations equally. We kept every charge sector. [Qubit map and published-observable checks](geometry/) · [Analysis choices](analysis-plan.md)
 
 | Fig. 5b/c final time, $t=2.7$ | Prepared string, any route | Prepared string, original route | No-string preparation, any route |

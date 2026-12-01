@@ -2,6 +2,8 @@
 
 Research notes from experiments I run with Codex. Each folder has the data sources and the code to check the result.
 
+**A quantum circuit can overshoot the physics it simulates.** For one path in the vacuum model of Cochran et al., nine ideal steps give a probability of 1.4382%. Continuous evolution of the same starting state can approach at most 0.00223524%, however long it runs. [Figure and checkable proof](google-flux/continuum-ceiling/)
+
 **A path through Google's hardware snapshots.** At the strongest coupling and final time in a published string-breaking experiment, 20.51% of accepted snapshots had a continuous route between the two attachment sites. Only 1.68% retained the five original links. A matched preparation without an inserted string gave 7.36% connectivity. [Measurements, controls and replay](google-flux/)
 
 **First on QArena's BB90 board, December 1, 2026.** QArena's verifier accepted our gate schedule with 16,586 minimum-weight fault sets, down from 16,605 on the published baseline. Both schedules have circuit distance nine and use the same seven gate layers. [Official verdict](https://qarena.ai/b/bbdcirc/s/9) · [1.3 KB schedule and replay](quantum-memory/six-cycle/)

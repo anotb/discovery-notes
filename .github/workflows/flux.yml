@@ -62,3 +62,11 @@ jobs:
           python graph-certified/replay.py --quick
           python graph-certified/replay.py --archived --strong
           python period/signs.py
+      - name: Certify the all-time vacuum ceiling and the first compatible step count
+        working-directory: google-flux/continuum-ceiling
+        run: |
+          python certify.py
+          python steps.py
+          python check_ground/ground.py
+          python algebra/check.py
+          python independent/check.py

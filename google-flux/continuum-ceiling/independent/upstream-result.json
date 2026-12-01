@@ -1,0 +1,9 @@
+{
+  "commit": "e9f8b5aea594e4f32889696a7907bbde7bb6bf71",
+  "theta": 0.17868204577805244,
+  "qubits": 19,
+  "steps": 9,
+  "connected_probability": 0.01438203547499398,
+  "parity_leakage_above_threshold": 0.0,
+  "accepted_masks_above_threshold": 27
+}
