@@ -28,6 +28,8 @@ jobs:
         run: python3 hospital-scheduling/m28-589/verify.py --official
       - name: Verify six added admissions against the posted i19 and m29 schedules
         run: python3 hospital-scheduling/insertions/replay.py --validator hospital-scheduling/.replay/validator/IHTP_Validator --cache /tmp/ihtp-cache --output /tmp/ihtp-rebuilt
+      - name: Check limits on additional stays under fixed patient placements
+        run: python3 hospital-scheduling/admission-ceilings/verify.py --validator hospital-scheduling/.replay/validator/IHTP_Validator --cache /tmp/ihtp-cache --output /tmp/ihtp-capacity
       - name: Recover edited Paley signals from their cyclic autocorrelations
         run: |
           python3 paley-recovery/check.py

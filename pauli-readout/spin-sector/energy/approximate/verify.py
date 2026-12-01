@@ -145,7 +145,8 @@ def main():
             if bound > lower:
                 lower,witness = bound,(orbit,signs)
     info_limit = indistinguishable(recipe["settings"],target,scale)
-    assert lower == upper == info_limit == Fraction(17291508622189889,12500000000000000000)
+    pure = runpy.run_path(str(HERE/"pure.py"))["compare"](recipe["settings"],target,scale)
+    assert lower == upper == info_limit == pure == Fraction(17291508622189889,12500000000000000000)
     print("All 50,625 complex matrix entries agree between scoring constructions.")
     print("Worst-case absolute bias for the frozen estimator, in hartree")
     print("exact lower",lower,"exact upper",upper)

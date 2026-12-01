@@ -33,10 +33,10 @@ jobs:
       - run: python ../six-orbital/all-fillings/independent/verify.py
       - run: python ../six-orbital/full-rdm/verify.py
       - run: python ../six-orbital/full-rdm/independent/verify.py
-      - run: python ../six-orbital/all-fillings/verify.py
-      - run: python ../six-orbital/all-fillings/independent/verify.py
+      - run: python energy/approximate/verify.py
       - run: python energy/variance-design/geometries/verify.py
       - run: python energy/variance-design/geometries/verify.py --extension
+      - run: python energy/variance-design/geometries/shot-allocation/check.py
       - run: python energy/lower-bound/verify.py
       - run: python energy/optimal-lower/verify.py
       - run: python energy/optimal-lower/independent/verify.py
