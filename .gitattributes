@@ -3,3 +3,4 @@
 *.png binary
 *.gif binary
 ieee57/pglib_opf_case57_ieee__api.m -text -whitespace
+grid-bounds/*/*.m -text -whitespace
