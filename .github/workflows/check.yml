@@ -28,6 +28,8 @@ jobs:
         run: |
           python3 paley-recovery/check.py
           python3 paley-recovery/even-character/check.py
+      - name: Verify reflection-symmetric exclusions and the order-28 and order-44 controls
+        run: python3 hadamard-2396/symmetric-pairs/check.py
 
   quantum:
     runs-on: ubuntu-24.04

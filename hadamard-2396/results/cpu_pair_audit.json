@@ -1,0 +1,6 @@
+{
+  "pair_types": 52,
+  "tested_relative_pairs": 63939356,
+  "admissible_relative_pairs": 0,
+  "all_cuda_counts_match": true
+}

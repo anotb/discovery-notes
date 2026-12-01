@@ -1,0 +1,51 @@
+{
+  "coverage_complete": true,
+  "shards": 11981,
+  "shard_digest": "3f83e835bd7c6d803efc1017baed3f950b65d2f828f170d4aaa0a4b49e788ae4",
+  "classification_sha256": "9f6184a0089ec7d9c49b5f7644874d1622a424edba4c579d6eb6edcb65d2737f",
+  "counts": {
+    "models": 215281801,
+    "completed_words": 584373048,
+    "row_sum_rejected": 372638165,
+    "certified_paley_rejections": 211734134
+  },
+  "raw_quintic_survivors": 749,
+  "distinct_quintic_surviving_models": 301,
+  "observed_abs_sum_counts": {
+    "3": 749
+  },
+  "analytic_coverage": {
+    "all_monic_sign_fillings": 209322039944214,
+    "depressed_sign_fillings": 349452487386,
+    "nontrivial_order_two_stabilizer_models": 1200,
+    "their_total_sign_fillings": 8676,
+    "normalized_sign_fillings": 584373048
+  },
+  "normalized_linear_parity_kernel_models": 602,
+  "all_sums_among_those_models": {
+    "1": 2104,
+    "3": 749,
+    "5": 149
+  },
+  "predicted_raw_linear_kernel_survivors_full": 749,
+  "predicted_in_current_coverage": 749,
+  "unexpected_survivors": 0,
+  "missing_predicted_survivors": 0,
+  "lower_degree_inputs": {
+    "cubic": {
+      "normalized_models": 602,
+      "signed_words": 1606,
+      "general_individual_survivors": 6,
+      "fixed_paley_partner_words": 1
+    },
+    "quartic": {
+      "normalized_models": 360002,
+      "signed_words": 974802,
+      "general_individual_survivors": 2577,
+      "fixed_paley_partner_words": 0
+    }
+  },
+  "unique_predicted_autocorrelation_types": 150,
+  "final_relative_companion_pairs": 0,
+  "arbitrary_fourth_row_squared_sum_required": 2377
+}

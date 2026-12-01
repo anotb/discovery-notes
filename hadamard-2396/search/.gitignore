@@ -1,0 +1,9 @@
+/runs/
+/job/
+/__pycache__/
+/control_paley.json
+/final_audit.json
+/final_join.json
+/cpu_pair_audit.json
+/cpu_spectral_audit.json
+/replay.tsv.gz

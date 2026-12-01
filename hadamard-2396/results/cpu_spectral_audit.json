@@ -1,0 +1,11 @@
+{
+  "seed": 20261201,
+  "normalized_models": 7800,
+  "counts": {
+    "rows": 27596,
+    "wrong_row_sum": 18605,
+    "integer_quadratic_form_rejections": 8989,
+    "predicted_linear_kernel_survivors": 2
+  },
+  "unanticipated_rows_without_positive_witness": []
+}
