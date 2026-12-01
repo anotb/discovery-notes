@@ -48,6 +48,8 @@ We also sent the same mass-plus-anisotropic-diffusion UFL form through FFCx 0.11
 
 Felippa also tabulated five- and six-point pyramid formulas. His published six-point formula gives 0.0987428571 for the normalized moment $E[u^2v^2]$, whose exact value is $1/9$. Chen, Křížek and Liu’s six-point cubic formula targets ordinary Cartesian polynomials. The optimality result above is for the rational finite-element matrix pair. We have not established historical priority for this rule. [Felippa’s paper](https://doi.org/10.1108/02644400410554362) · [Archived Felippa coordinates and weights](https://people.math.sc.edu/Burkardt/datasets/quadrature_rules_pyramid/quadrature_rules_pyramid.html) · [Chen, Křížek and Liu](https://doi.org/10.4208/aamm.12-m12110)
 
+The public Linux run repeated the symbolic moments, all three Basix matrix comparisons and both compiled kernels. Its median paired kernel time fell by 24.3%. The proposed Basix demo includes the varying-conductivity example. [Linux run and timings](https://github.com/anotb/discovery-notes/actions/runs/46696646330) · [FEniCS Basix PR #1141](https://github.com/FEniCS/basix/pull/1141)
+
 ```sh
 uv run --with sympy python exact.py
 uv run --python 3.12 --with fenics-basix==0.11.0 python basix_check.py
