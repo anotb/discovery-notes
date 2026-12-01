@@ -11,7 +11,7 @@ A second implementation builds the circuits from the gate schedules and counts t
 
 In the paper's physical noise model the leading probability of an undetected logical error falls 23.09% in X memory and rises 12.16% in Z memory. Giving the two experiments equal weight yields a 14.49% decrease as the physical error rate approaches zero. [Exact weights, assumptions and replay](noise/)
 
-At 03:20 UTC on December 1, 2026, three accepted QArena entries tied at 16,605. We submitted this file as `anot` at 03:28 UTC. QArena assigned it submission #9. A clean GitHub runner reproduced both counts. The distance-10 question remains open. These counts describe distinct sets of merged detector-and-logical fault columns. A physical error probability would require a noise distribution and decoder. [Official submission and live verdict](https://qarena.ai/b/bbdcirc/s/9) · [GitHub replay](https://github.com/anotb/discovery-notes/actions/runs/46568315680) · [Leaderboard](https://qarena.ai/b/bbdcirc/leaderboard?i=bb90-d7)
+At 04:29 UTC on December 1, 2026, QArena accepted submission #9 by `anot` and ranked it first. All three previous entries had tied at 16,605. QArena excluded every weight from one through eight and independently counted all 16,586 minimum fault sets. A clean GitHub runner reproduced both counts. The distance-10 question remains open. These counts describe distinct sets of merged detector-and-logical fault columns. A physical error probability requires a noise distribution and decoder. [Official verdict](https://qarena.ai/b/bbdcirc/s/9) · [GitHub replay](https://github.com/anotb/discovery-notes/actions/runs/46568315680) · [Leaderboard](https://qarena.ai/b/bbdcirc/leaderboard?i=bb90-d7)
 
 ## Construction
 
