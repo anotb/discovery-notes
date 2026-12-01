@@ -1,0 +1,79 @@
+{
+  "approximate_fourier_terms": 1000,
+  "designs": {
+    "parent": {
+      "dimensions": {
+        "width_pixels": 10,
+        "spacing_pixels": 10,
+        "thickness_um": 0.4000000059604645,
+        "spacer_um": 2.2694694995880127
+      },
+      "benchmark": {
+        "wavelengths_um": [
+          0.433,
+          0.467,
+          0.533,
+          0.567,
+          0.633,
+          0.667
+        ],
+        "blue_green_red": [
+          0.5701717697321329,
+          0.5331175361444304,
+          0.5104963090831349
+        ],
+        "worst_color": 0.5104963090831349
+      },
+      "held_out_midpoints": {
+        "wavelengths_um": [
+          0.45,
+          0.55,
+          0.65
+        ],
+        "blue_green_red": [
+          0.5664965574712508,
+          0.5162227628867566,
+          0.4974517327268233
+        ],
+        "worst_color": 0.4974517327268233
+      }
+    },
+    "candidate": {
+      "dimensions": {
+        "width_pixels": 10,
+        "spacing_pixels": 10,
+        "thickness_um": 0.4000000059604645,
+        "spacer_um": 2.34
+      },
+      "benchmark": {
+        "wavelengths_um": [
+          0.433,
+          0.467,
+          0.533,
+          0.567,
+          0.633,
+          0.667
+        ],
+        "blue_green_red": [
+          0.5691000918623865,
+          0.5244361365353294,
+          0.5246978886160407
+        ],
+        "worst_color": 0.5244361365353294
+      },
+      "held_out_midpoints": {
+        "wavelengths_um": [
+          0.45,
+          0.55,
+          0.65
+        ],
+        "blue_green_red": [
+          0.566518706241227,
+          0.5269758214175109,
+          0.5138720173964294
+        ],
+        "worst_color": 0.5138720173964294
+      }
+    }
+  }
+}

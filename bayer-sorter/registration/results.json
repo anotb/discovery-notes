@@ -1,0 +1,56 @@
+{
+  "nominal": {
+    "parent": 0.5104963056075583,
+    "candidate": 0.524470668324469
+  },
+  "scenarios": [
+    {
+      "parent": {
+        "worst": 0.49422011657085685,
+        "mean": 0.509092112045248,
+        "worst_offset_nm": [
+          -20,
+          -20,
+          -50
+        ]
+      },
+      "candidate": {
+        "worst": 0.5116620669095338,
+        "mean": 0.5187293838862043,
+        "worst_offset_nm": [
+          -20,
+          -20,
+          50
+        ]
+      },
+      "scenario": "20nm",
+      "paired_wins": 51,
+      "smallest_advantage": -0.006118371017655333,
+      "largest_advantage": 0.024901325337801983
+    },
+    {
+      "parent": {
+        "worst": 0.47966963504288784,
+        "mean": 0.5058689787720315,
+        "worst_offset_nm": [
+          -50,
+          -50,
+          -50
+        ]
+      },
+      "candidate": {
+        "worst": 0.5074498773815087,
+        "mean": 0.5163227855185373,
+        "worst_offset_nm": [
+          -50,
+          50,
+          50
+        ]
+      },
+      "scenario": "50nm",
+      "paired_wins": 55,
+      "smallest_advantage": -0.006959819769998488,
+      "largest_advantage": 0.033904177733354524
+    }
+  ]
+}
