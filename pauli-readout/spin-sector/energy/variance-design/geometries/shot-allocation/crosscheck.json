@@ -1,0 +1,6 @@
+{
+  "bonds": 42,
+  "max_abs_per_setting_variance_discrepancy": 2.42861286636753e-17,
+  "max_rel_continuous_variance_discrepancy": 2.9753977059954195e-14,
+  "integer_allocation_inequalities_checked": 84
+}

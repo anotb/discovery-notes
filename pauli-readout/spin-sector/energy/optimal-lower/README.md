@@ -2,6 +2,8 @@
 
 For the archived 12-mode Jordan–Wigner lithium hydride Hamiltonian in its original orbital order, **eleven local Pauli measurement settings are necessary and sufficient** to recover its energy for every state with two spin-up and two spin-down electrons. Each setting may assign any real number to each of its 4,096 joint outcomes. The eleven-setting construction reproduces all 50,625 complex entries of the Hamiltonian on this 225-dimensional sector. The lower certificate rules out all ten-setting choices for the actual archived coefficients. [Hamiltonian source](https://arxiv.org/abs/1701.08213) · [Winning outcome scores](../scores-11.json) · [Lower certificate](certificate.zip)
 
+Ten settings can still give a uniformly accurate approximation. For one specific set of ten, the best possible worst-case error is exactly 1.38332068977519112 millihartree. Two states produce identical measurement probabilities and attain opposite errors. [Approximate scores and indistinguishable states](../approximate/)
+
 ## Replay both bounds
 
 From this directory, run with Python 3.10 or later and NumPy:

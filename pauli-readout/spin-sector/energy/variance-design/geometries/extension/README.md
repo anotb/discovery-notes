@@ -17,3 +17,5 @@ The extension was specified after the five initial results. It uses every other 
 Across the extension, the maximum full-sector operator entry discrepancy was **2.39 × 10⁻¹³ Ha**. An independent calculation diagonalized the 37 native-coordinate Hamiltonians and obtained the same Born variances from product-basis amplitudes. Its maximum relative variance discrepancy in the recorded run was below **2.65 × 10⁻¹⁴**. [Numerical results](results.json) · [Independent checks](native-check.json)
 
 To replay the extension, run `python ../verify.py --extension` here with Python, NumPy, SciPy and Clarabel. To reproduce the original Hamiltonian comparison or refit one score table, run `python ../check_source.py 1.57 lithium-hydride.h5 --extension` or `python ../refit.py 1.57 32 --extension`. The source comparison requires `h5py`. The sources, measurement assumptions and data license are documented with the five-case comparison. [Methods and attribution](../README.md)
+
+Optimizing the shot counts on both frozen estimators gives a variance reduction of 47.03% to 61.26% across the same 42 geometries. [Optimal shot allocation and the Hartree–Fock control](../shot-allocation/)
