@@ -19,6 +19,8 @@ The table compares all ten circuits with Bert Dobbelaere's archive on November 2
 
 Size and parallel depth answer different questions. For 58 inputs, saving one layer costs two extra comparisons. For 60, the new circuit saves a layer and a comparison. Global minimum size and depth remain open for these constructions.
 
+On a Ryzen 9950X3D, the 88-comparison image filter and its 89-comparison parent took essentially the same time on two 8-bit grayscale images. In a separate AVX2 test on uniformly sampled 32-bit windows, the new 50-, 52-, 54- and 56-input networks used about 12–13% less time than their lowest-depth references. For all six even sizes, the archive's smallest comparator count gave faster code on that workload. [Benchmark data, implementation and hardware](cpu/) · [Submitted networks](https://github.com/bertdobbelaere/SorterHunter/pull/19)
+
 Each JSON gives zero-based wire pairs in execution order. A comparator puts its smaller input on the lower-numbered wire. An odd-sized circuit returns the median on the center wire. An even-sized circuit returns the two central values in either order on the two center wires. An application can average those values when it needs a scalar median.
 
 ## Verification

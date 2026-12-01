@@ -1,0 +1,661 @@
+{
+  "upstream_commit": "9f1aaca09e9f95630b825372d7b6cd3ec30c31ee",
+  "networks": [
+    {
+      "entry": "new/Median_25_88_13.json",
+      "N": 25,
+      "L": 88,
+      "D": 13,
+      "sha256": "22593eeba88ef5f4dcfdb1864b5d049c92cd5b9237360155f6cc0cf37b6a42e8",
+      "source": "../image-filter/Median_25_88_13.json"
+    },
+    {
+      "entry": "archive/Median_25_85_16.json",
+      "N": 25,
+      "L": 85,
+      "D": 16,
+      "sha256": "ae09a103454d14d94eae5605ce67fcee359807b716c6bc450c2b2e7392576458",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_25_85_16.json"
+    },
+    {
+      "entry": "archive/Median_25_86_15.json",
+      "N": 25,
+      "L": 86,
+      "D": 15,
+      "sha256": "4b3a941bf4391381e370ecb9272dafedc4dc406feab3d58b920de9fda0ec0d75",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_25_86_15.json"
+    },
+    {
+      "entry": "archive/Median_25_87_14.json",
+      "N": 25,
+      "L": 87,
+      "D": 14,
+      "sha256": "a5d7b33a2f0c19094f94b0edeec1c8a2958a6cc8bc9e0798aefb8801fb6db3df",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_25_87_14.json"
+    },
+    {
+      "entry": "archive/Median_25_89_13.json",
+      "N": 25,
+      "L": 89,
+      "D": 13,
+      "sha256": "81c519ec5aa35d4022b3ac8afd95d4f0925baa183e9d9b2a0dd2194421944c0c",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_25_89_13.json"
+    },
+    {
+      "entry": "archive/Median_25_93_13.json",
+      "N": 25,
+      "L": 93,
+      "D": 13,
+      "sha256": "bccd33f9281eb5cc5ba719e1553870f955d671a0b220345f1c2fceb3c45f7515",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_25_93_13.json"
+    },
+    {
+      "entry": "archive/Median_25_94_13.json",
+      "N": 25,
+      "L": 94,
+      "D": 13,
+      "sha256": "b5e256ee851b4ab576a30fc0016e646b8332ece59b7188709a63d97c7c4c2d8a",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_25_94_13.json"
+    },
+    {
+      "entry": "archive/Median_25_97_13.json",
+      "N": 25,
+      "L": 97,
+      "D": 13,
+      "sha256": "0ce92ee1c1ee466ed2bb223135734fef9d0541467f6d8f7da25a6a200ef495b0",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_25_97_13.json"
+    },
+    {
+      "entry": "new/Median_50_258_18.json",
+      "N": 50,
+      "L": 258,
+      "D": 18,
+      "sha256": "b1a1ede10052496fac90b22ba16f2e8c2a3acf0d35a5716fbf2296815c7d26af",
+      "source": "../networks/Median_50_258_18.json"
+    },
+    {
+      "entry": "archive/Median_50_245_23.json",
+      "N": 50,
+      "L": 245,
+      "D": 23,
+      "sha256": "3783abc137bcb55d342a95eed136d2fb46926c04618b469bbef1cb632ff65650",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_245_23.json"
+    },
+    {
+      "entry": "archive/Median_50_245_27.json",
+      "N": 50,
+      "L": 245,
+      "D": 27,
+      "sha256": "9101138c379041c3acfa698a5f796517e4e043b8facf190fa897b6d68ec92c92",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_245_27.json"
+    },
+    {
+      "entry": "archive/Median_50_246_21.json",
+      "N": 50,
+      "L": 246,
+      "D": 21,
+      "sha256": "33ea80e0101fc145a9aa13c75718f729dfd087645cd13143cce13a256a9551ed",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_246_21.json"
+    },
+    {
+      "entry": "archive/Median_50_246_22.json",
+      "N": 50,
+      "L": 246,
+      "D": 22,
+      "sha256": "bc7bdf0f4c2feb1501c3b0e857c91028958a76905400fd0612ad5bf156a124c7",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_246_22.json"
+    },
+    {
+      "entry": "archive/Median_50_246_23.json",
+      "N": 50,
+      "L": 246,
+      "D": 23,
+      "sha256": "7caf6c83b4d1de8b712e4178a88c6a548e862298b289d037c4bb322139f40437",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_246_23.json"
+    },
+    {
+      "entry": "archive/Median_50_247_21.json",
+      "N": 50,
+      "L": 247,
+      "D": 21,
+      "sha256": "b5b4d12b590c3a51d36ed2d91ddf17f16702bcc90905f3b4b8c0657ac0f4b156",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_247_21.json"
+    },
+    {
+      "entry": "archive/Median_50_248_22.json",
+      "N": 50,
+      "L": 248,
+      "D": 22,
+      "sha256": "03bd478c16a6403da666f1bd8e392f7d895f78fec1e2167785f684d44478c43d",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_248_22.json"
+    },
+    {
+      "entry": "archive/Median_50_249_20.json",
+      "N": 50,
+      "L": 249,
+      "D": 20,
+      "sha256": "4e00756700c102050ac71d1e5a3e20b09275fc703f6b66fe5297176b9fff6bc7",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_249_20.json"
+    },
+    {
+      "entry": "archive/Median_50_254_19.json",
+      "N": 50,
+      "L": 254,
+      "D": 19,
+      "sha256": "0ba31cb496c83a38fc78efbff4d8cbff41166bfc0eaf73ece88d2c236498a1c4",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_254_19.json"
+    },
+    {
+      "entry": "archive/Median_50_256_20.json",
+      "N": 50,
+      "L": 256,
+      "D": 20,
+      "sha256": "801e0b85201ce69fa244a21caf8d0f74806c6991446530081ea0ec494a5edce1",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_256_20.json"
+    },
+    {
+      "entry": "archive/Median_50_272_18.json",
+      "N": 50,
+      "L": 272,
+      "D": 18,
+      "sha256": "59634a35b120618c25da80fb7f83078fe84ff2daa52dd006e275127d92db9b51",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_272_18.json"
+    },
+    {
+      "entry": "archive/Median_50_272_19.json",
+      "N": 50,
+      "L": 272,
+      "D": 19,
+      "sha256": "b03b3e0d0ccb765b2849644d0483a0421c14ff70049a4d7ca2e24308f5792b5d",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_272_19.json"
+    },
+    {
+      "entry": "archive/Median_50_274_18.json",
+      "N": 50,
+      "L": 274,
+      "D": 18,
+      "sha256": "377994ad30b6014bda860316dd0dd073e5833c1064dfbdb809f74d4af2b172e7",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_274_18.json"
+    },
+    {
+      "entry": "archive/Median_50_275_18.json",
+      "N": 50,
+      "L": 275,
+      "D": 18,
+      "sha256": "a9a6175679bfe71f29e4cd7633763356b71657a85d93308ac97b6804204dce4f",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_275_18.json"
+    },
+    {
+      "entry": "archive/Median_50_278_18.json",
+      "N": 50,
+      "L": 278,
+      "D": 18,
+      "sha256": "01d633f1cf93e104cbac888be651ec7ce83c8b2ccd3fd6ce9d9e8c49e5faed44",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_278_18.json"
+    },
+    {
+      "entry": "archive/Median_50_280_18.json",
+      "N": 50,
+      "L": 280,
+      "D": 18,
+      "sha256": "c45b7d6ae072d0220ce4850a715088d50ee004788a8561054239b0eba7f1fc3d",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_50_280_18.json"
+    },
+    {
+      "entry": "new/Median_52_268_18.json",
+      "N": 52,
+      "L": 268,
+      "D": 18,
+      "sha256": "0b64a9e07272220b721efc98487759dd3d6b9fb3cc555dee22b24729afa81d6b",
+      "source": "../networks/Median_52_268_18.json"
+    },
+    {
+      "entry": "archive/Median_52_255_23.json",
+      "N": 52,
+      "L": 255,
+      "D": 23,
+      "sha256": "1180ba6743dc565a76e87c877cfe84bb84bb74ef0a8914c6accf5435730c4e93",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_255_23.json"
+    },
+    {
+      "entry": "archive/Median_52_255_27.json",
+      "N": 52,
+      "L": 255,
+      "D": 27,
+      "sha256": "919d066aef8a1b519e3297ff4cd8b664f64bd3f56e25963372f1014ab8215140",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_255_27.json"
+    },
+    {
+      "entry": "archive/Median_52_256_22.json",
+      "N": 52,
+      "L": 256,
+      "D": 22,
+      "sha256": "f697ff7df8227f2009919b880baab7383d0052a292c8b07be867508a448a0ffd",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_256_22.json"
+    },
+    {
+      "entry": "archive/Median_52_256_23.json",
+      "N": 52,
+      "L": 256,
+      "D": 23,
+      "sha256": "ede3f1ea7abeadbaabb6385948aeb44814c8e13ad77b51e69a54a5b06dfc457e",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_256_23.json"
+    },
+    {
+      "entry": "archive/Median_52_257_21.json",
+      "N": 52,
+      "L": 257,
+      "D": 21,
+      "sha256": "0f631b6153c9417fd0ae13b10135aee475966c5cca6d89d718e78796c5ce41dc",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_257_21.json"
+    },
+    {
+      "entry": "archive/Median_52_258_22.json",
+      "N": 52,
+      "L": 258,
+      "D": 22,
+      "sha256": "66e8bedfe04024a7a5e9b2512216a963f1dea25ee738dfe46fff2dfa4b29a738",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_258_22.json"
+    },
+    {
+      "entry": "archive/Median_52_259_20.json",
+      "N": 52,
+      "L": 259,
+      "D": 20,
+      "sha256": "7c2b16439be80ba5c2669407e0bb55be45fc5594c7e81e122bc5138d469f0f20",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_259_20.json"
+    },
+    {
+      "entry": "archive/Median_52_268_19.json",
+      "N": 52,
+      "L": 268,
+      "D": 19,
+      "sha256": "d28be48929e315d7a417d4b806808ae04849480e2656b3450747c5f1ff73e90c",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_268_19.json"
+    },
+    {
+      "entry": "archive/Median_52_268_20.json",
+      "N": 52,
+      "L": 268,
+      "D": 20,
+      "sha256": "6a06560db9a7e3501d725a381766fa2b770427c6472628f0e0d7cf91bb427522",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_268_20.json"
+    },
+    {
+      "entry": "archive/Median_52_274_19.json",
+      "N": 52,
+      "L": 274,
+      "D": 19,
+      "sha256": "70cf5986ca7ddfcf32499e60e4fd57f8d73cd4c187c1ed97787fcc20c79ee64a",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_274_19.json"
+    },
+    {
+      "entry": "archive/Median_52_286_19.json",
+      "N": 52,
+      "L": 286,
+      "D": 19,
+      "sha256": "45b3d32fea7c785c7896264d0f8990963e0a18f3602e457742a41a4beac6dd1a",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_286_19.json"
+    },
+    {
+      "entry": "archive/Median_52_288_18.json",
+      "N": 52,
+      "L": 288,
+      "D": 18,
+      "sha256": "8a3b05bc3b563fd283e8092fa51bfbf3472004954b6de7ab1828a458b370ed5e",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_288_18.json"
+    },
+    {
+      "entry": "archive/Median_52_289_18.json",
+      "N": 52,
+      "L": 289,
+      "D": 18,
+      "sha256": "95f45ca19cafefdffbab01ee940104ee0cb4e408e8884185b426b31aea862487",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_289_18.json"
+    },
+    {
+      "entry": "archive/Median_52_290_18.json",
+      "N": 52,
+      "L": 290,
+      "D": 18,
+      "sha256": "65de3304fc0f737b54c94049e72777f4b5ad78629da3d81a2571765f06365ac9",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_290_18.json"
+    },
+    {
+      "entry": "archive/Median_52_294_18.json",
+      "N": 52,
+      "L": 294,
+      "D": 18,
+      "sha256": "870f42566d49ffb881094f091afb301bbff35a8f54a57c21f7481fb278aaebb9",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_52_294_18.json"
+    },
+    {
+      "entry": "new/Median_54_288_18.json",
+      "N": 54,
+      "L": 288,
+      "D": 18,
+      "sha256": "629da85cc3776ec8b4e011fe4de82f94c16ac98f37fa762b04090415e962ddcc",
+      "source": "../networks/Median_54_288_18.json"
+    },
+    {
+      "entry": "archive/Median_54_274_20.json",
+      "N": 54,
+      "L": 274,
+      "D": 20,
+      "sha256": "fdaa2fa06b577431b7761a0833731531244562c5dc46d030e2417e6016d748ab",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_274_20.json"
+    },
+    {
+      "entry": "archive/Median_54_276_20.json",
+      "N": 54,
+      "L": 276,
+      "D": 20,
+      "sha256": "ece1b70f877ca6fceade4834f24821a771661a5f53751087f7e9e3f2d3cbfd0a",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_276_20.json"
+    },
+    {
+      "entry": "archive/Median_54_276_23.json",
+      "N": 54,
+      "L": 276,
+      "D": 23,
+      "sha256": "04defcded68757b1fb01c40d67e43a245c372895637b3b8b5a8a7e555c6b4803",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_276_23.json"
+    },
+    {
+      "entry": "archive/Median_54_277_27.json",
+      "N": 54,
+      "L": 277,
+      "D": 27,
+      "sha256": "8e4040354c4e3b4d62fcd148f46317987a2c16ace7d6694206a1b5dac9e95bd4",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_277_27.json"
+    },
+    {
+      "entry": "archive/Median_54_278_22.json",
+      "N": 54,
+      "L": 278,
+      "D": 22,
+      "sha256": "a13d3170e716ee909bb3d79f161d46a5cbceebf8c9d7feffbe102e2c4dee4223",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_278_22.json"
+    },
+    {
+      "entry": "archive/Median_54_279_21.json",
+      "N": 54,
+      "L": 279,
+      "D": 21,
+      "sha256": "392c93391c610f5c94f0d842922b3f700491561947b0e81413bd9d4b3d5ab7b0",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_279_21.json"
+    },
+    {
+      "entry": "archive/Median_54_279_24.json",
+      "N": 54,
+      "L": 279,
+      "D": 24,
+      "sha256": "2bfd88e814eb1d27d412f3919a17741abeb1f14be4cfa57471997e8bee207ab6",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_279_24.json"
+    },
+    {
+      "entry": "archive/Median_54_280_20.json",
+      "N": 54,
+      "L": 280,
+      "D": 20,
+      "sha256": "d4f3ae2015d0ab9f527870d02768322a9491178b44dac829f6d8c9f830ecfbff",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_280_20.json"
+    },
+    {
+      "entry": "archive/Median_54_289_19.json",
+      "N": 54,
+      "L": 289,
+      "D": 19,
+      "sha256": "18b2985bfdaea0f870ffd9b8d57c662dcff5f1f8cdc0db4139ca8dae1d79a4c2",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_289_19.json"
+    },
+    {
+      "entry": "archive/Median_54_302_18.json",
+      "N": 54,
+      "L": 302,
+      "D": 18,
+      "sha256": "b058d5622837f8bb9216a6063f2318cf2070aaa9090f89964781643129e2e65b",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_302_18.json"
+    },
+    {
+      "entry": "archive/Median_54_302_19.json",
+      "N": 54,
+      "L": 302,
+      "D": 19,
+      "sha256": "0c5b6eb3700e2b6f446c1bb5f3882a23781107d57ff8ba11cf8078fcf6d47f7e",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_302_19.json"
+    },
+    {
+      "entry": "archive/Median_54_304_18.json",
+      "N": 54,
+      "L": 304,
+      "D": 18,
+      "sha256": "3dacb0aaa48306a0b6a1db6c082f07a25d8f4dffbd27cefc462dd70e2e066e45",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_54_304_18.json"
+    },
+    {
+      "entry": "new/Median_56_302_18.json",
+      "N": 56,
+      "L": 302,
+      "D": 18,
+      "sha256": "87f6840a17dffc6800690bac59d2281984528277350db7188c1f95873e17de53",
+      "source": "../networks/Median_56_302_18.json"
+    },
+    {
+      "entry": "archive/Median_56_286_20.json",
+      "N": 56,
+      "L": 286,
+      "D": 20,
+      "sha256": "a8f0016f2a7be276a4d54f68f0a11f68f964b0d168c0047ae6ffd48247346086",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_286_20.json"
+    },
+    {
+      "entry": "archive/Median_56_286_23.json",
+      "N": 56,
+      "L": 286,
+      "D": 23,
+      "sha256": "d154b7fec168bbc9870f4fd55d0ccedba9d138eb179679a172626a3f0b1ac729",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_286_23.json"
+    },
+    {
+      "entry": "archive/Median_56_287_27.json",
+      "N": 56,
+      "L": 287,
+      "D": 27,
+      "sha256": "328b813fe301766ed8b83dfbb8ee4825b5410a9ade741054b6fc3151a50adafb",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_287_27.json"
+    },
+    {
+      "entry": "archive/Median_56_288_22.json",
+      "N": 56,
+      "L": 288,
+      "D": 22,
+      "sha256": "27c4cebbcbd35447089d49f1e7bcf027144bf72077cdc6e0457eddb1e2747841",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_288_22.json"
+    },
+    {
+      "entry": "archive/Median_56_288_23.json",
+      "N": 56,
+      "L": 288,
+      "D": 23,
+      "sha256": "8e104b3b57625f0dbbcd844aec9a57ff74b1eb0a5f35fc8e579e3e7741820c83",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_288_23.json"
+    },
+    {
+      "entry": "archive/Median_56_289_20.json",
+      "N": 56,
+      "L": 289,
+      "D": 20,
+      "sha256": "aa9b6d9113f50ab2a29ac399a3e97d9e9f3b4d468dab7d3714c1ea15384034fc",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_289_20.json"
+    },
+    {
+      "entry": "archive/Median_56_289_22.json",
+      "N": 56,
+      "L": 289,
+      "D": 22,
+      "sha256": "26b00d1baa5d661af004bf74ba5cc68d595933e0289106b822171bcbee81044c",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_289_22.json"
+    },
+    {
+      "entry": "archive/Median_56_290_21.json",
+      "N": 56,
+      "L": 290,
+      "D": 21,
+      "sha256": "b774319006c8800bb8d17759a6572a8328cf0c9f51c2fa7c30c41e28ec8ad753",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_290_21.json"
+    },
+    {
+      "entry": "archive/Median_56_291_21.json",
+      "N": 56,
+      "L": 291,
+      "D": 21,
+      "sha256": "b274f137af87ad03054d48efe0eaf34beb00b483ff7432a54c8c65c04d051b99",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_291_21.json"
+    },
+    {
+      "entry": "archive/Median_56_292_20.json",
+      "N": 56,
+      "L": 292,
+      "D": 20,
+      "sha256": "8f00fe53403b3ae8b27515ceee770b0c53736d98f12c0d26547f3a03af49f790",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_292_20.json"
+    },
+    {
+      "entry": "archive/Median_56_300_19.json",
+      "N": 56,
+      "L": 300,
+      "D": 19,
+      "sha256": "c8225185935b60051cd700d05b2b3b80fe7c92ec422ea9ae3d23b85720bbdec1",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_300_19.json"
+    },
+    {
+      "entry": "archive/Median_56_314_19.json",
+      "N": 56,
+      "L": 314,
+      "D": 19,
+      "sha256": "664476116969b2eefaa346836c6769066f79214f08e57ce05e8d4ca9055e2e2e",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_314_19.json"
+    },
+    {
+      "entry": "archive/Median_56_322_18.json",
+      "N": 56,
+      "L": 322,
+      "D": 18,
+      "sha256": "a996996654b1636bf720d562ea23b15513b700dfb52f155ee83d9fd543b5636c",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_56_322_18.json"
+    },
+    {
+      "entry": "new/Median_58_314_18.json",
+      "N": 58,
+      "L": 314,
+      "D": 18,
+      "sha256": "58bc56ea15485fb04efe626e3bc640073f0c9f5d4759b587b1147c5e53545b06",
+      "source": "../networks/Median_58_314_18.json"
+    },
+    {
+      "entry": "archive/Median_58_298_20.json",
+      "N": 58,
+      "L": 298,
+      "D": 20,
+      "sha256": "0e3bae368a3b1c6e63d90528b9381ceb2a44bf5483e4b0e4d3119853d90618c9",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_58_298_20.json"
+    },
+    {
+      "entry": "archive/Median_58_301_23.json",
+      "N": 58,
+      "L": 301,
+      "D": 23,
+      "sha256": "22b68e96b04251468558479fee336c05a75d8fed2c52468f2493b7f727017759",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_58_301_23.json"
+    },
+    {
+      "entry": "archive/Median_58_302_20.json",
+      "N": 58,
+      "L": 302,
+      "D": 20,
+      "sha256": "a1056306bddf6a2a27d390f2e72cd97f6b43c3d6cadb68e2728acf4dda006df5",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_58_302_20.json"
+    },
+    {
+      "entry": "archive/Median_58_312_19.json",
+      "N": 58,
+      "L": 312,
+      "D": 19,
+      "sha256": "aea36a2cb89ace2afa38d4278804f77a5c597049ded804f38c19cfa7abcfc68e",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_58_312_19.json"
+    },
+    {
+      "entry": "archive/Median_58_326_19.json",
+      "N": 58,
+      "L": 326,
+      "D": 19,
+      "sha256": "dfe2d997056f0daeba721eab8161b7d7f98b50f1c6e59ea765cc3c090e4d847a",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_58_326_19.json"
+    },
+    {
+      "entry": "new/Median_60_324_18.json",
+      "N": 60,
+      "L": 324,
+      "D": 18,
+      "sha256": "040bd70c82e7f9255e957b40248d785224617aa774a8094920ab0908f38c6fc4",
+      "source": "../networks/Median_60_324_18.json"
+    },
+    {
+      "entry": "archive/Median_60_311_24.json",
+      "N": 60,
+      "L": 311,
+      "D": 24,
+      "sha256": "a392a96aa38a5d3ca2014022f4898769b9b620e8d72b24cf30475143c109fb83",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_60_311_24.json"
+    },
+    {
+      "entry": "archive/Median_60_312_23.json",
+      "N": 60,
+      "L": 312,
+      "D": 23,
+      "sha256": "6a19cbc1339c23ac1ab1cd47c9690c864b76fb993cbb21b03b9eba799d9b0706",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_60_312_23.json"
+    },
+    {
+      "entry": "archive/Median_60_313_20.json",
+      "N": 60,
+      "L": 313,
+      "D": 20,
+      "sha256": "58e5b191870ab1d8fe22ec0b853bda2d3a58356bef9358b78560a2f1275fbde6",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_60_313_20.json"
+    },
+    {
+      "entry": "archive/Median_60_313_23.json",
+      "N": 60,
+      "L": 313,
+      "D": 23,
+      "sha256": "948262bab5f7bad6b3e89e776e5b1e163803355fc72f71712507aee81bfff82a",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_60_313_23.json"
+    },
+    {
+      "entry": "archive/Median_60_314_20.json",
+      "N": 60,
+      "L": 314,
+      "D": 20,
+      "sha256": "6ca0c1d713a8c931c3f3ad5eb57a89cfb72e854f915b561209b5766a351cab19",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_60_314_20.json"
+    },
+    {
+      "entry": "archive/Median_60_325_19.json",
+      "N": 60,
+      "L": 325,
+      "D": 19,
+      "sha256": "e78fdfc8c48a4c94fa06367c8c4cc541de1a8b8a2f9e887231420cf999578f01",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_60_325_19.json"
+    },
+    {
+      "entry": "archive/Median_60_338_19.json",
+      "N": 60,
+      "L": 338,
+      "D": 19,
+      "sha256": "0d38b6cb2b28d8937fdbe997303eba64452beb13b692bb3ded7e21e3065ac377",
+      "source": "https://raw.githubusercontent.com/bertdobbelaere/SorterHunter/9f1aaca09e9f95630b825372d7b6cd3ec30c31ee/Networks/Median/Median_60_338_19.json"
+    }
+  ]
+}
