@@ -27,7 +27,6 @@ jobs:
       - name: Recover edited Paley signals from their cyclic autocorrelations
         run: |
           python3 paley-recovery/check.py
-          python3 paley-recovery/decoder/test_inverse.py
           python3 paley-recovery/even-character/check.py
 
   quantum:
@@ -48,6 +47,8 @@ jobs:
           git clone -q https://github.com/Fanerst/tropidist.git /tmp/tropidist
           git -C /tmp/tropidist checkout -q b03ec2d4077f287f89f97b5c2c16ce5ce17c2c58
           python -m pip install numpy==2.2.6 stim==1.16.0
+      - name: Test the binary linear-system Paley decoder
+        run: python paley-recovery/decoder/test_inverse.py
       - name: Recompute the one-cycle decoded and silent failure coefficients
         run: python quantum-memory/verify.py /tmp/tropidist
       - name: Check all coefficients for three independent noise channels
