@@ -1,0 +1,38 @@
+{
+  "resilience": {
+    "2.0": {
+      "solver_status": 6,
+      "minimum_pressure_m": -0.49535414576530457,
+      "below_floor": 97
+    },
+    "2.2": {
+      "solver_status": 6,
+      "minimum_pressure_m": -0.4953512317857241,
+      "below_floor": 97
+    }
+  },
+  "growth": {
+    "2.0": {
+      "solver_status": 0,
+      "minimum_pressure_m": 14.02110481262207,
+      "below_floor": 79
+    },
+    "2.2": {
+      "solver_status": 0,
+      "minimum_pressure_m": 14.021101232989881,
+      "below_floor": 79
+    }
+  },
+  "envelope": {
+    "2.0": {
+      "solver_status": 0,
+      "minimum_pressure_m": 20.024307250976562,
+      "below_floor": 0
+    },
+    "2.2": {
+      "solver_status": 0,
+      "minimum_pressure_m": 20.024306981475263,
+      "below_floor": 0
+    }
+  }
+}

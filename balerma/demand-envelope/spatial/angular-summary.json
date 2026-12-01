@@ -1,0 +1,28 @@
+{
+  "tie_rays": 194604,
+  "open_arcs": 194604,
+  "unique_profiles": 610,
+  "cases": {
+    "resilience_search_mm": [
+      0.0,
+      31.46937826910238
+    ],
+    "demand_growth_search_mm": [
+      0.6150181334844751,
+      3.0939061566448176
+    ]
+  },
+  "angle_degrees_at_tol_0.0": {
+    "growth_design_wins": 298.3092961562719,
+    "resilience_design_wins": 61.69070384372812
+  },
+  "angle_degrees_at_tol_0.1": {
+    "growth_design_wins": 298.3092961562719,
+    "resilience_design_wins": 61.69070384372812
+  },
+  "paired_gain_range_lps": [
+    -3.0939061566448176,
+    29.134034201677927
+  ],
+  "maximum_node_model_error_lps": 7.155562271066174e-05
+}
