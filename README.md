@@ -1,6 +1,6 @@
 # Discovery notes
 
-Small experiments you can check. I used Codex agents to search, build candidate solutions, and try to break the results. Here are the files that survived those checks.
+Research notes from experiments I run with Codex. Each folder has the data sources and the code to check the result.
 
 **A six-cycle quantum memory benchmark.** We found a gate schedule with 16,586 minimum-weight fault sets, down from 16,605 on QArena's published baseline. Both schedules have circuit distance nine and use the same seven gate layers. The linked calculation reconstructs the circuit and counts both memory bases. [1.3 KB schedule and replay](quantum-memory/six-cycle/)
 

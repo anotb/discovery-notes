@@ -1,0 +1,202 @@
+{
+  "sha256": "c9fb5e53cf90f2a56b96ad2783552a1d40d1ad6b923fbe061864f84794b097f1",
+  "stim": "1.16.0",
+  "rejected_invalid_schedule": true,
+  "brute_force_controls": [
+    {
+      "case": 0,
+      "distance": 5,
+      "minimum_supports": 2
+    },
+    {
+      "case": 1,
+      "distance": 6,
+      "minimum_supports": 1
+    },
+    {
+      "case": 2,
+      "distance": 6,
+      "minimum_supports": 1
+    },
+    {
+      "case": 3,
+      "distance": 5,
+      "minimum_supports": 1
+    },
+    {
+      "case": 4,
+      "distance": 5,
+      "minimum_supports": 2
+    },
+    {
+      "case": 5,
+      "distance": 7,
+      "minimum_supports": 2
+    },
+    {
+      "case": 6,
+      "distance": 2,
+      "minimum_supports": 1
+    },
+    {
+      "case": 7,
+      "distance": 4,
+      "minimum_supports": 1
+    },
+    {
+      "case": 8,
+      "distance": 9,
+      "minimum_supports": 2
+    }
+  ],
+  "sectors": {
+    "baseline-X": {
+      "detectors": 315,
+      "observables": 8,
+      "columns": 2790,
+      "completed": true,
+      "input": "baseline-X.cols",
+      "anchor_range": [
+        0,
+        2790
+      ],
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9135
+      ],
+      "nodes_by_remaining_depth": [
+        0,
+        0,
+        5998409994,
+        2418887660,
+        150283619,
+        7682157,
+        418310,
+        26563,
+        2790,
+        0
+      ],
+      "seconds": 73.8576
+    },
+    "baseline-Z": {
+      "detectors": 315,
+      "observables": 8,
+      "columns": 2790,
+      "completed": true,
+      "input": "baseline-Z.cols",
+      "anchor_range": [
+        0,
+        2790
+      ],
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7470
+      ],
+      "nodes_by_remaining_depth": [
+        0,
+        0,
+        5685120350,
+        2393055519,
+        151281043,
+        7691324,
+        415694,
+        26499,
+        2790,
+        0
+      ],
+      "seconds": 73.6337
+    },
+    "candidate-X": {
+      "detectors": 315,
+      "observables": 8,
+      "columns": 2790,
+      "completed": true,
+      "input": "candidate-X.cols",
+      "anchor_range": [
+        0,
+        2790
+      ],
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8946
+      ],
+      "nodes_by_remaining_depth": [
+        0,
+        0,
+        5926050200,
+        2402902537,
+        149836233,
+        7660401,
+        417229,
+        26549,
+        2790,
+        0
+      ],
+      "seconds": 75.1474
+    },
+    "candidate-Z": {
+      "detectors": 315,
+      "observables": 8,
+      "columns": 2790,
+      "completed": true,
+      "input": "candidate-Z.cols",
+      "anchor_range": [
+        0,
+        2790
+      ],
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7640
+      ],
+      "nodes_by_remaining_depth": [
+        0,
+        0,
+        5788390214,
+        2403596412,
+        150863992,
+        7676056,
+        415750,
+        26507,
+        2790,
+        0
+      ],
+      "seconds": 76.5615
+    }
+  },
+  "minimum_fault_sets": {
+    "baseline": 16605,
+    "candidate": 16586
+  }
+}

@@ -7,7 +7,6 @@ import json
 import sys
 import tempfile
 
-from fault_sites import fault_sites
 # Every individual Pauli alternative has probability (units / 15) times the
 # error probability of its physical channel.
 GATES = {"DEPOLARIZE2": (0, 1), "DEPOLARIZE1": (1, 5),
@@ -17,6 +16,7 @@ EXAMPLES = {"135602/064351": "baseline", "214603/063452": "selected"}
 
 def rate_vectors(circuit, model):
     import stim
+    from fault_sites import fault_sites
 
     rates = {}
     for explanation in circuit.explain_detector_error_model_errors():
