@@ -1,0 +1,188 @@
+{
+  "raw_pooled": [
+    {
+      "min_per_class": 1,
+      "classes": 11134,
+      "classes_with_variable_connectivity": 6000,
+      "left_observed_support": 1.0,
+      "right_observed_support": 0.9999999999999999,
+      "overlap_index": 0.9427657123925661,
+      "variable_weight": 0.6256944194115237,
+      "left_connected": 0.20354082407814822,
+      "right_connected": 0.19723437991899556,
+      "difference": 0.006306444159152658
+    },
+    {
+      "min_per_class": 3,
+      "classes": 11134,
+      "classes_with_variable_connectivity": 6000,
+      "left_observed_support": 1.0,
+      "right_observed_support": 0.9999999999999999,
+      "overlap_index": 0.9427657123925661,
+      "variable_weight": 0.6256944194115237,
+      "left_connected": 0.20354082407814822,
+      "right_connected": 0.19723437991899556,
+      "difference": 0.006306444159152658
+    },
+    {
+      "min_per_class": 5,
+      "classes": 11134,
+      "classes_with_variable_connectivity": 6000,
+      "left_observed_support": 1.0,
+      "right_observed_support": 0.9999999999999999,
+      "overlap_index": 0.9427657123925661,
+      "variable_weight": 0.6256944194115237,
+      "left_connected": 0.20354082407814822,
+      "right_connected": 0.19723437991899556,
+      "difference": 0.006306444159152658
+    },
+    {
+      "min_per_class": 10,
+      "classes": 11131,
+      "classes_with_variable_connectivity": 6000,
+      "left_observed_support": 0.9999945445281617,
+      "right_observed_support": 0.9999988488453919,
+      "overlap_index": 0.9427638161316422,
+      "variable_weight": 0.6256956779238441,
+      "left_connected": 0.20353922209217135,
+      "right_connected": 0.197232765248332,
+      "difference": 0.006306456843839348
+    },
+    {
+      "min_per_class": 20,
+      "classes": 10928,
+      "classes_with_variable_connectivity": 6000,
+      "left_observed_support": 0.9996636626536417,
+      "right_observed_support": 0.9998357352424482,
+      "overlap_index": 0.9425487440678717,
+      "variable_weight": 0.6258384500208739,
+      "left_connected": 0.20335748458066868,
+      "right_connected": 0.19704958872086642,
+      "difference": 0.006307895859802265
+    }
+  ],
+  "selected_pooled": [
+    {
+      "min_per_class": 1,
+      "classes": 1840,
+      "classes_with_variable_connectivity": 848,
+      "left_observed_support": 0.6432023195876289,
+      "right_observed_support": 0.8097543265157934,
+      "overlap_index": 0.48725974793589377,
+      "variable_weight": 0.38105459303617767,
+      "left_connected": 0.12360161114942225,
+      "right_connected": 0.10843780317676815,
+      "difference": 0.015163807972654098
+    },
+    {
+      "min_per_class": 3,
+      "classes": 372,
+      "classes_with_variable_connectivity": 105,
+      "left_observed_support": 0.2905927835051546,
+      "right_observed_support": 0.44959457824034854,
+      "overlap_index": 0.24334558735575326,
+      "variable_weight": 0.2542798112428053,
+      "left_connected": 0.09327561385218383,
+      "right_connected": 0.0838005114408088,
+      "difference": 0.00947510241137503
+    },
+    {
+      "min_per_class": 5,
+      "classes": 144,
+      "classes_with_variable_connectivity": 35,
+      "left_observed_support": 0.16527061855670103,
+      "right_observed_support": 0.24627859131066196,
+      "overlap_index": 0.14357630634554253,
+      "variable_weight": 0.20660959453240352,
+      "left_connected": 0.08436664660194437,
+      "right_connected": 0.07179843432714139,
+      "difference": 0.012568212274802981
+    },
+    {
+      "min_per_class": 10,
+      "classes": 26,
+      "classes_with_variable_connectivity": 3,
+      "left_observed_support": 0.05525128865979381,
+      "right_observed_support": 0.0772116664649643,
+      "overlap_index": 0.048756525457659024,
+      "variable_weight": 0.08385968182929827,
+      "left_connected": 0.05859060475813366,
+      "right_connected": 0.05346085396138427,
+      "difference": 0.005129750796749384
+    },
+    {
+      "min_per_class": 20,
+      "classes": 5,
+      "classes_with_variable_connectivity": 0,
+      "left_observed_support": 0.01216172680412371,
+      "right_observed_support": 0.01585380612368389,
+      "overlap_index": 0.01310862984382763,
+      "variable_weight": 0.0,
+      "left_connected": 0.0,
+      "right_connected": 0.0,
+      "difference": 0.0
+    }
+  ],
+  "selected_equal_compilation": [
+    {
+      "min_per_class": 1,
+      "classes": 1840,
+      "classes_with_variable_connectivity": 848,
+      "left_observed_support": 0.6420606978719465,
+      "right_observed_support": 0.8086480894159603,
+      "overlap_index": 0.48465343212259593,
+      "variable_weight": 0.38340837889692797,
+      "left_connected": 0.12387604085463558,
+      "right_connected": 0.10889645588410968,
+      "difference": 0.0149795849705259
+    },
+    {
+      "min_per_class": 3,
+      "classes": 372,
+      "classes_with_variable_connectivity": 105,
+      "left_observed_support": 0.28980305795686523,
+      "right_observed_support": 0.4457088414240684,
+      "overlap_index": 0.24189415723441313,
+      "variable_weight": 0.2554128620071134,
+      "left_connected": 0.09297805965618183,
+      "right_connected": 0.08327863188649999,
+      "difference": 0.009699427769681843
+    },
+    {
+      "min_per_class": 5,
+      "classes": 144,
+      "classes_with_variable_connectivity": 35,
+      "left_observed_support": 0.16486474188712458,
+      "right_observed_support": 0.24336070005098676,
+      "overlap_index": 0.1419825210816979,
+      "variable_weight": 0.20729156730453271,
+      "left_connected": 0.08290570747701578,
+      "right_connected": 0.07082465722304764,
+      "difference": 0.012081050253968148
+    },
+    {
+      "min_per_class": 10,
+      "classes": 26,
+      "classes_with_variable_connectivity": 3,
+      "left_observed_support": 0.0550257554887934,
+      "right_observed_support": 0.0763445083744714,
+      "overlap_index": 0.048225456194503816,
+      "variable_weight": 0.08535018490799505,
+      "left_connected": 0.05929906890268294,
+      "right_connected": 0.05381548080647464,
+      "difference": 0.005483588096208296
+    },
+    {
+      "min_per_class": 20,
+      "classes": 5,
+      "classes_with_variable_connectivity": 0,
+      "left_observed_support": 0.011815244047128342,
+      "right_observed_support": 0.015379914191168971,
+      "overlap_index": 0.012705832760743404,
+      "variable_weight": 0.0,
+      "left_connected": 0.0,
+      "right_connected": 0.0,
+      "difference": 0.0
+    }
+  ]
+}

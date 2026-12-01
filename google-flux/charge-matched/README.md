@@ -1,0 +1,14 @@
+# Routing at fixed vertex parity and occupied length
+
+This retrospective control uses the hardware shots in Fig. 5b/c of Cochran and colleagues’ superconducting-processor experiment. For each shot, the reference assigns equal weight to every link configuration with the same parity of occupied links at each of the 12 vertices and the same total number of occupied links. The fixed exterior-charge offsets in the two preparations have no effect on the equivalence classes. A uniform conditional distribution is an analysis convention. It does not model equilibrium dynamics. [Original experiment](https://doi.org/10.1038/s41586-025-08999-9) · [Authors' data](https://doi.org/10.5281/zenodo.15008487)
+
+| Final time, λ = 0.50 | Observed connection | Uniform reference | Excess, percentage points (95% interval) |
+|---|---:|---:|---:|
+| Prepared string | 20.510% | 18.850% | +1.660 [1.209, 2.110] |
+| No initial string | 7.362% | 7.464% | −0.102 [−0.616, 0.412] |
+
+The two endpoints are physical sites 2 and 32. For each compilation the observed frequency and its conditional expectation are computed from the same heralded histogram. The reported excess averages the paired differences over the 30 original random compilations. Its interval is a two-sided Student interval with 29 degrees of freedom. These are pointwise intervals; they do not account for exploring other observables or settings. For the separate event that all five original links are present, the no-string arm also shows a positive excess, with an interval of [0.043, 0.392] percentage points. [Exact endpoint means and intervals](endpoint.json)
+
+The connected graph has 17 links, 12 vertices and six independent elementary plaquette cycles. Flipping links around any of the 64 cycle combinations preserves every vertex parity. These combinations span the full cycle space, so retaining only configurations with the observed Hamming weight enumerates the reference exactly. Across all 131,072 configurations there are 2,048 parity cosets and 11,134 parity-and-length classes. Endpoint connectivity can vary in 6,000 of those classes. They account for 54.44% of the prepared observations and 26.25% of the controls at this endpoint, with equal compilation weighting.
+
+From the parent `google-flux` directory, run `uv run charge-matched/verify.py`. Append `--report matched-results.json` to write exact rational means and compilation intervals for all 60 conditions. The command checks the compact input hashes, reconstructs the grid independently, tests connectivity through all 29 simple endpoint paths and through disjoint sets, and compares exact cycle-class fractions against grouping by the explicit vertex degrees. It then runs the separate parity-grouping analysis and checks all 60 conditions and seven observables. It needs only the packaged histograms and scripts once Python, NumPy and SciPy are available. [Input provenance and raw-shot replay](../data/)

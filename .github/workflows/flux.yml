@@ -26,6 +26,8 @@ jobs:
         run: |
           python data/replay.py
           python replay.py
+          python charge-matched/verify.py
+          python preparation-match/verify.py
       - name: Check the model graph observable and the complete zero-hopping sector
         env:
           OPENBLAS_NUM_THREADS: 1

@@ -18,6 +18,10 @@ At $\lambda=0.50$, the 95% t intervals across compilations are **19.83%–21.19%
 
 A noiseless 17-link simulation using the ReCirq gate sequence gives **19.34%** and **0.98%** at the same setting. The alternative gate ordering written in the Methods is compared separately. The difference between measured and simulated control rates is one reason to retain the no-string preparation. A snapshot establishes connectivity at measurement time; it cannot identify which string an occupied link belonged to at an earlier time. [Ideal circuit, gate-order checks and results](ideal/)
 
+## Holding charge and occupied length fixed
+
+As a post hoc control, we asked how often a route would connect the same sites if every arrangement with the same 12 vertex parities and the same number of occupied links were equally likely. At $\lambda=0.50$ and $t=2.7$, the prepared arm's measured **20.51%** exceeds its matched reference of **18.85%** by **1.66 percentage points** (95% interval across 30 compilations, **1.21 to 2.11**). The no-string arm's **7.36%** compared with **7.46%**, a difference of **−0.10 point** (95% interval **−0.62 to 0.41**). The prepared shots retain some spatial structure beyond their charges and occupied length. Uniform weighting is our descriptive reference; it supplies no physical equilibrium model or test of quantum entanglement. [Independent enumeration and exact endpoint means](charge-matched/) · [Cochran et al. data](https://doi.org/10.5281/zenodo.15008487)
+
 ## Replay
 
 From this directory:
@@ -30,3 +34,11 @@ uv run --with matplotlib plot_hardware_connectivity.py
 The first command reads compact histograms derived from 254,184,510 raw shots over both preparations, three couplings and ten depths. It checks that the retained counts sum to 658,268 and reproduces the final-time values. [All 60 conditions](series.csv) · [Input hashes, credit and replay from the raw device shots](data/)
 
 The link occupations also allow an independence check. At the strongest final setting, preserving each link's measured occupation rate but making links independent gives **11.91%** connectivity in the prepared arm, compared with the measured **20.51%**. The calculation builds a separate product distribution for each compilation. Shared preparation, dynamics and device effects can all contribute to these spatial correlations.
+
+A separate post hoc check compares the two preparations directly. Giving both the same distribution of measured vertex parities and occupied-link counts reduces the unfiltered gap from **7.13** to **0.63 percentage points**. All 11,134 possible classes occurred in both unfiltered samples. With the ancilla filter, only 1,840 classes occurred in both arms, and the matched difference was **1.50 points** with equal compilation weights. The selected comparison is sensitive to how much data a class must contain. [Matched preparations, denominators and compilation checks](preparation-match/)
+
+To reproduce the charge- and length-matched control from the bundled data, run:
+
+```sh
+uv run charge-matched/verify.py
+```
