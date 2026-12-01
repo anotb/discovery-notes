@@ -1,0 +1,178 @@
+{
+  "rref12": {
+    "frozen_sha256": "0246f2a31684a5c8ae95976b4dd66dfc609aed97237f65129b44143618cdb958",
+    "estimator_mean": -9.37199241828623,
+    "group_variance_total": 1.000836691662351,
+    "largest_outcome_range": 6.88487147248555,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 1.2009974506678818e-05,
+        "rmse_mha": 3.465541012119005
+      },
+      "bounded": {
+        "variance_ha2": 8.044575297094413e-06,
+        "rmse_mha": 2.8362960524413547
+      }
+    }
+  },
+  "independent640": {
+    "frozen_sha256": "943ac9689de3e88b0b20929e6b95d8d147f6d0166f940e658f2bb0f712480d12",
+    "estimator_mean": -9.37199241828623,
+    "group_variance_total": 5.17173621640226,
+    "largest_outcome_range": 11.500603431051196,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 6.206076211470926e-05,
+        "rmse_mha": 7.877865327276752
+      },
+      "bounded": {
+        "variance_ha2": 6.791957985924028e-05,
+        "rmse_mha": 8.241333621401349
+      }
+    }
+  },
+  "minnorm12": {
+    "frozen_sha256": "96b08dadf0504e02ad2ec1ce77bbdcf5d8667d4c7a370442c2744423f38943f3",
+    "estimator_mean": -9.371992418286236,
+    "group_variance_total": 0.33409470930299645,
+    "largest_outcome_range": 2.113743687672647,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 4.009140076663789e-06,
+        "rmse_mha": 2.002283715327023
+      },
+      "bounded": {
+        "variance_ha2": 4.102536018844844e-06,
+        "rmse_mha": 2.0254718015427526
+      }
+    }
+  },
+  "hf12": {
+    "frozen_sha256": "96528bd23d13c357fd20379cdf27be67dc750cf8184950d31e4eafda22312646",
+    "estimator_mean": -9.371992418286235,
+    "group_variance_total": 0.14156207104101537,
+    "largest_outcome_range": 3.3081251880179963,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 1.698746167348808e-06,
+        "rmse_mha": 1.3033595694775897
+      },
+      "bounded": {
+        "variance_ha2": 1.9839195612056154e-06,
+        "rmse_mha": 1.4085167947900425
+      },
+      "trained": {
+        "variance_ha2": 1.7871629227228518e-06,
+        "rmse_mha": 1.3368481300143453
+      }
+    }
+  },
+  "hf14": {
+    "frozen_sha256": "bf2abccb18de99422d0b65ac67549c21a30ab47a0a8f0e13988b3b19e224ef34",
+    "estimator_mean": -9.37199241828624,
+    "group_variance_total": 0.0723108555229366,
+    "largest_outcome_range": 1.53853599878238,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 1.012351178383162e-06,
+        "rmse_mha": 1.0061566371013821
+      },
+      "bounded": {
+        "variance_ha2": 1.0628796507558118e-06,
+        "rmse_mha": 1.0309605476233377
+      },
+      "trained": {
+        "variance_ha2": 1.014025991239354e-06,
+        "rmse_mha": 1.0069885755257377
+      }
+    }
+  },
+  "hf131": {
+    "frozen_sha256": "b4bfbbdbe8a444efcebcb53508d6326eb7398e0a6b8c5e7cd2b7cc9827ddbf2a",
+    "estimator_mean": -9.371992418286235,
+    "group_variance_total": 0.0056901848121763314,
+    "largest_outcome_range": 0.2766405624437269,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 7.454071117488474e-07,
+        "rmse_mha": 0.8633696263761237
+      },
+      "bounded": {
+        "variance_ha2": 8.373638073944166e-07,
+        "rmse_mha": 0.9150758478915377
+      },
+      "trained": {
+        "variance_ha2": 7.727908767890408e-07,
+        "rmse_mha": 0.8790852500122163
+      }
+    }
+  },
+  "rref11": {
+    "frozen_sha256": "4d7619401ea2dab15ae4f3d770b9309cba58c9d3129379d1896be152749f5c19",
+    "estimator_mean": -9.371992418286233,
+    "group_variance_total": 1.7093349728419611,
+    "largest_outcome_range": 8.330051140312074,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 1.880265437408395e-05,
+        "rmse_mha": 4.336202759798479
+      },
+      "bounded": {
+        "variance_ha2": 1.4479523434696431e-05,
+        "rmse_mha": 3.805196898282194
+      }
+    }
+  },
+  "hf11": {
+    "frozen_sha256": "b165d2d4e64c79f578463c73eacaf99771bbb4e81c1791d4b44efb97ec856bbd",
+    "estimator_mean": -9.371992418286233,
+    "group_variance_total": 0.10935134208869823,
+    "largest_outcome_range": 2.956632408923955,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 1.2028642682741642e-06,
+        "rmse_mha": 1.0967516894330112
+      },
+      "bounded": {
+        "variance_ha2": 1.4574652165985893e-06,
+        "rmse_mha": 1.2072552408660686
+      },
+      "trained": {
+        "variance_ha2": 1.2679542433625618e-06,
+        "rmse_mha": 1.1260347434082847
+      }
+    }
+  },
+  "literal131": {
+    "frozen_sha256": "952d77339325ebdbee3f06820a5a00d803908801c127ee0df7a90622e422bc2b",
+    "estimator_mean": -9.371992418286236,
+    "group_variance_total": 0.05926049714442012,
+    "largest_outcome_range": 0.4483825369823546,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 7.762983766023101e-06,
+        "rmse_mha": 2.786213158755644
+      },
+      "bounded": {
+        "variance_ha2": 6.25758975174227e-06,
+        "rmse_mha": 2.5015174897933994
+      }
+    }
+  },
+  "sector14": {
+    "frozen_sha256": "a52b4d0928fbc9710d379bacc77c680438d3b417bea158ba6c3b6d2ce1767af5",
+    "estimator_mean": -9.371992418286238,
+    "group_variance_total": 0.2282018461853675,
+    "largest_outcome_range": 2.202014002739662,
+    "policies": {
+      "uniform": {
+        "variance_ha2": 3.1948274933341757e-06,
+        "rmse_mha": 1.7874080377278647
+      },
+      "bounded": {
+        "variance_ha2": 3.408347026007099e-06,
+        "rmse_mha": 1.8461709092083265
+      }
+    }
+  }
+}

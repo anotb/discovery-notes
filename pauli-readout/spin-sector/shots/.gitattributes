@@ -1,0 +1,5 @@
+*-sector.json -text whitespace=cr-at-eol
+*-archived.json -text whitespace=cr-at-eol
+freeze.json -text
+water-order-allocation.json -text
+*.npz binary

@@ -1,0 +1,20 @@
+{
+  "source": "LiHJW.txt",
+  "electrons_per_spin": 2,
+  "settings": [
+    "XXXZZXXZXZZX",
+    "XZXZZXXXXZZX",
+    "XXXZZXZXXZZX",
+    "ZXXZZXXXXZZX",
+    "XZXZXZXZXZXZ",
+    "ZXZZXXZXZZXX",
+    "ZZXXZXXXZXZZ",
+    "ZXZZXXXZXZXZ",
+    "XZXZXZZXZZXX",
+    "XXZXZZXXZXZZ",
+    "XXZXZZZZXXZX",
+    "XYYXXXZZZXXZ",
+    "ZZZXXZXYYXXX",
+    "YYXXZXYYXXZX"
+  ]
+}

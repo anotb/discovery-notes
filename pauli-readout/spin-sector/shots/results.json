@@ -1,0 +1,188 @@
+{
+  "locked_sha256": "4c7b4ad8e21c075d9830e336ae5c04246a59158cee6e347c698bd1b730dfe797",
+  "shots": 1000000,
+  "molecules": {
+    "LiH": {
+      "state": {
+        "energy_by_spin_up": {
+          "0": -7.148493660253762,
+          "1": -9.246462415806489,
+          "2": -9.371992418286242,
+          "3": -9.246462415806496,
+          "4": -7.148493660253759
+        },
+        "spin_squared": 1.2275861461059281e-29,
+        "residual": 3.1654669481975285e-15
+      },
+      "estimators": {
+        "LiH-archived-literal": {
+          "full_sector_operator_error": 8.881784197001252e-15,
+          "maximum_born_mean_or_variance_error": 1.1102230246251565e-16,
+          "estimator_mean": -9.371992418286244,
+          "sector_state_energy": -9.371992418286242,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 7.76298376602311e-06,
+              "rmse_mhartree": 2.786213158755645
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 6.468134648033838e-06,
+              "rmse_mhartree": 2.543252769198107
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 9.80118763926896e-17,
+          "off_sector_norm_on_ground_state": 5.381009780221879e-17,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 2.8380076066980564e-15
+        },
+        "LiH-archived-all": {
+          "full_sector_operator_error": 7.105427357601002e-15,
+          "maximum_born_mean_or_variance_error": 1.249000902703301e-16,
+          "estimator_mean": -9.371992418286244,
+          "sector_state_energy": -9.371992418286242,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 6.181528370926083e-06,
+              "rmse_mhartree": 2.486267960402918
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 4.8264403895660865e-06,
+              "rmse_mhartree": 2.1969161089049547
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 0.042638250329380456,
+          "off_sector_norm_on_ground_state": 0.05335023452009682,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 0.4874376722617312
+        },
+        "LiH-sector-all": {
+          "full_sector_operator_error": 8.881784197001252e-15,
+          "maximum_born_mean_or_variance_error": 8.881784197001252e-16,
+          "estimator_mean": -9.371992418286244,
+          "sector_state_energy": -9.371992418286242,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 3.19482749333418e-06,
+              "rmse_mhartree": 1.7874080377278658
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 3.5377053849087517e-06,
+              "rmse_mhartree": 1.880878886294583
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 0.3124577129049425,
+          "off_sector_norm_on_ground_state": 0.3417618468935306,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 0.052467600000000114
+        },
+        "LiH-sector-shortest": {
+          "full_sector_operator_error": 8.881784197001252e-15,
+          "maximum_born_mean_or_variance_error": 8.881784197001252e-16,
+          "estimator_mean": -9.371992418286244,
+          "sector_state_energy": -9.371992418286242,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 3.1968159643254317e-06,
+              "rmse_mhartree": 1.787964195481954
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 3.540046623853829e-06,
+              "rmse_mhartree": 1.8815011623312456
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 0.3124577129049425,
+          "off_sector_norm_on_ground_state": 0.3421207914386649,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 0.052467600000000114
+        }
+      }
+    },
+    "H2O": {
+      "state": {
+        "energy_by_spin_up": {
+          "3": -82.97138099330006,
+          "4": -83.47498467415268,
+          "5": -83.84252115261462,
+          "6": -83.47498467415271,
+          "7": -82.97138099330006
+        },
+        "spin_squared": 5.6890253346486e-28,
+        "residual": 3.976032048565093e-14
+      },
+      "estimators": {
+        "H2O-archived-literal": {
+          "full_sector_operator_error": 1.2789769243681803e-13,
+          "maximum_born_mean_or_variance_error": 3.608224830031759e-16,
+          "estimator_mean": -83.84252115261461,
+          "sector_state_energy": -83.84252115261458,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 0.00011099925196636555,
+              "rmse_mhartree": 10.535618252687668
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 0.00012842717530185275,
+              "rmse_mhartree": 11.33257143378557
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 2.293304435241339e-15,
+          "off_sector_norm_on_ground_state": 1.7885381259564875e-15,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 5.467848396278896e-14
+        },
+        "H2O-archived-all": {
+          "full_sector_operator_error": 1.2789769243681803e-13,
+          "maximum_born_mean_or_variance_error": 3.608224830031759e-16,
+          "estimator_mean": -83.84252115261461,
+          "sector_state_energy": -83.84252115261458,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 0.00010580293209648962,
+              "rmse_mhartree": 10.2860552252304
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 0.00012185575912848539,
+              "rmse_mhartree": 11.038829608635393
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 0.2246459031303098,
+          "off_sector_norm_on_ground_state": 0.2427861926812423,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 0.7121375849203101
+        },
+        "H2O-sector-all": {
+          "full_sector_operator_error": 9.947598300641403e-14,
+          "maximum_born_mean_or_variance_error": 2.6645352591003757e-15,
+          "estimator_mean": -83.8425211526146,
+          "sector_state_energy": -83.84252115261458,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 7.93262105963128e-05,
+              "rmse_mhartree": 8.906526292349493
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 9.828602998393889e-05,
+              "rmse_mhartree": 9.913931106475316
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 1.5249688650479085,
+          "off_sector_norm_on_ground_state": 1.7187672901064628,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 1.1921019726912618e-14
+        },
+        "H2O-sector-shortest": {
+          "full_sector_operator_error": 9.947598300641403e-14,
+          "maximum_born_mean_or_variance_error": 2.4424906541753444e-15,
+          "estimator_mean": -83.8425211526146,
+          "sector_state_energy": -83.84252115261458,
+          "policies": {
+            "uniform": {
+              "variance_hartree_squared": 7.931271936190669e-05,
+              "rmse_mhartree": 8.905768881006663
+            },
+            "coefficient_only": {
+              "variance_hartree_squared": 9.826738746138614e-05,
+              "rmse_mhartree": 9.912990843402717
+            }
+          },
+          "largest_off_sector_matrix_element_from_in_sector_input": 1.5249688650479085,
+          "off_sector_norm_on_ground_state": 1.7191519512879128,
+          "max_diagonal_bias_wrong_spin_but_same_electron_count": 1.1921019726912618e-14
+        }
+      }
+    }
+  }
+}

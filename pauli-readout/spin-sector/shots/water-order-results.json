@@ -1,0 +1,49 @@
+{
+  "ground": {
+    "energies_by_nup": {
+      "3": -82.97138099330006,
+      "4": -83.47498467415268,
+      "5": -83.84252115261462,
+      "6": -83.47498467415271,
+      "7": -82.97138099330006
+    },
+    "residual": 3.976032048565093e-14,
+    "spin_squared": 5.6890253346486e-28
+  },
+  "unsigned_negative_checks_failed": 12779520,
+  "exact_signed_checks": 30441472,
+  "locked_allocation_sha256": "366d854719a102b97ef4f269d525fb7993f17ce788b6b27630ef67156e4d52b7",
+  "shots": 1000000,
+  "schedules": {
+    "original": {
+      "energy": -83.84252115261461,
+      "num_settings": 356,
+      "policies": {
+        "uniform": {
+          "variance_hartree_squared": 0.00011099925196636555,
+          "rmse_mhartree": 10.535618252687668
+        },
+        "coefficient_only": {
+          "variance_hartree_squared": 0.00012842717530185275,
+          "rmse_mhartree": 11.33257143378557
+        }
+      },
+      "maximum_born_check_error": 3.608224830031759e-16
+    },
+    "reordered": {
+      "energy": -83.84252115261461,
+      "num_settings": 322,
+      "policies": {
+        "uniform": {
+          "variance_hartree_squared": 0.00011090008850436458,
+          "rmse_mhartree": 10.530911095644315
+        },
+        "coefficient_only": {
+          "variance_hartree_squared": 0.00012640405851884867,
+          "rmse_mhartree": 11.24295595112107
+        }
+      },
+      "maximum_born_check_error": 6.661338147750939e-16
+    }
+  }
+}

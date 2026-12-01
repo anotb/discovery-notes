@@ -10,6 +10,8 @@ For the 12-qubit lithium hydride Hamiltonian in Hamamura and Imamichi's Table I,
 
 One setting chooses X, Y or Z on every qubit. The resulting data can estimate each Hamiltonian term whose nonidentity letters agree with those axes. The identity always has expectation one. An upper bound is therefore just a list of settings. A lower bound has to account for every possible setting.
 
+**On states with two spin-up and two spin-down electrons, eleven local settings recover all 630 LiH terms in the original orbital order.** Each term can use a signed linear combination of measured parities. All 631 operator identities including the identity have an exact offline check. [Recipes, fixed-shot tests and state assumptions](spin-sector/)
+
 For LiH, 112 selected terms have weight one and another 38 have weight one half. Every full-weight term conflicts with every other weighted term. Among the half-weight terms, no three can be measured in one setting. A setting can therefore cover weight at most one. The total weight is 112 + 38/2 = 131, and the published witness here covers every term in 131 settings. The other two certificates use the same argument. Their lower bounds exceed the paper's maximum pairwise-incompatible sets. [Three proofs and independent checkers](checks/)
 
 ## Two ways to reach 100 on LiH

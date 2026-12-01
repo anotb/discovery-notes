@@ -1,0 +1,122 @@
+{
+  "budget": 1000000,
+  "policy": "Combine signed-equivalent terms exactly, divide class coefficient equally across compatible settings. All-representatives divides each setting share equally across every signed representative. Shortest uses one representative minimizing weight, then integer Z mask. Literal divides archive terms equally across directly compatible settings. Uniform gives remainder shots to first bases; coefficient-only minimizes the squared per-setting l1 envelope divided by integer shot counts, all counts at least one.",
+  "molecules": {
+    "LiH": {
+      "LiH-archived-literal": {
+        "nonzero_classes": 630,
+        "dropped_zero_projection": 0,
+        "constant": "-3451234820968927/625000000000000",
+        "source_nonconstant_l1": 13.286673796404287,
+        "class_nonconstant_l1": 13.286673796404287,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 0,
+        "representative_uses": 4999,
+        "num_settings": 131,
+        "schedule_sha256": "f1d17e26d7bd335a94d83c31f81a40cda4de4dadd71629cb74d863670247f0eb",
+        "estimator_sha256": "04306a096ef6bf3adfd152ba83efbddad993ab7989206230be47a270d875a617"
+      },
+      "LiH-archived-all": {
+        "nonzero_classes": 285,
+        "dropped_zero_projection": 0,
+        "constant": "-3451234820968927/625000000000000",
+        "source_nonconstant_l1": 13.286673796404287,
+        "class_nonconstant_l1": 13.286673796404287,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 1316,
+        "representative_uses": 7087,
+        "num_settings": 131,
+        "schedule_sha256": "f1d17e26d7bd335a94d83c31f81a40cda4de4dadd71629cb74d863670247f0eb",
+        "estimator_sha256": "ceb5631af14df4dbbedd4f24beee438a5696dc74949fa460d537bc8e04928ef1"
+      },
+      "LiH-sector-all": {
+        "nonzero_classes": 285,
+        "dropped_zero_projection": 0,
+        "constant": "-3451234820968927/625000000000000",
+        "source_nonconstant_l1": 13.286673796404287,
+        "class_nonconstant_l1": 13.286673796404287,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 114,
+        "representative_uses": 682,
+        "num_settings": 14,
+        "schedule_sha256": "27f29eec4ec7b79a861c8d8bc68fad0081a32cd066ed77572db570d8fb6570eb",
+        "estimator_sha256": "22ff06c0976e961790f1f881637d9bde8ed7535f14fbecc7eb5423b424667469"
+      },
+      "LiH-sector-shortest": {
+        "nonzero_classes": 285,
+        "dropped_zero_projection": 0,
+        "constant": "-3451234820968927/625000000000000",
+        "source_nonconstant_l1": 13.286673796404287,
+        "class_nonconstant_l1": 13.286673796404287,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 112,
+        "representative_uses": 666,
+        "num_settings": 14,
+        "schedule_sha256": "27f29eec4ec7b79a861c8d8bc68fad0081a32cd066ed77572db570d8fb6570eb",
+        "estimator_sha256": "59cb1a93b797378d6f92d21dbd0fda7f067e54be010a5fc90f06cf68ade0b114"
+      }
+    },
+    "H2O": {
+      "H2O-archived-literal": {
+        "nonzero_classes": 1857,
+        "dropped_zero_projection": 0,
+        "constant": "-13848768524417423/250000000000000",
+        "source_nonconstant_l1": 68.913157052038,
+        "class_nonconstant_l1": 68.913157052038,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 0,
+        "representative_uses": 22339,
+        "num_settings": 356,
+        "schedule_sha256": "dbfe209aed80b6d7aacba4789e136232e5a0adec167f5110f71c5786ea5dccd8",
+        "estimator_sha256": "c4d24568654d7a4aa43bcda8c26ada97b274cfc2d83ec36bd066205c98808e0c"
+      },
+      "H2O-archived-all": {
+        "nonzero_classes": 750,
+        "dropped_zero_projection": 0,
+        "constant": "-13848768524417423/250000000000000",
+        "source_nonconstant_l1": 68.913157052038,
+        "class_nonconstant_l1": 68.913157052038,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 2624,
+        "representative_uses": 32585,
+        "num_settings": 356,
+        "schedule_sha256": "dbfe209aed80b6d7aacba4789e136232e5a0adec167f5110f71c5786ea5dccd8",
+        "estimator_sha256": "820f5022c4953bcb264a1fc8a06d709bf6843726fa5cd4084320d0e56a46a5e2"
+      },
+      "H2O-sector-all": {
+        "nonzero_classes": 750,
+        "dropped_zero_projection": 0,
+        "constant": "-13848768524417423/250000000000000",
+        "source_nonconstant_l1": 68.913157052038,
+        "class_nonconstant_l1": 68.913157052038,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 410,
+        "representative_uses": 2986,
+        "num_settings": 36,
+        "schedule_sha256": "634e263642122173b47487a1042010424b29adc3406d005bc81ea7978be1d85f",
+        "estimator_sha256": "2410f0843a5d201ac5b338bf40714df484e27e5e0e8ed6d4daa5814a0bdb2d0e"
+      },
+      "H2O-sector-shortest": {
+        "nonzero_classes": 750,
+        "dropped_zero_projection": 0,
+        "constant": "-13848768524417423/250000000000000",
+        "source_nonconstant_l1": 68.913157052038,
+        "class_nonconstant_l1": 68.913157052038,
+        "classes_with_opposite_sign_cancellation": 0,
+        "zeroed_classes": 0,
+        "negative_selected_signs": 278,
+        "representative_uses": 2823,
+        "num_settings": 36,
+        "schedule_sha256": "634e263642122173b47487a1042010424b29adc3406d005bc81ea7978be1d85f",
+        "estimator_sha256": "fc6ea20734960f4e502253e972c86fd1238cb064de28da40e8667fe2f30ccba8"
+      }
+    }
+  }
+}
