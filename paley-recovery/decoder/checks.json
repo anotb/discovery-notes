@@ -1,0 +1,49 @@
+{
+  "3": {
+    "radius": 0,
+    "words": 2,
+    "orbits": 1
+  },
+  "7": {
+    "radius": 1,
+    "words": 14,
+    "orbits": 7
+  },
+  "11": {
+    "radius": 1,
+    "words": 22,
+    "orbits": 11
+  },
+  "19": {
+    "radius": 2,
+    "words": 344,
+    "orbits": 172
+  },
+  "23": {
+    "radius": 2,
+    "words": 508,
+    "orbits": 254
+  },
+  "31": {
+    "radius": 2,
+    "words": 932,
+    "orbits": 466
+  },
+  "43": {
+    "radius": 3,
+    "words": 24768,
+    "orbits": 12384
+  },
+  "599": {
+    "blind_reconstructions": 256,
+    "nullities": [
+      1
+    ],
+    "seconds": 0.23060629999963567
+  },
+  "outside_ball": {
+    "p": 31,
+    "bits": "1000010010110011111000110111010",
+    "min_affine_signed_distance": 10
+  }
+}

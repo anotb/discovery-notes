@@ -24,6 +24,11 @@ jobs:
         run: python3 glass-cutting/verify.py
       - name: Reconstruct all hospital schedules and run the official validator
         run: python3 hospital-scheduling/replay.py --all --official
+      - name: Recover edited Paley signals from their cyclic autocorrelations
+        run: |
+          python3 paley-recovery/check.py
+          python3 paley-recovery/decoder/test_inverse.py
+          python3 paley-recovery/even-character/check.py
 
   quantum:
     runs-on: ubuntu-24.04
