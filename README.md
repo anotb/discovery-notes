@@ -20,6 +20,7 @@ R. S. McMillan and Spacewatch took these three images at Kitt Peak in 2008. A fa
 
 | Experiment | Result | Evidence |
 | --- | --- | --- |
+| Select a median | A 5×5 image window takes 88 comparisons in 13 layers. The 58- and 60-input circuits need one fewer layer than the fastest in the comparison archive. | [All ten circuits and proofs](median-networks/) |
 | Simulate string breaking | In a noiseless 49-link reconstruction, changing the matter-creation energy changes eight-step connectivity by at least 66.24 percentage points. Across one period the four- and eight-step curves cross at least six times. | [Curves and certified crossings](string-breaking/resonances/crossover/) · [Original-route probability](string-breaking/certified/) |
 | Recover a signal from its Fourier magnitudes | For a 599-entry Paley sequence with a known center and orientation, up to 12 flipped signs can be recovered from exact autocorrelation, up to signed reversal. The proof extends to a class of primes, with a companion result for even quadratic characters. | [Proof and decoders](paley-recovery/) |
 | Search for a Hadamard matrix of order 2,396 | Testing 215,281,801 normalized quintics rules out a cyclic construction with one Paley row and two additional polynomial-character rows of degree at most five. The fourth row can be any binary row. The unrestricted problem remains open. | [Coverage, witnesses and positive controls](hadamard-2396/) |
