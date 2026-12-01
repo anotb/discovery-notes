@@ -2,9 +2,15 @@
 
 **Rahil Banthia**
 
-I use teams of research agents and a GPU at home to work on open problems in quantum computing, physics, scheduling and engineering. For the hospital benchmark, I split the work between finding room in the operating theatres and proving how many operations the surgeons could possibly do.
+I use teams of research agents and a GPU at home to work on open problems in quantum computing, physics, scheduling and engineering.
 
-## Five experiments
+## Some of the experiments
+
+**Can you spot the asteroid six days before its first listed observation?** R. S. McMillan and Spacewatch took these three exposures at Kitt Peak in 2008. We found a candidate for asteroid 2008 UB7 in all three. One agent followed the predicted track. Another tried nearly 15,000 wrong tracks through the same images. The first and last positions predicted the dot in the middle frame to within half an arcsecond. I sent the measurements to the Minor Planet Center for review. [The three images and astrometry](asteroid-2008-ub7/)
+
+[![Three Spacewatch exposures blink in sequence. A faint dot moves between the cyan marks while the stars stay fixed.](asteroid-2008-ub7/ub7.gif)](asteroid-2008-ub7/)
+
+*The cyan marks follow the predicted position of 2008 UB7 over 43 minutes. The lower panel subtracts the stationary sky. Images by R. S. McMillan and Spacewatch.*
 
 - **How many patients can get surgery in four weeks?** Uran Lajçi and Kadri Sylejmani scheduled 588 operations for m28, a simulated hospital in the Integrated Healthcare Timetabling Competition. We kept all 588 patients, moved ten dates and admitted one more person without booking any more operating-room days. Then we proved that 589 is the most anyone can fit. Three gaps in one surgeon’s calendar account for the limit. [Schedule and proof](hospital-scheduling/m28-589/)
 
@@ -13,12 +19,6 @@ I use teams of research agents and a GPU at home to work on open problems in qua
 - **When does a shell of 32 charges buckle?** David Wales and Sidika Ulker catalogued this arrangement on a sphere. Fowler and colleagues identified five ways its shortest links can flex. We included the forces between all 496 pairs and proved that, as the repulsion gets shorter in range, the shell loses stability in five directions at once. We found the transition for both screened Coulomb and power-law repulsion. [Critical values and proof](charged-shell/)
 
 - **Can a wind farm beat the published layout from every direction?** Thomas and colleagues compared eight ways to place 81 offshore turbines. We found a layout that beats their best for every wind direction under the study’s wind-speed assumptions. A different layout gave a bigger gain on the original benchmark, then lost on the longer of two Dutch buoy records. [All-direction result](wind-layout/continuous-directions/) · [Buoy experiment](wind-layout/observed-winds/) · [Discussion with the study’s lead author](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/issues/1#issuecomment-7317023363)
-
-- **Can you spot the asteroid six days before its first listed observation?** R. S. McMillan and Spacewatch took these three exposures at Kitt Peak in 2008. We found a candidate for asteroid 2008 UB7 in all three. One agent followed the predicted track. Another tried nearly 15,000 wrong tracks through the same images. The first and last positions predicted the dot in the middle frame to within half an arcsecond. I sent the measurements to the Minor Planet Center for review. [The three images and astrometry](asteroid-2008-ub7/)
-
-[![Three Spacewatch exposures blink in sequence. A faint dot moves between the cyan marks while the stars stay fixed.](asteroid-2008-ub7/ub7.gif)](asteroid-2008-ub7/)
-
-*The cyan marks follow the predicted position of 2008 UB7 over 43 minutes. The lower panel subtracts the stationary sky. Images by R. S. McMillan and Spacewatch.*
 
 ## Results by field
 
