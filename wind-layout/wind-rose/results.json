@@ -1,0 +1,1106 @@
+{
+  "nominal_gain_mwh": 1851.0689450531443,
+  "raw_joint_probability_sum": 0.9999999999817569,
+  "min_max_original_direction_marginal": [
+    0.0014056961251937168,
+    0.004017068373175595
+  ],
+  "direction_gain_mw_range": [
+    -11.118367180417568,
+    7.53190922250279
+  ],
+  "joint_gain_mw_range": [
+    -38.83341639830326,
+    26.52361111060509
+  ],
+  "direction_fixed_conditionals": {
+    "tie": {
+      "tv": 0.011442950012820275,
+      "dual_lower_bound_tv": 0.011442950012820275,
+      "dual_slope_mw": 18.31418834388431,
+      "final_gain_mwh": 2.2534691404256628e-13,
+      "receiver": {
+        "direction_deg": 248
+      },
+      "receiver_gain_mw": -11.118367180417568,
+      "receiver_probability_before": 0.0039047114592619062,
+      "receiver_probability_after": 0.015347661472082183,
+      "donors": [
+        {
+          "source": {
+            "direction_deg": 110
+          },
+          "mass": 0.002813861633409608
+        },
+        {
+          "source": {
+            "direction_deg": 290
+          },
+          "mass": 0.003756548494799794
+        },
+        {
+          "source": {
+            "direction_deg": 109
+          },
+          "mass": 0.0028126269420390903
+        },
+        {
+          "source": {
+            "direction_deg": 291
+          },
+          "mass": 0.002059912942571783
+        }
+      ],
+      "independent_lp_tv": 0.011442950012820276
+    },
+    "pointwise_reweighting": {
+      "tie": {
+        "smallest_max_fractional_bin_change": 0.07739103078649986,
+        "median_gain_mw": 1.1905501684683193,
+        "tv": 0.0385898804044802,
+        "smallest_density_ratio": 0.9226089692135,
+        "largest_density_ratio": 1.0773910307864998,
+        "final_gain_mwh": -7.053831243660793e-14
+      },
+      "minus_one_mwh": {
+        "smallest_max_fractional_bin_change": 0.07743283961863079,
+        "median_gain_mw": 1.1905501684683193,
+        "tv": 0.03861072775352553,
+        "smallest_density_ratio": 0.9225671603813691,
+        "largest_density_ratio": 1.0774328396186308,
+        "final_gain_mwh": -0.9999999999999182
+      }
+    },
+    "minus_one_mwh": {
+      "tv": 0.011449183171997088,
+      "dual_lower_bound_tv": 0.011449183171997088,
+      "dual_slope_mw": 18.31418834388431,
+      "final_gain_mwh": -1.0000000000000542,
+      "receiver": {
+        "direction_deg": 248
+      },
+      "receiver_gain_mw": -11.118367180417568,
+      "receiver_probability_before": 0.0039047114592619062,
+      "receiver_probability_after": 0.015353894631258995,
+      "donors": [
+        {
+          "source": {
+            "direction_deg": 110
+          },
+          "mass": 0.002813861633409608
+        },
+        {
+          "source": {
+            "direction_deg": 290
+          },
+          "mass": 0.003756548494799794
+        },
+        {
+          "source": {
+            "direction_deg": 109
+          },
+          "mass": 0.0028126269420390903
+        },
+        {
+          "source": {
+            "direction_deg": 291
+          },
+          "mass": 0.0020661461017485957
+        }
+      ],
+      "independent_lp_tv": 0.01144918317199709
+    }
+  },
+  "joint": {
+    "tie": {
+      "tv": 0.0033647271291055102,
+      "dual_lower_bound_tv": 0.0033647271291055102,
+      "dual_slope_mw": 60.712590910225,
+      "final_gain_mwh": 9.725553695716371e-13,
+      "receiver": {
+        "direction_deg": 74,
+        "speed_m_s": 16.8
+      },
+      "receiver_gain_mw": -38.83341639830326,
+      "receiver_probability_before": 1.7674783737646796e-05,
+      "receiver_probability_after": 0.0033824019128431567,
+      "donors": [
+        {
+          "source": {
+            "direction_deg": 290,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.00032936721110674835
+        },
+        {
+          "source": {
+            "direction_deg": 289,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.0003294219562690742
+        },
+        {
+          "source": {
+            "direction_deg": 349,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.0001235898508935166
+        },
+        {
+          "source": {
+            "direction_deg": 350,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.00011980787151526291
+        },
+        {
+          "source": {
+            "direction_deg": 291,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.00032931245287462794
+        },
+        {
+          "source": {
+            "direction_deg": 169,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.0002148940767982665
+        },
+        {
+          "source": {
+            "direction_deg": 109,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.000277015432016156
+        },
+        {
+          "source": {
+            "direction_deg": 110,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.0002782903504929652
+        },
+        {
+          "source": {
+            "direction_deg": 290,
+            "speed_m_s": 10.59
+          },
+          "mass": 0.0003702135009691958
+        },
+        {
+          "source": {
+            "direction_deg": 288,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.0003294766876103267
+        },
+        {
+          "source": {
+            "direction_deg": 289,
+            "speed_m_s": 10.59
+          },
+          "mass": 0.00037014133019094375
+        },
+        {
+          "source": {
+            "direction_deg": 170,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.00021748586828412904
+        },
+        {
+          "source": {
+            "direction_deg": 172,
+            "speed_m_s": 13.07
+          },
+          "mass": 7.571054008429744e-05
+        }
+      ],
+      "independent_lp_tv": 0.00336472712910551
+    },
+    "pointwise_reweighting": {
+      "tie": {
+        "smallest_max_fractional_bin_change": 0.06321338537099778,
+        "median_gain_mw": 0.004785315834799596,
+        "tv": 0.03160134626125925,
+        "smallest_density_ratio": 0.9367866146290021,
+        "largest_density_ratio": 1.063213385370998,
+        "final_gain_mwh": 1.337263633161001e-12
+      },
+      "minus_one_mwh": {
+        "smallest_max_fractional_bin_change": 0.063247535036541,
+        "median_gain_mw": 0.004785315834799596,
+        "tv": 0.03161841820574069,
+        "smallest_density_ratio": 0.9367524649634589,
+        "largest_density_ratio": 1.0632475350365411,
+        "final_gain_mwh": -0.9999999999990639
+      }
+    },
+    "minus_one_mwh": {
+      "tv": 0.003366607385728232,
+      "dual_lower_bound_tv": 0.003366607385728232,
+      "dual_slope_mw": 60.712590910225,
+      "final_gain_mwh": -0.999999999999307,
+      "receiver": {
+        "direction_deg": 74,
+        "speed_m_s": 16.8
+      },
+      "receiver_gain_mw": -38.83341639830326,
+      "receiver_probability_before": 1.7674783737646796e-05,
+      "receiver_probability_after": 0.0033842821694658786,
+      "donors": [
+        {
+          "source": {
+            "direction_deg": 290,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.00032936721110674835
+        },
+        {
+          "source": {
+            "direction_deg": 289,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.0003294219562690742
+        },
+        {
+          "source": {
+            "direction_deg": 349,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.0001235898508935166
+        },
+        {
+          "source": {
+            "direction_deg": 350,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.00011980787151526291
+        },
+        {
+          "source": {
+            "direction_deg": 291,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.00032931245287462794
+        },
+        {
+          "source": {
+            "direction_deg": 169,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.0002148940767982665
+        },
+        {
+          "source": {
+            "direction_deg": 109,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.000277015432016156
+        },
+        {
+          "source": {
+            "direction_deg": 110,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.0002782903504929652
+        },
+        {
+          "source": {
+            "direction_deg": 290,
+            "speed_m_s": 10.59
+          },
+          "mass": 0.0003702135009691958
+        },
+        {
+          "source": {
+            "direction_deg": 288,
+            "speed_m_s": 11.83
+          },
+          "mass": 0.0003294766876103267
+        },
+        {
+          "source": {
+            "direction_deg": 289,
+            "speed_m_s": 10.59
+          },
+          "mass": 0.00037014133019094375
+        },
+        {
+          "source": {
+            "direction_deg": 170,
+            "speed_m_s": 13.07
+          },
+          "mass": 0.00021748586828412904
+        },
+        {
+          "source": {
+            "direction_deg": 172,
+            "speed_m_s": 13.07
+          },
+          "mass": 7.759079670701935e-05
+        }
+      ],
+      "independent_lp_tv": 0.0033666073857282317
+    }
+  },
+  "adjacent_preserve_speed": {
+    "tie": {
+      "feasible": true,
+      "minimum_mass_moved_one_degree": 0.14763329532916114,
+      "lp_objective": 0.14763329532916117,
+      "dual_lower_bound_mass": 0.14763329532916114,
+      "dual_slope_mw": 1.1291563758422123,
+      "final_gain_mwh": 4.862776847858186e-13,
+      "minimum_possible_gain_mwh": -3499.247074967905,
+      "joint_tv": 0.05779708029709147,
+      "transfers": [
+        {
+          "origin": 180,
+          "destination": 181,
+          "mass": 0.0029002900287657825
+        },
+        {
+          "origin": 253,
+          "destination": 252,
+          "mass": 0.003863657971192196
+        },
+        {
+          "origin": 87,
+          "destination": 88,
+          "mass": 0.0021131742802182364
+        },
+        {
+          "origin": 177,
+          "destination": 178,
+          "mass": 0.0028002800280538874
+        },
+        {
+          "origin": 179,
+          "destination": 180,
+          "mass": 0.002866953362341865
+        },
+        {
+          "origin": 178,
+          "destination": 179,
+          "mass": 0.0028336166950545276
+        },
+        {
+          "origin": 0,
+          "destination": 1,
+          "mass": 0.0017335066842067088
+        },
+        {
+          "origin": 237,
+          "destination": 238,
+          "mass": 0.003992991891455317
+        },
+        {
+          "origin": 254,
+          "destination": 253,
+          "mass": 0.003854706459141414
+        },
+        {
+          "origin": 88,
+          "destination": 89,
+          "mass": 0.002144041564046194
+        },
+        {
+          "origin": 176,
+          "destination": 177,
+          "mass": 0.0027669433604998565
+        },
+        {
+          "origin": 268,
+          "destination": 269,
+          "mass": 0.003729385283529592
+        },
+        {
+          "origin": 107,
+          "destination": 106,
+          "mass": 0.002777746911099743
+        },
+        {
+          "origin": 108,
+          "destination": 107,
+          "mass": 0.002811392250668573
+        },
+        {
+          "origin": 252,
+          "destination": 251,
+          "mass": 0.003872609483241188
+        },
+        {
+          "origin": 359,
+          "destination": 0,
+          "mass": 0.0017804249564644205
+        },
+        {
+          "origin": 287,
+          "destination": 286,
+          "mass": 0.0037534617667488463
+        },
+        {
+          "origin": 288,
+          "destination": 287,
+          "mass": 0.003755931148738943
+        },
+        {
+          "origin": 236,
+          "destination": 237,
+          "mass": 0.004001017384961974
+        },
+        {
+          "origin": 116,
+          "destination": 117,
+          "mass": 0.0028212697821969673
+        },
+        {
+          "origin": 86,
+          "destination": 87,
+          "mass": 0.0020823069955450075
+        },
+        {
+          "origin": 72,
+          "destination": 71,
+          "mass": 0.001650165016366738
+        },
+        {
+          "origin": 98,
+          "destination": 97,
+          "mass": 0.0024749388512125513
+        },
+        {
+          "origin": 267,
+          "destination": 268,
+          "mass": 0.0037383367982061614
+        },
+        {
+          "origin": 357,
+          "destination": 358,
+          "mass": 0.0018742615004457151
+        },
+        {
+          "origin": 115,
+          "destination": 116,
+          "mass": 0.002820035089980192
+        },
+        {
+          "origin": 73,
+          "destination": 72,
+          "mass": 0.0016810323004554015
+        },
+        {
+          "origin": 266,
+          "destination": 267,
+          "mass": 0.0037472883091461844
+        },
+        {
+          "origin": 181,
+          "destination": 182,
+          "mass": 0.002934861387426847
+        },
+        {
+          "origin": 190,
+          "destination": 189,
+          "mass": 0.003246003612766167
+        },
+        {
+          "origin": 175,
+          "destination": 176,
+          "mass": 0.0027336066940526036
+        },
+        {
+          "origin": 278,
+          "destination": 277,
+          "mass": 0.003731237320957936
+        },
+        {
+          "origin": 182,
+          "destination": 183,
+          "mass": 0.002969432745500939
+        },
+        {
+          "origin": 279,
+          "destination": 278,
+          "mass": 0.0037337067036984774
+        },
+        {
+          "origin": 56,
+          "destination": 57,
+          "mass": 0.0014328593354856738
+        },
+        {
+          "origin": 83,
+          "destination": 82,
+          "mass": 0.0019897051427932282
+        },
+        {
+          "origin": 1,
+          "destination": 2,
+          "mass": 0.0017174556962182344
+        },
+        {
+          "origin": 99,
+          "destination": 98,
+          "mass": 0.0025085841920491313
+        },
+        {
+          "origin": 57,
+          "destination": 58,
+          "mass": 0.001446440940272079
+        },
+        {
+          "origin": 296,
+          "destination": 297,
+          "mass": 0.003758400531855571
+        },
+        {
+          "origin": 289,
+          "destination": 288,
+          "mass": 0.0037562398212059164
+        },
+        {
+          "origin": 205,
+          "destination": 204,
+          "mass": 0.0036781455924041126
+        },
+        {
+          "origin": 114,
+          "destination": 115,
+          "mass": 0.002818800398609799
+        },
+        {
+          "origin": 241,
+          "destination": 242,
+          "mass": 0.003960889916224368
+        },
+        {
+          "origin": 238,
+          "destination": 239,
+          "mass": 0.003984966397150061
+        },
+        {
+          "origin": 71,
+          "destination": 70,
+          "mass": 0.0016365834116210773
+        },
+        {
+          "origin": 189,
+          "destination": 188,
+          "mass": 0.003211432255037418
+        },
+        {
+          "origin": 358,
+          "destination": 359,
+          "mass": 0.0018273432283660465
+        },
+        {
+          "origin": 2,
+          "destination": 3,
+          "mass": 0.0017014047082329704
+        },
+        {
+          "origin": 269,
+          "destination": 270,
+          "mass": 0.0037204337714680682
+        },
+        {
+          "origin": 263,
+          "destination": 262,
+          "mass": 0.003774142848339328
+        },
+        {
+          "origin": 277,
+          "destination": 276,
+          "mass": 0.00011885252344090621
+        }
+      ]
+    },
+    "minus_one_mwh": {
+      "feasible": true,
+      "minimum_mass_moved_one_degree": 0.1477343931519108,
+      "lp_objective": 0.14773439315191084,
+      "dual_lower_bound_mass": 0.1477343931519108,
+      "dual_slope_mw": 1.1291563758422123,
+      "final_gain_mwh": -0.9999999999995501,
+      "minimum_possible_gain_mwh": -3499.247074967905,
+      "joint_tv": 0.05779708029709147,
+      "transfers": [
+        {
+          "origin": 180,
+          "destination": 181,
+          "mass": 0.0029002900287657825
+        },
+        {
+          "origin": 253,
+          "destination": 252,
+          "mass": 0.003863657971192196
+        },
+        {
+          "origin": 87,
+          "destination": 88,
+          "mass": 0.0021131742802182364
+        },
+        {
+          "origin": 177,
+          "destination": 178,
+          "mass": 0.0028002800280538874
+        },
+        {
+          "origin": 179,
+          "destination": 180,
+          "mass": 0.002866953362341865
+        },
+        {
+          "origin": 178,
+          "destination": 179,
+          "mass": 0.0028336166950545276
+        },
+        {
+          "origin": 0,
+          "destination": 1,
+          "mass": 0.0017335066842067088
+        },
+        {
+          "origin": 237,
+          "destination": 238,
+          "mass": 0.003992991891455317
+        },
+        {
+          "origin": 254,
+          "destination": 253,
+          "mass": 0.003854706459141414
+        },
+        {
+          "origin": 88,
+          "destination": 89,
+          "mass": 0.002144041564046194
+        },
+        {
+          "origin": 176,
+          "destination": 177,
+          "mass": 0.0027669433604998565
+        },
+        {
+          "origin": 268,
+          "destination": 269,
+          "mass": 0.003729385283529592
+        },
+        {
+          "origin": 107,
+          "destination": 106,
+          "mass": 0.002777746911099743
+        },
+        {
+          "origin": 108,
+          "destination": 107,
+          "mass": 0.002811392250668573
+        },
+        {
+          "origin": 252,
+          "destination": 251,
+          "mass": 0.003872609483241188
+        },
+        {
+          "origin": 359,
+          "destination": 0,
+          "mass": 0.0017804249564644205
+        },
+        {
+          "origin": 287,
+          "destination": 286,
+          "mass": 0.0037534617667488463
+        },
+        {
+          "origin": 288,
+          "destination": 287,
+          "mass": 0.003755931148738943
+        },
+        {
+          "origin": 236,
+          "destination": 237,
+          "mass": 0.004001017384961974
+        },
+        {
+          "origin": 116,
+          "destination": 117,
+          "mass": 0.0028212697821969673
+        },
+        {
+          "origin": 86,
+          "destination": 87,
+          "mass": 0.0020823069955450075
+        },
+        {
+          "origin": 72,
+          "destination": 71,
+          "mass": 0.001650165016366738
+        },
+        {
+          "origin": 98,
+          "destination": 97,
+          "mass": 0.0024749388512125513
+        },
+        {
+          "origin": 267,
+          "destination": 268,
+          "mass": 0.0037383367982061614
+        },
+        {
+          "origin": 357,
+          "destination": 358,
+          "mass": 0.0018742615004457151
+        },
+        {
+          "origin": 115,
+          "destination": 116,
+          "mass": 0.002820035089980192
+        },
+        {
+          "origin": 73,
+          "destination": 72,
+          "mass": 0.0016810323004554015
+        },
+        {
+          "origin": 266,
+          "destination": 267,
+          "mass": 0.0037472883091461844
+        },
+        {
+          "origin": 181,
+          "destination": 182,
+          "mass": 0.002934861387426847
+        },
+        {
+          "origin": 190,
+          "destination": 189,
+          "mass": 0.003246003612766167
+        },
+        {
+          "origin": 175,
+          "destination": 176,
+          "mass": 0.0027336066940526036
+        },
+        {
+          "origin": 278,
+          "destination": 277,
+          "mass": 0.003731237320957936
+        },
+        {
+          "origin": 182,
+          "destination": 183,
+          "mass": 0.002969432745500939
+        },
+        {
+          "origin": 279,
+          "destination": 278,
+          "mass": 0.0037337067036984774
+        },
+        {
+          "origin": 56,
+          "destination": 57,
+          "mass": 0.0014328593354856738
+        },
+        {
+          "origin": 83,
+          "destination": 82,
+          "mass": 0.0019897051427932282
+        },
+        {
+          "origin": 1,
+          "destination": 2,
+          "mass": 0.0017174556962182344
+        },
+        {
+          "origin": 99,
+          "destination": 98,
+          "mass": 0.0025085841920491313
+        },
+        {
+          "origin": 57,
+          "destination": 58,
+          "mass": 0.001446440940272079
+        },
+        {
+          "origin": 296,
+          "destination": 297,
+          "mass": 0.003758400531855571
+        },
+        {
+          "origin": 289,
+          "destination": 288,
+          "mass": 0.0037562398212059164
+        },
+        {
+          "origin": 205,
+          "destination": 204,
+          "mass": 0.0036781455924041126
+        },
+        {
+          "origin": 114,
+          "destination": 115,
+          "mass": 0.002818800398609799
+        },
+        {
+          "origin": 241,
+          "destination": 242,
+          "mass": 0.003960889916224368
+        },
+        {
+          "origin": 238,
+          "destination": 239,
+          "mass": 0.003984966397150061
+        },
+        {
+          "origin": 71,
+          "destination": 70,
+          "mass": 0.0016365834116210773
+        },
+        {
+          "origin": 189,
+          "destination": 188,
+          "mass": 0.003211432255037418
+        },
+        {
+          "origin": 358,
+          "destination": 359,
+          "mass": 0.0018273432283660465
+        },
+        {
+          "origin": 2,
+          "destination": 3,
+          "mass": 0.0017014047082329704
+        },
+        {
+          "origin": 269,
+          "destination": 270,
+          "mass": 0.0037204337714680682
+        },
+        {
+          "origin": 263,
+          "destination": 262,
+          "mass": 0.003774142848339328
+        },
+        {
+          "origin": 277,
+          "destination": 276,
+          "mass": 0.00021995034619057705
+        }
+      ]
+    }
+  },
+  "circular_w1_fixed_conditionals": {
+    "tie": {
+      "earthmover_degrees": 0.12100554404969219,
+      "lp_objective": 0.12100554404969205,
+      "dual_lower_bound_degrees": 0.12100554404969203,
+      "dual_beta_degrees_per_mw": 0.6350288287695406,
+      "direction_tv": 0.05289101654793875,
+      "final_gain_mwh": 6.810116209096205e-14,
+      "nonzero_edge_flows": [
+        {
+          "from": 0,
+          "to": 1,
+          "mass": 0.0035139316406711373
+        },
+        {
+          "from": 86,
+          "to": 87,
+          "mass": 0.0020823069955450057
+        },
+        {
+          "from": 87,
+          "to": 88,
+          "mass": 0.0041954812757632465
+        },
+        {
+          "from": 88,
+          "to": 89,
+          "mass": 0.006339522839809438
+        },
+        {
+          "from": 175,
+          "to": 176,
+          "mass": 0.002733606694052603
+        },
+        {
+          "from": 176,
+          "to": 177,
+          "mass": 0.005500550054552456
+        },
+        {
+          "from": 177,
+          "to": 178,
+          "mass": 0.008300830082606344
+        },
+        {
+          "from": 178,
+          "to": 179,
+          "mass": 0.01113444677766087
+        },
+        {
+          "from": 179,
+          "to": 180,
+          "mass": 0.01400140014000272
+        },
+        {
+          "from": 180,
+          "to": 181,
+          "mass": 0.01690169016876848
+        },
+        {
+          "from": 236,
+          "to": 237,
+          "mass": 0.004001017384961974
+        },
+        {
+          "from": 237,
+          "to": 238,
+          "mass": 0.007994009276417281
+        },
+        {
+          "from": 268,
+          "to": 269,
+          "mass": 0.003729385283529591
+        },
+        {
+          "from": 359,
+          "to": 0,
+          "mass": 0.0017804249564644203
+        },
+        {
+          "from": 107,
+          "to": 106,
+          "mass": 0.005589139161768319
+        },
+        {
+          "from": 108,
+          "to": 107,
+          "mass": 0.0028113922506685725
+        },
+        {
+          "from": 252,
+          "to": 251,
+          "mass": 0.0088233381769745
+        },
+        {
+          "from": 253,
+          "to": 252,
+          "mass": 0.007718364430333652
+        },
+        {
+          "from": 254,
+          "to": 253,
+          "mass": 0.003854706459141419
+        }
+      ]
+    },
+    "minus_one_mwh": {
+      "earthmover_degrees": 0.12107803592512253,
+      "lp_objective": 0.12107803592512237,
+      "dual_lower_bound_degrees": 0.12107803592512235,
+      "dual_beta_degrees_per_mw": 0.6350288287695406,
+      "direction_tv": 0.05296350842336908,
+      "final_gain_mwh": -1.0000000000006848,
+      "nonzero_edge_flows": [
+        {
+          "from": 0,
+          "to": 1,
+          "mass": 0.003513931640671125
+        },
+        {
+          "from": 86,
+          "to": 87,
+          "mass": 0.0020823069955450057
+        },
+        {
+          "from": 87,
+          "to": 88,
+          "mass": 0.004195481275763215
+        },
+        {
+          "from": 88,
+          "to": 89,
+          "mass": 0.006339522839809438
+        },
+        {
+          "from": 175,
+          "to": 176,
+          "mass": 0.0027336066940526044
+        },
+        {
+          "from": 176,
+          "to": 177,
+          "mass": 0.005500550054552461
+        },
+        {
+          "from": 177,
+          "to": 178,
+          "mass": 0.008300830082606354
+        },
+        {
+          "from": 178,
+          "to": 179,
+          "mass": 0.01113444677766088
+        },
+        {
+          "from": 179,
+          "to": 180,
+          "mass": 0.014001400140002727
+        },
+        {
+          "from": 180,
+          "to": 181,
+          "mass": 0.016901690168768472
+        },
+        {
+          "from": 236,
+          "to": 237,
+          "mass": 0.004001017384961974
+        },
+        {
+          "from": 237,
+          "to": 238,
+          "mass": 0.007994009276417295
+        },
+        {
+          "from": 268,
+          "to": 269,
+          "mass": 0.003729385283529591
+        },
+        {
+          "from": 359,
+          "to": 0,
+          "mass": 0.0017804249564644186
+        },
+        {
+          "from": 107,
+          "to": 106,
+          "mass": 0.005589139161768316
+        },
+        {
+          "from": 108,
+          "to": 107,
+          "mass": 0.0028113922506685725
+        },
+        {
+          "from": 252,
+          "to": 251,
+          "mass": 0.008895830052404848
+        },
+        {
+          "from": 253,
+          "to": 252,
+          "mass": 0.007718364430333652
+        },
+        {
+          "from": 254,
+          "to": 253,
+          "mass": 0.0038547064591414127
+        }
+      ]
+    }
+  }
+}
