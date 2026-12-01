@@ -1,0 +1,12 @@
+{
+  "target": "Frozen wider-band 100 nm Bayer router versus its archived parent, without refitting.",
+  "parent_sha256": "2af51093114c8180f7539879f218ec9cab96098a682e6c37538f716f58c18df2",
+  "candidate_sha256": "6a602ca494600133ded10b4dfd961977fca6541fdf7a5daae86d8782ac08933d",
+  "wavelengths_nm": [433,467,533,567,633,667],
+  "aperture": "Uniform power per unit area of an air-side circular sine pupil, rho=sin(theta)/NA, NA=sqrt(3/2)*sin(8 degrees). Outer angle chosen to reuse previously computed and validated cardinal rays.",
+  "radial_rule": "Two-point Gauss-Radau in u=rho^2 on [0,1], nodes 0,2/3 with weights 1/4,3/4. This integrates radial polynomials in u through degree 2. Ring incidence theta=8 degrees.",
+  "azimuth_rule": "Uniform eight-azimuth trapezoid at phi=0,45,90,135,180,225,270,315 degrees. Parent and candidate are x/y reflection symmetric including blue/red and summed green detectors. Orbit representatives and multiplicities: 0 x2 (also 90); 180 x2 (also 270); 45 x1; 135 x2 (also 315); 225 x1.",
+  "source": "Official invrs_gym response, 1000 requested Fourier terms, CPU x64. Physical unpolarized illumination implemented by coherent excitation of mutually orthogonal unit transverse s,p magnetic fields per ray, separate incident power normalization. Cartesian source channels are already uncoupled for principal-axis rays, which can be reused after equally weighting both.",
+  "comparison": "Average pupil weights, polarizations, and the two wavelengths per band before taking the minimum of blue quadrant 0, green quadrants 1+2, red quadrant 3. Record four-cardinal and four-diagonal subsets as angular quadrature sensitivity; normal scores and previous opposite x-direction score as controls.",
+  "verification": "Directly solve parent and candidate for all three missing diagonal directions, bounding maximum four logical CPUs; per-pol R+T closure threshold 0.01 as in the previous panel; retry once on flag. Also verify normal and +x archives with one direct rotated-source smoke evaluation on an existing condition. No angular or Fourier convergence claim."
+}

@@ -16,6 +16,8 @@ After the design was frozen, an independent check used six previously unused wav
 
 The same design was tested at **8° incidence** along the positive and negative x directions. Averaging the directions before scoring the weakest color gives **42.0881% for the parent and 42.4647% for this design**, a gain of 0.377 percentage points. Both results are lower than at normal incidence. This tests two specified incoming directions. [Off-axis simulations and assumptions](incidence/)
 
+At an azimuth of 45° and the same 8° tilt, the weakest color falls from **44.9305% to 39.8161%**. Averaging over a nine-point circular pupil at one Fourier resolution gives **43.0838% to 43.7311%**. The changes with direction matter for any proposed lens. [Sampled pupil, angular losses and replay](pupil/)
+
 Run the following command from this directory.
 
 ```sh

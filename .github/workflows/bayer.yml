@@ -33,3 +33,4 @@ jobs:
           python bayer-sorter/wider-band/check.py --geometry-only
           python bayer-sorter/wider-band/validation/read_result.py
           python bayer-sorter/wider-band/incidence/report.py
+          python bayer-sorter/wider-band/pupil/analyze.py

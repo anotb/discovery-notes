@@ -1,0 +1,5 @@
+{
+  "role": "Secondary pupil-edge diagnostic; these rows do not enter the primary pupil quadrature.",
+  "panel": "At the actual rim of the declared sine pupil, solve 667 nm, the longer wavelength of the red band that limited both devices' earlier normal and two-ray averages. With ambient theta=asin(NA), test azimuths 0 and 180 degrees in both devices, each direction and their equal average.",
+  "comparison": "Compare red-quadrant collection with the archived normal incidence and with its previously computed values at 8 degrees in the same two azimuths. An improvement in the primary mean need not hold at each pupil-edge point."
+}
