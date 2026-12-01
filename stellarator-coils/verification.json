@@ -1,0 +1,126 @@
+{
+  "boundary_id": "DD5W6a68jvRyK79r8YjN2nA",
+  "reference_coilset_id": "DXeaAF9Czb46iTJihSgYKM5",
+  "physical_coils": 30,
+  "unique_coils": 5,
+  "currents_A": [
+    349152.04304472415,
+    348211.60653025785,
+    343103.17083011987,
+    336988.62810812064,
+    339347.4663673314
+  ],
+  "fourier_field_mesh": {
+    "theta": 260,
+    "phi_per_half_period": 180,
+    "coil_nodes": 400,
+    "shift": 0.5
+  },
+  "polygon_field_mesh": {
+    "theta": 180,
+    "phi_per_half_period": 128,
+    "coil_nodes": 1024,
+    "shift": 0.2718
+  },
+  "reference": {
+    "fourier": {
+      "fourier_order": 7,
+      "mean_abs_normalized_field": 0.00157004346482582,
+      "area_weighted_rms_normalized_field": 0.0020104511521694918,
+      "max_abs_normalized_field": 0.009422018389176633,
+      "min_coil_coil_sampled_m": 0.043529028523552726,
+      "min_coil_plasma_sampled_m": 0.12800162276016785,
+      "max_curvature_sampled_per_m": 46.26556125351269,
+      "total_length_m": 87.83542429405422,
+      "mean_boundary_field_t": 1.9216297584854234
+    },
+    "polygon": {
+      "fourier_order": 7,
+      "mean_abs_normalized_field": 0.001566879271231079,
+      "area_weighted_rms_normalized_field": 0.0020067816200162176,
+      "max_abs_normalized_field": 0.009427358679116777,
+      "min_coil_coil_sampled_m": 0.04339687477837531,
+      "min_coil_plasma_sampled_m": 0.12804048559926884,
+      "max_curvature_sampled_per_m": 46.34286800631687,
+      "total_length_m": 87.83542429405422,
+      "mean_boundary_field_t": 1.9238435337287259
+    },
+    "geometry": {
+      "coil_nodes": 16384,
+      "surface_nodes_per_field_period": [
+        480,
+        640
+      ],
+      "min_coil_coil_lower_m": 0.04295293302535622,
+      "min_coil_coil_upper_m": 0.0433791502227111,
+      "min_coil_plasma_lower_m": 0.11805921943972669,
+      "min_coil_plasma_upper_m": 0.12797716531060854,
+      "max_curvature_lower_per_m": 46.34501509415009,
+      "max_curvature_upper_per_m": 51.05069561110733,
+      "min_speed_lower_m_per_rad": 0.10082348808477777
+    }
+  },
+  "candidate": {
+    "fourier": {
+      "fourier_order": 5,
+      "mean_abs_normalized_field": 0.0013915040452886108,
+      "area_weighted_rms_normalized_field": 0.0017078376271369182,
+      "max_abs_normalized_field": 0.008238594694733615,
+      "min_coil_coil_sampled_m": 0.044552916367172644,
+      "min_coil_plasma_sampled_m": 0.1453800589546653,
+      "max_curvature_sampled_per_m": 34.16308677806601,
+      "total_length_m": 87.71729024971356,
+      "mean_boundary_field_t": 1.9216963909604665
+    },
+    "polygon": {
+      "fourier_order": 5,
+      "mean_abs_normalized_field": 0.0013889679881801769,
+      "area_weighted_rms_normalized_field": 0.0017048718650276783,
+      "max_abs_normalized_field": 0.008239906694336647,
+      "min_coil_coil_sampled_m": 0.04448298911123794,
+      "min_coil_plasma_sampled_m": 0.1453829668736617,
+      "max_curvature_sampled_per_m": 34.18237743698647,
+      "total_length_m": 87.71729024971356,
+      "mean_boundary_field_t": 1.9239037713214475
+    },
+    "geometry": {
+      "coil_nodes": 16384,
+      "surface_nodes_per_field_period": [
+        480,
+        640
+      ],
+      "min_coil_coil_lower_m": 0.04411529378580331,
+      "min_coil_coil_upper_m": 0.04446397057438017,
+      "min_coil_plasma_lower_m": 0.13536837459517917,
+      "min_coil_plasma_upper_m": 0.1453521172313705,
+      "max_curvature_lower_per_m": 34.192786936558356,
+      "max_curvature_upper_per_m": 34.771078522893724,
+      "min_speed_lower_m_per_rad": 0.20686493237971193
+    }
+  },
+  "unoptimized_order_5_controls": {
+    "direct_truncation": {
+      "fourier_order": 5,
+      "mean_abs_normalized_field": 0.012635408040685255,
+      "area_weighted_rms_normalized_field": 0.01639512797636903,
+      "max_abs_normalized_field": 0.05061194340733351,
+      "min_coil_coil_sampled_m": 0.03090963576102288,
+      "min_coil_plasma_sampled_m": 0.12453810715512294,
+      "max_curvature_sampled_per_m": 25.544195679962623,
+      "total_length_m": 83.3817568682802,
+      "mean_boundary_field_t": 1.9225038972478277
+    },
+    "arclength_refit": {
+      "fourier_order": 5,
+      "mean_abs_normalized_field": 0.010261383116421023,
+      "area_weighted_rms_normalized_field": 0.014544711378484274,
+      "max_abs_normalized_field": 0.07098590662747029,
+      "min_coil_coil_sampled_m": 0.043085110694065495,
+      "min_coil_plasma_sampled_m": 0.12546034249470162,
+      "max_curvature_sampled_per_m": 16.98957006637928,
+      "total_length_m": 84.30843344424623,
+      "mean_boundary_field_t": 1.9224028363508203
+    }
+  },
+  "assertions_passed": true
+}
