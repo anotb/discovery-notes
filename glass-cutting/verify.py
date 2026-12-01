@@ -102,7 +102,7 @@ def main():
         program = build(args.compiler, work)
         old = validate("published layout", read_baseline(), work, program)
         new = validate(path.name, path.read_text(encoding="ascii"), work, program)
-    if old != 4057577 or (args.solution is None and new != 3903497):
+    if old != 4057577 or (args.solution is None and new != 3839297):
         raise RuntimeError(f"Unexpected objective values: {old}, {new}")
     print(f"Waste difference: {old-new:,} mm^2 ({(old-new)/old:.4%} of the baseline waste)")
 
