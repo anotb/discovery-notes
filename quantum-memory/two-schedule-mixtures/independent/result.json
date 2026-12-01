@@ -1,0 +1,23 @@
+{
+  "upstream_sha256": "26d63954b449e2c96b16fa5b3d45631e3e9b6059c96d2ee31656bed370cafd1a",
+  "certificate_sha256": "3102b784f35884c8ec07a0c8ec2c763b700782852fabb1d95fd92caf77493846",
+  "order_change_bits_common_forced_period_size": {
+    "(0, 45)": 256,
+    "(1, 15)": 200,
+    "(2, 15)": 200,
+    "(3, 1)": 48,
+    "(3, 3)": 476,
+    "(3, 9)": 204,
+    "(3, 15)": 2144,
+    "(3, 45)": 9192
+  },
+  "families": 48,
+  "branches": 96,
+  "local_readout_cases": 8544,
+  "distinct_parent_row_pair_signatures": 48,
+  "distinct_uniform_endpoints": 64,
+  "nonuniform_literal_schedules": 1688849860263840,
+  "all_distinct_literal_schedules": 1688849860263904,
+  "translation_aperiodic_literal_schedules": 1688849853953760,
+  "aperiodic_classes_modulo_translations_only": 37529996754528
+}

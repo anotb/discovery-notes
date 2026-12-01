@@ -47,6 +47,11 @@ jobs:
         run: python quantum-memory/verify.py /tmp/tropidist
       - name: Check all coefficients for three independent noise channels
         run: python quantum-memory/noise_channels.py /tmp/tropidist
+      - name: Verify the two-parent distance bound with both implementations
+        working-directory: quantum-memory/two-schedule-mixtures
+        run: |
+          python verify.py
+          python independent/check.py
       - name: Rebuild the six-cycle circuit and count both sectors
         working-directory: quantum-memory/six-cycle
         run: |
