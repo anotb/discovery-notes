@@ -15,6 +15,8 @@ These counts concern rules that sample the integrand at the same points for ever
 
 ## The six points
 
+![Top and side views of the six integration points. Four form a tilted square and two lie on the axis at different heights.](six-points.png)
+
 Use the pyramid with base $[-1,1]^2$ at $z=0$ and apex $(0,0,1)$. Write $t=1-z$, $u=x/t$ and $v=y/t$. For the volume-normalized integral, $u,v$ are independent uniform variables on $[-1,1]$ and $t$ has density $3t^2$ on $[0,1]$. Thus $E[t]=3/4$ and $E[t^2]=3/5$.
 
 Let $\tau=\sqrt{3/5}$, $a=\sqrt{2/3}$ and $b=\sqrt{2/9}$. Put four nodes at height coordinate $t=\tau$ with horizontal pairs $(a,b),(-b,a),(-a,-b),(b,-a)$. Each carries normalized weight $3/16$. The remaining mass $1/4$ goes on the axis. Its conditional mean must be $m=3(1-\tau)$ and its conditional second moment $3/5$. Take $l=1/10$ and $h=(3/5-lm)/(m-l)$. Place the fraction $(m-l)/(h-l)$ of the axial mass at $t=h$, the rest at $t=l$. Convert to physical coordinates with $(x,y,z)=(tu,tv,1-t)$ and multiply normalized weights by $4/3$.
