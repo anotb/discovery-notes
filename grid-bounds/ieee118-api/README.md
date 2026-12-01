@@ -1,6 +1,8 @@
 # A tighter global cost bound for the congested IEEE 118-bus grid
 
-The minimum generation cost on PGLib-OPF v23.07's **118-bus Active Power Increase case** is between **$245,867.270584 and $249,615.004913 per hour**. The October 2026 rigorous interval was about $25,751/h wide. The new interval is about **$3,748/h wide**, removing **85.45%** of that uncertainty. Its remaining relative width is **1.5014%** of the feasible upper endpoint. This is a stronger guarantee about the benchmark. No cheaper dispatch is claimed, and the exact global minimum remains unresolved. [Independent interval check](independent/) · [October catalogue](https://doi.org/10.5281/zenodo.23592205)
+The minimum generation cost on PGLib-OPF v23.07's **118-bus Active Power Increase case** is between **$247,179.777443 and $249,615.004913 per hour**. The October 2026 rigorous interval was about $25,751/h wide. The 13-region certificate narrows it to **$2,435.23/h**, removing **90.54%** of that uncertainty. The exact global minimum remains unresolved. [13-region lower bound](localization/subpercent/) · [Independently verified feasible upper bound](independent/) · [October catalogue](https://doi.org/10.5281/zenodo.23592205)
+
+## One certificate for the whole grid
 
 | Certificate or relaxation | Global lower bound, USD/h, rounded down |
 | --- | ---: |
@@ -16,6 +18,8 @@ The rows compare the certificates actually obtained at each stage. The differenc
 ## Four operating regions
 
 A further calculation bounds reactive generation at three buses and partitions the remaining possibilities into four overlapping closed regions. The worst of the four certificates raises the global lower bound to **$246,556.932727/h**. Combined with the same feasible upper bound, this leaves **$3,058.08/h** of uncertainty, about **1.225%** of the upper endpoint. The partition and all seven certificates can be checked offline. [Domain coverage, certificates and replay](localization/)
+
+Subdividing the weakest regions and solving for new multipliers in each child brought the gap below 1%. All **13** regions in the frozen partition prove a lower bound of at least **$247,179.777443/h**. The same feasible upper leaves **$2,435.23/h** of uncertainty, **0.9756%** of the upper endpoint and **90.54%** narrower than the October interval. [Frozen tree, 13 witnesses and offline checker](localization/subpercent/)
 
 ## Replay
 
