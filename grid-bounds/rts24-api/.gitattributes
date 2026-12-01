@@ -1,0 +1,2 @@
+inputs/*.m -text -whitespace
+inputs/lower-dual.json -text -whitespace

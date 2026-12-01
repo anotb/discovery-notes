@@ -1,4 +1,8 @@
-# Small-angle AC dispatch on the IEEE 57-bus and EPRI 39-bus cases
+# Global cost bounds for AC power dispatch
+
+On the congested IEEE 118-bus case, new current constraints reduce the certified range of possible minimum costs from roughly $25,751/h to **$3,748/h**, closing **85.45%** of the October 2026 gap. On IEEE RTS 24, the remaining uncertainty is **$6.91/h**, which fixes the v23.07 global optimum to the nearest $10. Each independent replay checks a feasible dispatch as well as a lower bound. [IEEE 118-bus result](ieee118-api/) · [IEEE RTS 24-bus result](rts24-api/)
+
+## Small-angle cases
 
 The global optima round to the published five significant digits on two PGLib-OPF v23.07 small-angle-difference cases. The new lower bounds below are checked with rational arithmetic and outward-rounded tangent bounds. The upper bounds are published feasible-point certificates from Daugherty, Ward and Ryan. Both upper certificates, including the unwrapped branch angles, were replayed on the same network files. Units throughout are US dollars per hour. [PGLib baseline](https://github.com/power-grid-lib/pglib-opf/blob/v23.07/BASELINE.md) · [Upper certificates and previous rigorous lower bounds](https://doi.org/10.5281/zenodo.23592205)
 
