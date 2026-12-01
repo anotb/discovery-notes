@@ -13,6 +13,10 @@ The minimum generation cost on PGLib-OPF v23.07's **118-bus Active Power Increas
 
 The rows compare the certificates actually obtained at each stage. The differences include numerical optimization quality. The largest improvement came from constraining the **current implied by the variable power injected at generator buses**. [Final rational witness](certificate.json) · [Exact rational endpoints](endpoints.json) · [Independent verification](independent/)
 
+## Four operating regions
+
+A further calculation bounds reactive generation at three buses and partitions the remaining possibilities into four overlapping closed regions. The worst of the four certificates raises the global lower bound to **$246,556.932727/h**. Combined with the same feasible upper bound, this leaves **$3,058.08/h** of uncertainty, about **1.225%** of the upper endpoint. The partition and all seven certificates can be checked offline. [Domain coverage, certificates and replay](localization/)
+
 ## Replay
 
 From this directory, run the rational checker with Python 3.10+ and python-flint. The checker uses the network file and integer witness included here, together with the shared AC-model routines in the parent directory. It needs no optimizer, network connection or GPU once the dependency is available.
