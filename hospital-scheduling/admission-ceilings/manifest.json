@@ -1,0 +1,88 @@
+{
+  "pin": "5f798445728f5d057cb9a4d854aa7ba61f8037a1",
+  "validator_source_sha256": "0b56fa75ea7de1d4a7e3dbd2d5b88e7ac779d69e4287e1247305d873a06a8afa",
+  "cases": {
+    "i19": {
+      "posted_cost": 42833,
+      "reference_path": "assets/files/solutions/public/IHTP/sol_i19.json",
+      "reference_sha256": "f9b6424596b4d4dfbe00985e104706821e906bee9ce9c0b061b11eb89795c1dd",
+      "instance_sha256": "8d5b640ace625978e634f0a94fa53d969720e83fc48b9ac3287fb3e3106dc50c",
+      "witness_patch_sha256": "06f1b771613e018c3b0e233577149a04335ef5b7c09323978dfa770c72662082",
+      "schedule_signature": "f8dc24eb36bca62daaec893990eee1bde13fbd7eb1f60a42f0d0afe83acdf726",
+      "original_admissions": 264,
+      "extra_admissions": 55,
+      "upper_bound": 55,
+      "original_solver_upper": 55,
+      "additional_room_nurse_links": 0,
+      "cost_comparison": {
+        "reference": {
+          "total": 42833,
+          "components": {
+            "RoomAgeMix": 143,
+            "RoomSkillLevel": 710,
+            "ContinuityOfCare": 7325,
+            "ExcessiveNurseWorkload": 590,
+            "OpenOperatingTheater": 1920,
+            "SurgeonTransfer": 130,
+            "PatientDelay": 8265,
+            "ElectiveUnscheduledPatients": 23750
+          }
+        },
+        "count_witness": {
+          "total": 54313,
+          "components": {
+            "RoomAgeMix": 233,
+            "RoomSkillLevel": 2210,
+            "ContinuityOfCare": 9740,
+            "ExcessiveNurseWorkload": 5800,
+            "OpenOperatingTheater": 2820,
+            "SurgeonTransfer": 440,
+            "PatientDelay": 23070,
+            "ElectiveUnscheduledPatients": 10000
+          }
+        }
+      }
+    },
+    "m29": {
+      "posted_cost": 48075,
+      "reference_path": "assets/files/solutions/hidden/IHTP/sol_m29.json",
+      "reference_sha256": "d08a538423005f5343df769007dd4528ee7d5e8c75b3f9acd86f770c3ad50271",
+      "instance_sha256": "bb5a0900c75654f0bf0db4470be6fe335be3ad63db141067e8c68fa0bf7d7a13",
+      "witness_patch_sha256": "863de08b3aee29fcd46916900c4489ca8a393ec9047168d260261d679a69c234",
+      "schedule_signature": "0581b665bf93d986a45cb575e93d77b90d49a92e8c9fed5ef2f092f5667a1ec6",
+      "original_admissions": 382,
+      "extra_admissions": 122,
+      "upper_bound": 126,
+      "original_solver_upper": 134,
+      "additional_room_nurse_links": 0,
+      "cost_comparison": {
+        "reference": {
+          "total": 48075,
+          "components": {
+            "RoomAgeMix": 60,
+            "RoomSkillLevel": 80,
+            "ContinuityOfCare": 2210,
+            "ExcessiveNurseWorkload": 0,
+            "OpenOperatingTheater": 3350,
+            "SurgeonTransfer": 300,
+            "PatientDelay": 4725,
+            "ElectiveUnscheduledPatients": 37350
+          }
+        },
+        "count_witness": {
+          "total": 78669,
+          "components": {
+            "RoomAgeMix": 1340,
+            "RoomSkillLevel": 3580,
+            "ContinuityOfCare": 3239,
+            "ExcessiveNurseWorkload": 7545,
+            "OpenOperatingTheater": 4650,
+            "SurgeonTransfer": 910,
+            "PatientDelay": 38355,
+            "ElectiveUnscheduledPatients": 19050
+          }
+        }
+      }
+    }
+  }
+}

@@ -4,6 +4,8 @@ The organizers later posted a lower-cost m28 schedule with 588 admissions. We ke
 
 Two other cases allow additional stays with the original patients’ dates, rooms and theatres fixed. Four more patients fit on m29 and two more on i19. Both complete schedules score below the posted references. [Added admissions and official replay](insertions/)
 
+Removing the cost limit gives a different answer. Exactly 55 extra complete stays can fit on i19 while every original patient keeps their placement. The 55-stay witness costs 54,313. On m29, 122 fit and at most 126 can fit under the same placement restriction. [Witnesses, staffing costs and upper bounds](admission-ceilings/)
+
 The organizers’ December 1 table contains two earlier schedules from this project, i17 at 39,685 and i19 at 42,833. Their posted JSON matches our submissions in every patient and nurse record. Both author cells in that snapshot are blank. [Posted files and matching checksums](posted-matches.json) · [Organizer table](https://ihtc2024.github.io/ihtp/index.html)
 
 ## Earlier 587-operation m28 reference
