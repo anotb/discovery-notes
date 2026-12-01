@@ -2,6 +2,8 @@
 
 Small experiments you can check. I used Codex agents to search, build candidate solutions, and try to break the results. Here are the files that survived those checks.
 
+**A six-cycle quantum memory benchmark.** We found a gate schedule with 16,586 minimum-weight fault sets, down from 16,605 on QArena's published baseline. Both schedules have circuit distance nine and use the same seven gate layers. The linked calculation reconstructs the circuit and counts both memory bases. [1.3 KB schedule and replay](quantum-memory/six-cycle/)
+
 ### Can you spot an asteroid six days before its first listed observation?
 
 [![Three Spacewatch exposures of the same patch of sky. The cyan marks follow the predicted asteroid position.](asteroid-2008-ub7/ub7.gif)](asteroid-2008-ub7/)

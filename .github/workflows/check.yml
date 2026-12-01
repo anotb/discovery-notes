@@ -22,7 +22,7 @@ jobs:
 
   quantum:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       OMP_NUM_THREADS: 2
       OPENBLAS_NUM_THREADS: 1
@@ -42,3 +42,9 @@ jobs:
         run: python quantum-memory/verify.py /tmp/tropidist
       - name: Check all coefficients for three independent noise channels
         run: python quantum-memory/noise_channels.py /tmp/tropidist
+      - name: Rebuild the six-cycle circuit and count both sectors
+        working-directory: quantum-memory/six-cycle
+        run: |
+          python verify.py /tmp/tropidist > /tmp/six-cycle.json
+          python -c "import json; assert json.load(open('/tmp/six-cycle.json')) == json.load(open('verification.json'))"
+          cat /tmp/six-cycle.json

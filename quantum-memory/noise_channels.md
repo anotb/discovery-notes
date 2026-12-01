@@ -60,5 +60,6 @@ OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 .venv/bin/python noise_channels.py ./tr
 The default run reconstructs the reference and class A examples in both bases and compares them to the certificate. It checks Stim's list of individual physical Pauli outcomes against an independent forward propagation for each channel. The two weight calculations share the upstream fault-set enumerator.
 
 - `python3 noise_channels.py --certificate` uses only the Python standard library to check the 13-way coefficient comparison, the 160 distinct schedule assignments, all three winning examples, and the fraction above.
+- `python3 noise_channels.py --rates 1 2 1` evaluates the certificate for a chosen strictly positive CNOT, idle and reset/readout ratio and prints the winning class, an example gate schedule and the exact basis-averaged coefficient. Integers, decimals and fractions are accepted.
 - Add `--qualifiers` to the full environment's replay command to reconstruct all 160 distance-nine polynomials in both bases.
 - Add `--all` to reconstruct those polynomials and then generate and screen every remaining valid schedule for a weight-eight-or-lighter logical witness.

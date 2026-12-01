@@ -190,11 +190,23 @@ def main():
     parser.add_argument("upstream", nargs="?", type=Path, help="path to the pinned tropidist checkout")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--certificate", action="store_true", help="verify the stored integer polynomials only")
+    modes.add_argument("--rates", nargs=3, type=Fraction, metavar=("GATE", "IDLE", "RESET_READOUT"),
+                       help="select the best uniform class at three strictly positive relative error rates")
     modes.add_argument("--qualifiers", action="store_true", help="rebuild all 160 distance-nine polynomials")
     modes.add_argument("--all", action="store_true", help="also screen every other legal uniform schedule")
     args = parser.parse_args()
     data = json.loads(Path(__file__).with_name("noise_channels.json").read_text())
     members, polynomials = certificate(data)
+    if args.rates:
+        if min(args.rates) <= 0:
+            parser.error("the uniform-class selection rule requires all three relative rates to be positive")
+        scores = {name: value(polynomials[name], args.rates) for name in "ABC"}
+        best = min(scores.values())
+        for name, score in scores.items():
+            if score == best:
+                schedules = data["uniform_classes"][name]["schedules"]
+                print(f"Optimal class {name} (representative {schedules[0]}), coefficient {best / (2 * 15**9)}.")
+        return
     if args.certificate:
         return
     if args.upstream is None:

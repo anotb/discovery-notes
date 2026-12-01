@@ -1,0 +1,24 @@
+{
+  "sha256": "c9fb5e53cf90f2a56b96ad2783552a1d40d1ad6b923fbe061864f84794b097f1",
+  "rounds": 6,
+  "tropidist": "b03ec2d4077f287f89f97b5c2c16ce5ce17c2c58",
+  "method": "translated-superset",
+  "sectors": {
+    "X": {
+      "d": 9,
+      "weight9": 8946,
+      "columns": 2790,
+      "searched_columns": 3060,
+      "anchors": 204
+    },
+    "Z": {
+      "d": 9,
+      "weight9": 7640,
+      "columns": 2790,
+      "searched_columns": 3060,
+      "anchors": 204
+    }
+  },
+  "n": 16586,
+  "d": 9
+}
