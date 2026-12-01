@@ -1,0 +1,125 @@
+{
+  "usgs_200km": {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2026-11-28T16%3A00%3A00&endtime=2026-11-29T00%3A00%3A00&latitude=33.85&longitude=-118.46&format=geojson&maxradiuskm=200",
+    "sha256": "4996403cc79585dc333df0b25c4e187e16692b419d57dbcf254bbbeec3f1d59c",
+    "last_modified": "Tue, 01 Dec 2026 02:43:00 GMT",
+    "count": 89,
+    "neighbors": {
+      "21:53:09.920": [
+        {
+          "id": "ci41581792",
+          "origin": "2026-11-28T21:52:10.570000+00:00",
+          "seconds_relative_to_candidate": -59.35,
+          "mag": 1.8,
+          "type": "earthquake"
+        },
+        {
+          "id": "ci41581800",
+          "origin": "2026-11-28T21:54:46.600000+00:00",
+          "seconds_relative_to_candidate": 96.68,
+          "mag": 1.74,
+          "type": "earthquake"
+        }
+      ],
+      "23:32:02.480": [
+        {
+          "id": "ci41581944",
+          "origin": "2026-11-28T23:29:42.720000+00:00",
+          "seconds_relative_to_candidate": -139.76,
+          "mag": 2.51,
+          "type": "earthquake"
+        },
+        {
+          "id": "ci41581976",
+          "origin": "2026-11-28T23:42:26.410000+00:00",
+          "seconds_relative_to_candidate": 623.93,
+          "mag": 3.5,
+          "type": "earthquake"
+        }
+      ]
+    },
+    "retrieved_utc": "2026-12-01T02:43:01.465792+00:00"
+  },
+  "scsn_2deg": {
+    "url": "https://service.scedc.caltech.edu/fdsnws/event/1/query?starttime=2026-11-28T16%3A00%3A00&endtime=2026-11-29T00%3A00%3A00&latitude=33.85&longitude=-118.46&format=text&maxradius=2",
+    "sha256": "bfb5cb7c27cea1daebe54407c4d8afeae5630c827a081b5b389118e14dfd2bdd",
+    "last_modified": null,
+    "count": 96,
+    "neighbors": {
+      "21:53:09.920": [
+        {
+          "id": "41581792",
+          "origin": "2026-11-28T21:52:10.570000+00:00",
+          "seconds_relative_to_candidate": -59.35,
+          "mag": "1.80",
+          "type": "eq"
+        },
+        {
+          "id": "41581800",
+          "origin": "2026-11-28T21:54:46.600000+00:00",
+          "seconds_relative_to_candidate": 96.68,
+          "mag": "1.74",
+          "type": "eq"
+        }
+      ],
+      "23:32:02.480": [
+        {
+          "id": "41581952",
+          "origin": "2026-11-28T23:31:08.760000+00:00",
+          "seconds_relative_to_candidate": -53.72,
+          "mag": "1.32",
+          "type": "eq"
+        },
+        {
+          "id": "41581960",
+          "origin": "2026-11-28T23:34:23.950000+00:00",
+          "seconds_relative_to_candidate": 141.47,
+          "mag": "1.51",
+          "type": "eq"
+        }
+      ]
+    },
+    "retrieved_utc": "2026-12-01T02:43:01.817453+00:00"
+  },
+  "scsn_sequence_dd": {
+    "url": "https://service.scedc.caltech.edu/ftp/catalogs/SCSN_DD/Manhattan_Beach_hypodd_cat",
+    "sha256": "5bd7095c861718d963bc4c373b8cbd690e0dd2439e4157762b98163223f9d0ae",
+    "last_modified": "Mon, 30 Nov 2026 23:37:29 GMT",
+    "count": 147,
+    "neighbors": {
+      "21:53:09.920": [
+        {
+          "id": "41581784",
+          "origin": "2026-11-28T21:51:14+00:00",
+          "seconds_relative_to_candidate": -115.92,
+          "mag": "1.79",
+          "type": "relocated"
+        },
+        {
+          "id": "41581800",
+          "origin": "2026-11-28T21:54:46.020000+00:00",
+          "seconds_relative_to_candidate": 96.1,
+          "mag": "1.74",
+          "type": "relocated"
+        }
+      ],
+      "23:32:02.480": [
+        {
+          "id": "41581944",
+          "origin": "2026-11-28T23:29:41.940000+00:00",
+          "seconds_relative_to_candidate": -140.54,
+          "mag": "2.51",
+          "type": "relocated"
+        },
+        {
+          "id": "41581976",
+          "origin": "2026-11-28T23:42:25.480000+00:00",
+          "seconds_relative_to_candidate": 623.0,
+          "mag": "3.50",
+          "type": "relocated"
+        }
+      ]
+    },
+    "retrieved_utc": "2026-12-01T02:43:01.864585+00:00"
+  }
+}

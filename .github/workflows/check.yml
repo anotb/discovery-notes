@@ -1,0 +1,21 @@
+name: Check benchmark results
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Compare both X2 layouts with the original checker
+        run: python3 glass-cutting/verify.py
+      - name: Reconstruct all hospital schedules and run the official validator
+        run: python3 hospital-scheduling/replay.py --all --official
