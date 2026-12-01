@@ -1,10 +1,10 @@
-# Exact water readout minimum over shared spatial orders
+# The 322-setting water readout
 
-The 14-qubit Jordan–Wigner water Hamiltonian from Bravyi et al. needs **356** local Pauli settings in its original order. The exact minimum across the **5,040 orders that apply the same spatial permutation to both seven-mode spin blocks is 322**. That saves 34 settings on the same 1,857 nonidentity Pauli terms. The certificate covers this shared-permutation family within the 14! possible fermionic mode orders. It counts settings that assign one of X, Y or Z to each qubit. [Original-order certificate](../certificates/H2OJW.json) · [Source Hamiltonian archive](https://arxiv.org/src/1701.08213v1/anc/TaperingPaperHamiltonians.rar)
+The 14-qubit Jordan–Wigner water Hamiltonian from Bravyi et al. needs **356** local Pauli settings in its original order. Reordering its orbitals cuts this to **322** for the same 1,857 nonidentity terms. A proof covering all **14! = 87,178,291,200** mode orderings establishes that 322 is optimal. Each setting assigns X, Y or Z to every qubit. [Global proof and verifier](global/) · [Original-order certificate](../certificates/H2OJW.json) · [Source Hamiltonian archive](https://arxiv.org/src/1701.08213v1/anc/TaperingPaperHamiltonians.rar)
 
 One optimal construction uses new-to-old mode order `(0, 1, 5, 3, 2, 4, 6, 7, 8, 12, 10, 9, 11, 13)`. The file lists all 322 settings. [Construction](settings.json)
 
-## Why 321 settings cannot suffice
+## Shorter proof for the 5,040 shared spatial orders
 
 Applying adjacent fermionic swaps transforms the Pauli support into each new order. The support is invariant under the simultaneous orbital swaps `(0 1)`, `(0 4)`, and `(5 6)`. Reversing both spin blocks acts as wire reversal and local X/Y exchanges, which preserve compatibility. These symmetries leave 210 representatives, each covering 24 of the 5,040 orders.
 

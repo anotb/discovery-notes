@@ -1,0 +1,9 @@
+# Independent terminal replay for the water certificate
+
+Run `python verify.py` from this directory with Python and NumPy. It checks the public terminal witnesses, all 9,767 transport records and the 322-setting upper cover in a few seconds. The parent [global replay](../) separately verifies that its prefix tree disposes of every other ordering. Pass the prefix replayer's emitted file with `--residual open.txt` to compare its 9,767 orders directly with this checker's compact input.
+
+The checker computes a fermionic permutation in occupation space. It builds the sign of permuting each of the $2^{14}$ occupation patterns. For a Pauli term with flip mask $x$, comparing its output phase on the vacuum with the phase on a one-orbital occupation determines each transformed Z bit. The overall sign of a term leaves its allowed product measurement settings unchanged.
+
+For each terminal representative the verifier either checks every pair in a conflict clique or scores every one of the $3^{14}$ product-axis settings against the integer weights. Every terminal lower bound reaches 322. For each transported order it recomputes the complete Pauli support at both ends of the parity switch, tests that the change at each site is a single fixed local X/Y interchange or the identity, and verifies equality of the full final-wire support after canonical relabeling. This tests 18,137,319 term images. The 7,751 rescued orders point to canonical orders outside the residual list. The other 2,016 point to the 267 checked representatives.
+
+`residual-nibbles.gz` stores the lexicographically sorted orders in seven bytes apiece, the first orbital of each consecutive pair in the low nibble. The compact terminal and switch witnesses come directly from the parent packet. Both checkers verify the same final certificates using different fermionic transformation and lower-bound implementations.
