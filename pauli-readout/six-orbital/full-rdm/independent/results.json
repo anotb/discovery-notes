@@ -1,0 +1,21 @@
+{
+  "settings": 62,
+  "determinants": 225,
+  "complete_two_body_coordinates": 1746,
+  "complete_one_body_coordinates": 72,
+  "full_square_operator_entries_checked": 92036250,
+  "block_traces": [
+    0.9999999999999973,
+    3.9999999999999907,
+    0.9999999999999972
+  ],
+  "largest_two_body_imaginary_coherence": 0.04812936210489499,
+  "two_body_Born_error": 6.63358257213531e-15,
+  "one_body_Born_error": 1.1657341758564144e-15,
+  "contraction_max_error": 3.885780586188048e-16,
+  "positive_imaginary_control": [
+    0.0,
+    0.4999999999999999
+  ],
+  "positive_imaginary_control_Born_readout": 0.4999999999999995
+}

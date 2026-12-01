@@ -31,6 +31,8 @@ jobs:
       - run: python ../six-orbital/controls.py
       - run: python ../six-orbital/all-fillings/verify.py
       - run: python ../six-orbital/all-fillings/independent/verify.py
+      - run: python ../six-orbital/full-rdm/verify.py
+      - run: python ../six-orbital/full-rdm/independent/verify.py
       - run: python ../six-orbital/all-fillings/verify.py
       - run: python ../six-orbital/all-fillings/independent/verify.py
       - run: python energy/variance-design/geometries/verify.py
