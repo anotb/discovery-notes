@@ -1,0 +1,64 @@
+[
+  {
+    "star_coupling": 8,
+    "cap": 192,
+    "steps": 4,
+    "order": "order-none",
+    "input_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+    "trial_sha256": "73b72966cb606164d52c5be0c1d3c416d308fd3faaf255f084b653632bb59db4",
+    "decimal_scale": 1000000000000,
+    "probability_on_trial": [
+      910791316003,
+      910791350851
+    ],
+    "total_state_angle_upper": 10382726461,
+    "layer_angle_uppers": [
+      1,
+      96975727,
+      436863922,
+      1136245512,
+      2085939941,
+      2930149981,
+      3696551380
+    ],
+    "lower_outward": 904784094330,
+    "upper_outward": 916621442964,
+    "max_bdd_nodes": 90,
+    "seconds": 93.22
+  },
+  {
+    "star_coupling": 8,
+    "cap": 192,
+    "steps": 8,
+    "order": "order-none",
+    "input_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+    "trial_sha256": "938bf732b2ebe789807b302f5088734d14e3e92b4428a0d2f66d5b1fa05a04c4",
+    "decimal_scale": 1000000000000,
+    "probability_on_trial": [
+      960188060103,
+      960188097081
+    ],
+    "total_state_angle_upper": 61850681618,
+    "layer_angle_uppers": [
+      1,
+      96975727,
+      436863922,
+      1136245512,
+      2085939941,
+      2930149981,
+      3696551380,
+      3779837059,
+      5560645166,
+      4945664646,
+      6668243594,
+      6350487834,
+      7651683757,
+      8088791452,
+      8422601652
+    ],
+    "lower_outward": 932547540862,
+    "upper_outward": 980795769720,
+    "max_bdd_nodes": 90,
+    "seconds": 233.97
+  }
+]

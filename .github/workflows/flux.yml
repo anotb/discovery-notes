@@ -61,3 +61,4 @@ jobs:
           python graph-audit/replay.py
           python graph-certified/replay.py --quick
           python graph-certified/replay.py --archived --strong
+          python period/signs.py
