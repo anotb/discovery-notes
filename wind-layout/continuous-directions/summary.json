@@ -1,0 +1,20 @@
+{
+  "input_sha256": "6ee01842d51ebeaab3ad8de593e32059badb8ced2a506063f7d4a91210f9f6c7",
+  "verifier_sha256": "e72d790d166df2b65b3b9ade1076d439cde1db85f15752840bc92b7daf2cf377",
+  "generator_sha256": "a7fe69f57b6d65aa79a3473df07672ad40aa9a2b7c0acdd588a3ba9d57a9037c",
+  "sectors": 360,
+  "closed_bearing_range_degrees": [
+    0,
+    360
+  ],
+  "adaptive_closed_cells": 165652,
+  "tested_cells": 330944,
+  "maximum_subdivision_depth": 25,
+  "uncertified_cells": 0,
+  "annual_MWh_scale": 1000000000,
+  "worst_raw_endpoint_lower_floor": 7180000637,
+  "worst_normalized_endpoint_lower_floor": 7180000634,
+  "witness_degrees": "266.204638",
+  "raw_linear_mix_witness_upper": 7185903936,
+  "renormalized_raw_mix_witness_upper": 7185903940
+}

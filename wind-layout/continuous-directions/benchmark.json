@@ -1,0 +1,17 @@
+{
+  "original_DEBO_MWh_per_year": 2913220.604170286,
+  "candidate_MWh_per_year": 2913255.0290990854,
+  "gain_MWh_per_year": 34.42492880045393,
+  "gain_positive_at_archived_bearings": 360,
+  "geometry": {
+    "sites": {
+      "IIIa": 30,
+      "IVc": 13,
+      "IVa": 15,
+      "IVb": 13,
+      "IIIb": 10
+    },
+    "minimum_spacing_m": 409.3639837345536,
+    "minimum_boundary_distance_m": 0.014999999998205584
+  }
+}

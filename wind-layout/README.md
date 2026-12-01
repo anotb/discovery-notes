@@ -38,4 +38,6 @@ A different test lets the wind frequencies change adversarially. Moving 1.1443% 
 
 A second layout gained 34.716 MWh/year and improved every one of the 360 published wind directions with their speed distributions held fixed. It lost at two intermediate bearings. [All-direction comparison, exact sign checks and counterexamples](directional-dominance/) · [Independent interval proof](directional-dominance/independent/)
 
+A third layout improves on DEBO at **every real bearing** under the specified continuous-angle model. Between the published bearings, the wind-speed distribution may be any mixture of the two neighboring distributions. The verified gain exceeds 7.18 MWh/year even at the least favorable angle, equivalent to about 0.82 kW of mean farm power. Under the original wind rose this layout gains 34.425 MWh/year. [Continuous-angle proof, coordinates and counterexample tests](continuous-directions/)
+
 We also kept the published DEBO coordinates untouched and imposed tighter siting constraints on the challenger alone. A layout with at least 1.09999 m of clearance beyond both constraints gained 1,340.5 MWh/year. At 5.03749 m of clearance the gain was 4.68 MWh/year. The best 5.1 m layout we tested fell below DEBO. [Four layouts, raw margins and evaluator outputs](setback-vs-original/)

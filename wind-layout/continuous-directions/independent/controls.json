@@ -1,0 +1,98 @@
+{
+  "model": "normalized neighboring-law linear mixture",
+  "individual_arc_bits": 160,
+  "adaptive_cover_bits": 112,
+  "direct_controls": [
+    {
+      "center_deg": "3949/25",
+      "halfwidth_deg": "1/16777216",
+      "new_mwh_x1e9": [
+        9945364683,
+        9968754277
+      ],
+      "old_mwh_x1e9": [
+        -267956012,
+        -244569695
+      ]
+    },
+    {
+      "center_deg": "15797/100",
+      "halfwidth_deg": "1/16777216",
+      "new_mwh_x1e9": [
+        9592392161,
+        9615792737
+      ],
+      "old_mwh_x1e9": [
+        -662710327,
+        -639312877
+      ]
+    },
+    {
+      "center_deg": "66551/250",
+      "halfwidth_deg": "1/16777216",
+      "new_mwh_x1e9": [
+        7188056878,
+        7208554738
+      ],
+      "old_mwh_x1e9": [
+        7701750345,
+        7722249404
+      ]
+    },
+    {
+      "center_deg": "1439/4",
+      "halfwidth_deg": "1/16777216",
+      "new_mwh_x1e9": [
+        9198778927,
+        9218911022
+      ],
+      "old_mwh_x1e9": [
+        10390845403,
+        10410978810
+      ]
+    },
+    {
+      "center_deg": "1/4",
+      "halfwidth_deg": "1/16777216",
+      "new_mwh_x1e9": [
+        32391473770,
+        32411267520
+      ],
+      "old_mwh_x1e9": [
+        35413469552,
+        35433268607
+      ]
+    }
+  ],
+  "direct_continuous_covers": [
+    {
+      "left_deg": "1331/5",
+      "right_deg": "26621/100",
+      "leaves": 3043,
+      "certified_mwh_lower_x1e9": 7000002719,
+      "seconds": 122.4
+    },
+    {
+      "left_deg": "13310231/50000",
+      "right_deg": "13310233/50000",
+      "leaves": 711,
+      "certified_mwh_lower_x1e9": 7180009484,
+      "seconds": 27.4
+    }
+  ],
+  "native_old_sector_157": {
+    "max_depth": 12,
+    "target_mwh": 0,
+    "unresolved_leaves": 221,
+    "exit_status": 2
+  },
+  "rebuilt_primary_kernel": {
+    "sectors": 360,
+    "cell_tests": 330944,
+    "leaves": 165652,
+    "max_depth": 25,
+    "identical_rows_after_sorting": true,
+    "sorted_sector_rows_lf_sha256": "5ad89e8817cd8ab70558e3f803e3e39fe8ecfb897f4ac85474b8e1becfd6e28d",
+    "elapsed_seconds": 198.45
+  }
+}
