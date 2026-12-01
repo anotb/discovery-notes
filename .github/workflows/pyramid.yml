@@ -32,3 +32,7 @@ jobs:
       - run: python degree-eight/replay.py
       - run: python degree-eight/certify.py
       - run: python degree-eight/independent/cartesian.py
+      - run: python -m pip install sympy==1.14.0 fenics-basix==0.11.0 fenics-ffcx==0.11.0
+      - run: python rational-element/exact.py
+      - run: python rational-element/basix_check.py
+      - run: python rational-element/compiled.py

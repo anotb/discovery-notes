@@ -1,6 +1,8 @@
 # Integrating on the square pyramid
 
-Each formula gives interior sample points and positive weights for integrating a polynomial on the reference pyramid. Two independent interval calculations certify each rule.
+For the five-node element used to join brick and tetrahedral meshes, six interior points integrate both its rational mass and stiffness matrices exactly on affine cells with constant material. Keeping every square symmetry and positive weights takes eight. [Six-point formula and lower bound](rational-element/)
+
+The formulas below give interior sample points and positive weights for integrating ordinary polynomials on the reference pyramid. Two independent interval calculations certify each rule.
 
 | Polynomial degree | Evaluations | Published fully symmetric comparison | Coordinates and proof |
 | --- | ---: | ---: | --- |
