@@ -14,6 +14,8 @@ For LiH, 112 selected terms have weight one and another 38 have weight one half.
 
 ## Two ways to reach 100 on LiH
 
+![The actual measurement bases for lithium hydride. The original order requires 131 rows and the orbital swap requires 100. Each column is a qubit and its color gives the measured axis.](lih-settings.png)
+
 * **Change the orbital order.** Exchanging two spatial orbitals in both spin blocks gives an equivalent Hamiltonian whose terms require exactly 100 local settings. No ordering of the 12 fermionic modes can reduce this to 99. The proof covers all **479,001,600** permutations through 104,520 symmetry representatives. [Permutation and global optimality proof](orbital-order/)
 * **Keep the original orbital order and allow one readout connection.** If a circuit may apply a CNOT on one fixed pair of qubits before local measurements, positions 3 and 9 are the unique best pair. The optimum there is also 100 settings. In one optimal schedule 64 settings use ordinary local readout and 36 use the chosen link. All 66 choices of link are certified. [Fixed-pair optima, circuits and verification](one-gate/)
 
