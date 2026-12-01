@@ -1,0 +1,18 @@
+{
+  "subdivision": 100,
+  "n": 36000,
+  "n_positive": 35998,
+  "min_conditional_mwh": -0.6510116015294075,
+  "min_deg": 157.97,
+  "negative_examples": [
+    [
+      157.96,
+      -0.25626285906508717
+    ],
+    [
+      157.97,
+      -0.6510116015294075
+    ]
+  ],
+  "source": "separate 0.01-degree numerical scan; each listed loss is independently verified in intervals.json"
+}

@@ -1,0 +1,53 @@
+{
+  "DEBO_mwh_per_year": 2913220.604170285,
+  "layouts": {
+    "1.1m": {
+      "aep_mwh_per_year": 2914561.079856807,
+      "delta_vs_published_debo_mwh": 1340.475686521735,
+      "minimum_boundary_clearance_m": 1.099999995441293,
+      "minimum_pair_spacing_m": 397.09961111891175,
+      "minimum_spacing_excess_over_396_m": 1.0996111189117528,
+      "physical_margin_checked_m": 1.0,
+      "all_81_points_in_inward_buffers": true,
+      "point_clearances_certified": 81,
+      "all_pair_distances_certified": 3240,
+      "coordinates_sha256": "7ac4eb82c625040855444b4bf1765eb357c41150a2695349f0b4c977701552be"
+    },
+    "4.1m": {
+      "aep_mwh_per_year": 2913533.7484551426,
+      "delta_vs_published_debo_mwh": 313.144284857437,
+      "minimum_boundary_clearance_m": 4.09999999996766,
+      "minimum_pair_spacing_m": 400.1000000003701,
+      "minimum_spacing_excess_over_396_m": 4.100000000370073,
+      "physical_margin_checked_m": 4.0,
+      "all_81_points_in_inward_buffers": true,
+      "point_clearances_certified": 81,
+      "all_pair_distances_certified": 3240,
+      "coordinates_sha256": "8dad1b853b76d9e085be51efeff0580758d78326ce2414d7f660d47031b5811b"
+    },
+    "5.0375m": {
+      "aep_mwh_per_year": 2913225.2843110263,
+      "delta_vs_published_debo_mwh": 4.680140741169453,
+      "minimum_boundary_clearance_m": 5.037499990765618,
+      "minimum_pair_spacing_m": 401.0375000000216,
+      "minimum_spacing_excess_over_396_m": 5.037500000021623,
+      "physical_margin_checked_m": 5.0,
+      "all_81_points_in_inward_buffers": true,
+      "point_clearances_certified": 81,
+      "all_pair_distances_certified": 3240,
+      "coordinates_sha256": "8d1f38adbed1feba1ea7bdba1fb6243d90feb96adda91d3913082e8fe6fc3b34"
+    },
+    "5.1m-failed": {
+      "aep_mwh_per_year": 2913183.1139643807,
+      "delta_vs_published_debo_mwh": -37.490205904468894,
+      "minimum_boundary_clearance_m": 5.099999999994325,
+      "minimum_pair_spacing_m": 401.1000000000003,
+      "minimum_spacing_excess_over_396_m": 5.100000000000307,
+      "physical_margin_checked_m": 5.0,
+      "all_81_points_in_inward_buffers": true,
+      "point_clearances_certified": 81,
+      "all_pair_distances_certified": 3240,
+      "coordinates_sha256": "46c686c5346a4bbb53751ff112f84bf676e731037fb3ed4cbd8d3e492ae67dee"
+    }
+  }
+}
