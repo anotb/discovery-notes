@@ -4,6 +4,8 @@
 
 On IEA Wind Task 37 Case Study 4, the published evaluator predicts **1,851.07 MWh more electricity per year** for this 81-turbine layout than for the DEBO design, the best of eight algorithms in Thomas et al. The gain is **0.06354%** of the DEBO layout's modeled annual generation. This is a comparison to a specific archived design. The case is inspired by Borssele III and IV, and neither measured farm production nor worldwide record status follows from the calculation. [Primary study](https://doi.org/10.5194/wes-8-865-2023) · [Archived DEBO geometry](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/blob/41d7290b8cc9bf3d90b25d844312f4790037806d/results/optimization-results/debo.yaml)
 
+We replayed the layouts against 120 m wind measurements from two Borssele buoys. The benchmark winner lost 3,604 modeled MWh per 8,760 hours over the longer record and gained 1,955 over the shorter one. On the dates sampled by both buoys it gained at both sites. A different layout, designed to beat DEBO at every wind direction under the benchmark speed distributions, kept small gains of 29 and 26 MWh on the two full records. [Buoy results, coverage and independent replay](observed-winds/)
+
 | Quantity | Published DEBO | New layout |
 |---|---:|---:|
 | Annual energy, MWh | 2,913,220.604 | 2,915,071.673 |

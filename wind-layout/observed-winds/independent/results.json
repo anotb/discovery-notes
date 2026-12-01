@@ -1,0 +1,730 @@
+{
+  "geometry_sha256": {
+    "DEBO_lf": "fab704ba71aedebc79f91e5341cada67ef3fd4bff7a0ebea04c8ed47846d3c99",
+    "nominal": "2e32180de5c90f8bff6d9c89487ac1d86b27d2ec7a7364f6825908ec2dba15c7",
+    "angular": "6ee01842d51ebeaab3ad8de593e32059badb8ced2a506063f7d4a91210f9f6c7"
+  },
+  "sites": {
+    "1": {
+      "site": 1,
+      "files": [
+        {
+          "name": "1_20170301_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V16_1.csv",
+          "sha256": "d79784b43d276912630756914df1184dcdc5b93bffd88997e10608c9b72fc16a",
+          "raw_rows": 4542
+        },
+        {
+          "name": "1_20170214_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V15_Final.csv",
+          "sha256": "7ea1086907db109ea6b4e56e4dadc52ca34d9761e0bbc462ebf020a8b591d5fe",
+          "raw_rows": 4484
+        },
+        {
+          "name": "1_20170127_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V14_2_Final.csv",
+          "sha256": "34c628c522c2d5a7fe57b2820fa5239509e68776c5519d7d6fef95519ec5c4e9",
+          "raw_rows": 4930
+        },
+        {
+          "name": "1_20161129_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V13_1_Final.csv",
+          "sha256": "d28727b839f5c527dc226b8f8552849916a5eba871593eb8761833bf358a0c99",
+          "raw_rows": 4475
+        },
+        {
+          "name": "1_20161025_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V12_1_Final.csv",
+          "sha256": "b8b4f2fa4fa380a4daaa738970fc4f259bba776a022d869db4ec99ffe4a2d692",
+          "raw_rows": 4440
+        },
+        {
+          "name": "1_20160930_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V11_1_Final.csv",
+          "sha256": "17b831dd6c38b8a5b0543e56c90eff8dc73c9d9bec8a8fa02c5b7ec27a42985d",
+          "raw_rows": 4438
+        },
+        {
+          "name": "1_20160909_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V10_1_Final.csv",
+          "sha256": "6d4d373352884ef0cf183796fae88053cb8058b39e69d637ede6186fb47911ce",
+          "raw_rows": 4663
+        },
+        {
+          "name": "1_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot1_15_dec_19_jan_V2_Final.csv",
+          "sha256": "f00547e91ea3b4277c633db3b80a319cac6f023128a774a4bf8aea74d329d3f8",
+          "raw_rows": 1657
+        },
+        {
+          "name": "1_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_recalculated_Lot1_14_sept_2015_06_oct2015_2_Final.csv",
+          "sha256": "3fd81957e1cd36eabc1f8cbc624cda9f8b2c40377ecb41facffe8808c1ce137f",
+          "raw_rows": 3169
+        },
+        {
+          "name": "1_20160817_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V9_2_Final.csv",
+          "sha256": "17f8605480dba0d8c67aeea6e806b4af40fe57cce460dfe49ef2bbcf88131656",
+          "raw_rows": 4534
+        },
+        {
+          "name": "1_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V8_1_Final.csv",
+          "sha256": "68b2e37ce4a6d3ea02d4e9c9d4c06189fdd00126a20153dcfa63a306539c2ab8",
+          "raw_rows": 4511
+        },
+        {
+          "name": "1_20160519_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V7_1_Final.csv",
+          "sha256": "e9ed5d76038e0fd62aebb681d1c8154a7e2eb677e1f26d93894b89d0ba93364e",
+          "raw_rows": 4501
+        },
+        {
+          "name": "1_20160519_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V6_1_Final.csv",
+          "sha256": "7ddc3dcabb05636f1976bfe2465927f58617e53ac1ee7d6ec977244da2bffe95",
+          "raw_rows": 4527
+        },
+        {
+          "name": "1_20160321_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V5_1_Final.csv",
+          "sha256": "e614c6e289c0893c25685a81bb5fb92b40f6c62995c9876b7674fd3ef3a8f25d",
+          "raw_rows": 4522
+        },
+        {
+          "name": "1_20160314_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V4_2_Final.csv",
+          "sha256": "cc62e75fee2dcb35483cef805dba1fbbffb6903ee123bf43727e8a47df1a4490",
+          "raw_rows": 4430
+        },
+        {
+          "name": "1_20160204_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V3_3_Final.csv",
+          "sha256": "d1daeb1a5df626447cb68b45024f852ba4ce9993d1cc1985b0463e9e423e2c80",
+          "raw_rows": 4443
+        },
+        {
+          "name": "1_20151118_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V2_2_Final.csv",
+          "sha256": "465ae280170d659923b65ab4c2316b646747123ed1c76a40649f00bf7067f5c7",
+          "raw_rows": 4451
+        },
+        {
+          "name": "1_20151118_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V1_4_Final.csv",
+          "sha256": "3cf19e54c82daf277009d222851f6fbc19dfeefc7e7cc9245dc05b4ae9d8229a",
+          "raw_rows": 4770
+        }
+      ],
+      "n_files": 18,
+      "raw_rows": 77487,
+      "duplicated_time_slots": 105,
+      "repeat_rows": 105,
+      "unique_slots": 77382,
+      "conflicting_valid_pairs_excluded": 94,
+      "no_numeric_pair": 2410,
+      "usable": 74878,
+      "missing_from_span": 12868,
+      "span_slots": 90250,
+      "coverage_fraction": 0.8296731301939059,
+      "valid_fraction_reported": 0.9676410534749683,
+      "first": "2015-06-11T18:20:00+00:00",
+      "last": "2017-02-27T11:50:00+00:00",
+      "usable_hours": 12479.666666666666,
+      "extra_quality_flag_fields": [],
+      "invalid_fields_in_raw_rows": {
+        "(False, False)": 2391,
+        "(True, False)": 7,
+        "(False, True)": 12
+      },
+      "paired": {
+        "nominal": {
+          "annualized_gain_mwh8760": -3603.5509496937307,
+          "sample_gain_mwh": -5133.688889101354,
+          "mean_gain_kw": -411.3642636636679,
+          "positive": 36661,
+          "negative": 22118
+        },
+        "angular": {
+          "annualized_gain_mwh8760": 29.34330642587201,
+          "sample_gain_mwh": 41.80304601515305,
+          "mean_gain_kw": 3.349692514368951,
+          "positive": 41105,
+          "negative": 16735
+        },
+        "baseline_mwh8760": 2818676.6997927516
+      },
+      "overlap_revision_sensitivity": {
+        "original": {
+          "nominal": {
+            "annualized_gain_mwh8760": -3597.944803376219,
+            "sample_gain_mwh": -5132.136944420127,
+            "mean_gain_kw": -410.72429262285607,
+            "positive": 36715,
+            "negative": 22152
+          },
+          "angular": {
+            "annualized_gain_mwh8760": 29.369355782769244,
+            "sample_gain_mwh": 41.892681540064224,
+            "mean_gain_kw": 3.3526661852476303,
+            "positive": 41166,
+            "negative": 16761
+          },
+          "baseline_mwh8760": 2819707.431438749
+        },
+        "recalculated": {
+          "nominal": {
+            "annualized_gain_mwh8760": -3612.5327038095925,
+            "sample_gain_mwh": -5152.945241058082,
+            "mean_gain_kw": -412.3895780604558,
+            "positive": 36703,
+            "negative": 22162
+          },
+          "angular": {
+            "annualized_gain_mwh8760": 29.359295960174773,
+            "sample_gain_mwh": 41.87833212949435,
+            "mean_gain_kw": 3.3515178036729196,
+            "positive": 41164,
+            "negative": 16761
+          },
+          "baseline_mwh8760": 2819598.5738072037
+        }
+      },
+      "speeds_m_s_range": [
+        0.64453,
+        30.58594
+      ],
+      "bearings_range_deg": [
+        0.0,
+        359.945679
+      ],
+      "distinct_bearings": 5448,
+      "zero_speed": 0,
+      "native_spot_checks": [
+        {
+          "timestamp": "2015-06-11T18:20:00+00:00",
+          "direction": 58.59375,
+          "speed": 15.41016,
+          "upstream_mw": [
+            809.379732923038,
+            809.9080605263109,
+            809.3797085673232
+          ]
+        },
+        {
+          "timestamp": "2015-07-23T19:20:00+00:00",
+          "direction": 236.48438,
+          "speed": 5.91797,
+          "upstream_mw": [
+            9.630513276092861,
+            9.664384513326231,
+            9.630239226598514
+          ]
+        },
+        {
+          "timestamp": "2015-08-11T10:20:00+00:00",
+          "direction": 267.77344,
+          "speed": 4.10156,
+          "upstream_mw": [
+            0.0006175549408320524,
+            0.0006057991450585938,
+            0.0006175584164911453
+          ]
+        },
+        {
+          "timestamp": "2015-11-15T20:50:00+00:00",
+          "direction": 245.39063,
+          "speed": 17.05078,
+          "upstream_mw": [
+            810.0,
+            809.0583837475391,
+            810.0
+          ]
+        },
+        {
+          "timestamp": "2015-11-17T17:30:00+00:00",
+          "direction": 232.73438,
+          "speed": 25.54688,
+          "upstream_mw": [
+            490.0,
+            540.0,
+            480.0
+          ]
+        },
+        {
+          "timestamp": "2016-03-03T10:30:00+00:00",
+          "direction": 344.17969,
+          "speed": 11.07422,
+          "upstream_mw": [
+            556.1691174541317,
+            559.6663420609337,
+            556.1726956082099
+          ]
+        },
+        {
+          "timestamp": "2016-03-04T09:50:00+00:00",
+          "direction": 276.32813,
+          "speed": 7.38281,
+          "upstream_mw": [
+            65.75493531043038,
+            65.25152943114814,
+            65.75753482383341
+          ]
+        },
+        {
+          "timestamp": "2016-03-28T05:10:00+00:00",
+          "direction": 165.58594,
+          "speed": 27.59766,
+          "upstream_mw": [
+            340.0,
+            370.0,
+            350.0
+          ]
+        },
+        {
+          "timestamp": "2016-05-01T15:20:00+00:00",
+          "direction": 194.76563,
+          "speed": 1.52344,
+          "upstream_mw": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "timestamp": "2016-06-28T09:20:00+00:00",
+          "direction": 55.19531,
+          "speed": 0.64453,
+          "upstream_mw": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "timestamp": "2016-06-29T23:50:00+00:00",
+          "direction": 217.96875,
+          "speed": 14.23828,
+          "upstream_mw": [
+            801.679224520618,
+            800.8186394601929,
+            801.6702872983119
+          ]
+        },
+        {
+          "timestamp": "2016-08-23T18:40:00+00:00",
+          "direction": 116.36719,
+          "speed": 8.78906,
+          "upstream_mw": [
+            175.34198210590193,
+            177.59436192738372,
+            175.35111359472788
+          ]
+        },
+        {
+          "timestamp": "2016-08-31T13:00:00+00:00",
+          "direction": 243.28125,
+          "speed": 4.45313,
+          "upstream_mw": [
+            0.07497067853893123,
+            0.071285174851486,
+            0.0749820782629984
+          ]
+        },
+        {
+          "timestamp": "2016-09-25T09:30:00+00:00",
+          "direction": 212.34375,
+          "speed": 10.3125,
+          "upstream_mw": [
+            447.6971768183508,
+            453.9480026696155,
+            447.7140106098045
+          ]
+        },
+        {
+          "timestamp": "2016-10-28T23:30:00+00:00",
+          "direction": 248.90625,
+          "speed": 4.21875,
+          "upstream_mw": [
+            0.006533959705136931,
+            0.006998001477740424,
+            0.006534668923131601
+          ]
+        },
+        {
+          "timestamp": "2016-11-20T10:00:00+00:00",
+          "direction": 213.39844,
+          "speed": 30.58594,
+          "upstream_mw": [
+            20.0,
+            40.0,
+            20.0
+          ]
+        },
+        {
+          "timestamp": "2016-12-19T12:20:00+00:00",
+          "direction": 122.69531,
+          "speed": 4.16016,
+          "upstream_mw": [
+            0.0026005396799464774,
+            0.0027640149051848767,
+            0.0026004509446343675
+          ]
+        },
+        {
+          "timestamp": "2016-12-30T00:30:00+00:00",
+          "direction": 206.36719,
+          "speed": 6.03516,
+          "upstream_mw": [
+            11.773123769123155,
+            11.917925858731099,
+            11.774256780395264
+          ]
+        },
+        {
+          "timestamp": "2017-01-01T05:20:00+00:00",
+          "direction": 213.39844,
+          "speed": 12.24609,
+          "upstream_mw": [
+            765.1768689857507,
+            770.2420434062145,
+            765.1851337355356
+          ]
+        },
+        {
+          "timestamp": "2017-01-04T03:50:00+00:00",
+          "direction": 318.16406,
+          "speed": 14.82422,
+          "upstream_mw": [
+            778.205198664337,
+            776.9230227261031,
+            778.2123762594204
+          ]
+        },
+        {
+          "timestamp": "2017-02-27T11:50:00+00:00",
+          "direction": 184.21875,
+          "speed": 20.39063,
+          "upstream_mw": [
+            810.0,
+            809.058651973171,
+            810.0
+          ]
+        }
+      ],
+      "max_native_discrepancy_mw": 5.684341886080801e-13
+    },
+    "2": {
+      "site": 2,
+      "files": [
+        {
+          "name": "2_20160811_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V5_1_Final.csv",
+          "sha256": "9002386835ecee1dc7c819141787f9775fea8321455972a76b94b775545221bd",
+          "raw_rows": 3193
+        },
+        {
+          "name": "2_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V4_2_Final.csv",
+          "sha256": "4411c08d2182da0286752276814d57891a4f87244fcbc0a00995e1e7590f886f",
+          "raw_rows": 4463
+        },
+        {
+          "name": "2_20160629_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V3_4_Final.csv",
+          "sha256": "ddd07447963f4951708989d9edcf0b3d560f76fb4e9e09a361c09c307c56e639",
+          "raw_rows": 4461
+        },
+        {
+          "name": "2_20160615_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V2_2_Final.csv",
+          "sha256": "4fdc5ba1eff9ac6fb192ff95ee6df65a631820ce8dddfc0a261a094235425143",
+          "raw_rows": 4446
+        },
+        {
+          "name": "2_20160401_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V1_1_Final.csv",
+          "sha256": "aa490a7839a4c6a5c3a03384e0114bce75062b14e7fb9aabbfd14df3ea66e2a5",
+          "raw_rows": 4437
+        }
+      ],
+      "n_files": 5,
+      "raw_rows": 21000,
+      "duplicated_time_slots": 4,
+      "repeat_rows": 4,
+      "unique_slots": 20996,
+      "conflicting_valid_pairs_excluded": 0,
+      "no_numeric_pair": 2391,
+      "usable": 18605,
+      "missing_from_span": 0,
+      "span_slots": 20996,
+      "coverage_fraction": 0.8861211659363688,
+      "valid_fraction_reported": 0.8861211659363688,
+      "first": "2016-02-12T16:20:00+00:00",
+      "last": "2016-07-07T11:30:00+00:00",
+      "usable_hours": 3100.8333333333335,
+      "extra_quality_flag_fields": [],
+      "invalid_fields_in_raw_rows": {
+        "(False, False)": 2389,
+        "(True, False)": 2
+      },
+      "paired": {
+        "nominal": {
+          "annualized_gain_mwh8760": 1955.4659515363144,
+          "sample_gain_mwh": 692.1888133244507,
+          "mean_gain_kw": 223.22670679638293,
+          "positive": 10163,
+          "negative": 4771
+        },
+        "angular": {
+          "annualized_gain_mwh8760": 26.35224435612264,
+          "sample_gain_mwh": 9.328072797672407,
+          "mean_gain_kw": 3.0082470726167396,
+          "positive": 10300,
+          "negative": 4449
+        },
+        "baseline_mwh8760": 2338809.5648469655
+      },
+      "speeds_m_s_range": [
+        0.70313,
+        28.47656
+      ],
+      "bearings_range_deg": [
+        0.0,
+        359.64844
+      ],
+      "distinct_bearings": 1024,
+      "zero_speed": 0,
+      "native_spot_checks": [
+        {
+          "timestamp": "2016-02-12T16:20:00+00:00",
+          "direction": 71.36719,
+          "speed": 7.96875,
+          "upstream_mw": [
+            76.06141263690976,
+            76.50285518184647,
+            76.06319976214331
+          ]
+        },
+        {
+          "timestamp": "2016-02-27T06:20:00+00:00",
+          "direction": 68.55469,
+          "speed": 7.79297,
+          "upstream_mw": [
+            69.18405940448278,
+            67.34067616140902,
+            69.18597040181454
+          ]
+        },
+        {
+          "timestamp": "2016-03-05T21:50:00+00:00",
+          "direction": 318.51563,
+          "speed": 13.53516,
+          "upstream_mw": [
+            739.8270319165752,
+            741.334376878413,
+            739.7578993145415
+          ]
+        },
+        {
+          "timestamp": "2016-03-07T05:40:00+00:00",
+          "direction": 333.98438,
+          "speed": 8.08594,
+          "upstream_mw": [
+            109.3232821764387,
+            111.11801324713109,
+            109.3224936851712
+          ]
+        },
+        {
+          "timestamp": "2016-03-12T16:30:00+00:00",
+          "direction": 7.73438,
+          "speed": 5.27344,
+          "upstream_mw": [
+            2.1936498506085935,
+            2.0862182095279564,
+            2.1934398953116507
+          ]
+        },
+        {
+          "timestamp": "2016-03-13T20:50:00+00:00",
+          "direction": 53.78906,
+          "speed": 11.07422,
+          "upstream_mw": [
+            620.0668038170643,
+            623.9190061538177,
+            620.0727593118381
+          ]
+        },
+        {
+          "timestamp": "2016-03-22T03:40:00+00:00",
+          "direction": 285.11719,
+          "speed": 5.625,
+          "upstream_mw": [
+            5.695020085289514,
+            5.866925349415318,
+            5.695403463774514
+          ]
+        },
+        {
+          "timestamp": "2016-03-27T07:20:00+00:00",
+          "direction": 197.57813,
+          "speed": 11.83594,
+          "upstream_mw": [
+            665.0222138581588,
+            660.7629955553193,
+            665.0376589306406
+          ]
+        },
+        {
+          "timestamp": "2016-03-28T09:10:00+00:00",
+          "direction": 208.125,
+          "speed": 28.47656,
+          "upstream_mw": [
+            140.0,
+            130.0,
+            140.0
+          ]
+        },
+        {
+          "timestamp": "2016-04-10T09:20:00+00:00",
+          "direction": 128.67188,
+          "speed": 3.92578,
+          "upstream_mw": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "timestamp": "2016-04-10T18:20:00+00:00",
+          "direction": 65.74219,
+          "speed": 13.59375,
+          "upstream_mw": [
+            752.2807035666115,
+            724.3806095389081,
+            752.2533437800425
+          ]
+        },
+        {
+          "timestamp": "2016-04-24T01:10:00+00:00",
+          "direction": 309.375,
+          "speed": 13.125,
+          "upstream_mw": [
+            726.9463437609005,
+            725.5216937298177,
+            727.0781141319554
+          ]
+        },
+        {
+          "timestamp": "2016-04-25T08:20:00+00:00",
+          "direction": 235.54688,
+          "speed": 8.84766,
+          "upstream_mw": [
+            190.53989115855333,
+            191.7738780760058,
+            190.5394331254663
+          ]
+        },
+        {
+          "timestamp": "2016-05-06T02:30:00+00:00",
+          "direction": 128.67188,
+          "speed": 9.43359,
+          "upstream_mw": [
+            230.72649756490782,
+            233.70606289037198,
+            230.72804800050557
+          ]
+        },
+        {
+          "timestamp": "2016-05-09T23:20:00+00:00",
+          "direction": 17.22656,
+          "speed": 2.16797,
+          "upstream_mw": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "timestamp": "2016-05-13T21:20:00+00:00",
+          "direction": 2.10938,
+          "speed": 13.76953,
+          "upstream_mw": [
+            749.1447223894479,
+            732.5065559626026,
+            749.1068290669546
+          ]
+        },
+        {
+          "timestamp": "2016-05-24T09:30:00+00:00",
+          "direction": 340.3125,
+          "speed": 8.49609,
+          "upstream_mw": [
+            140.94666740073836,
+            144.8324720590706,
+            140.95171560140554
+          ]
+        },
+        {
+          "timestamp": "2016-06-08T01:50:00+00:00",
+          "direction": 16.875,
+          "speed": 7.03125,
+          "upstream_mw": [
+            37.436093247054956,
+            37.92099302174507,
+            37.4371684897536
+          ]
+        },
+        {
+          "timestamp": "2016-06-16T15:30:00+00:00",
+          "direction": 64.6875,
+          "speed": 0.70313,
+          "upstream_mw": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "timestamp": "2016-06-20T23:20:00+00:00",
+          "direction": 215.15625,
+          "speed": 6.85547,
+          "upstream_mw": [
+            35.76532210813092,
+            36.48466205317802,
+            35.768036734700786
+          ]
+        },
+        {
+          "timestamp": "2016-06-22T18:50:00+00:00",
+          "direction": 88.59375,
+          "speed": 2.92969,
+          "upstream_mw": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "max_native_discrepancy_mw": 5.684341886080801e-13
+    }
+  },
+  "common_utc_slots": {
+    "n": 18093,
+    "first": "2016-02-12T16:20:00+00:00",
+    "last": "2016-06-22T18:50:00+00:00",
+    "1": {
+      "nominal": {
+        "annualized_gain_mwh8760": 486.4858816695837,
+        "sample_gain_mwh": 167.46554522541433,
+        "mean_gain_kw": 55.534917998810926,
+        "positive": 9717,
+        "negative": 4974
+      },
+      "angular": {
+        "annualized_gain_mwh8760": 39.7992569948545,
+        "sample_gain_mwh": 13.700303592235587,
+        "mean_gain_kw": 4.543294177494806,
+        "positive": 10225,
+        "negative": 4274
+      },
+      "baseline_mwh8760": 2605919.537767892
+    },
+    "2": {
+      "nominal": {
+        "annualized_gain_mwh8760": 1844.7012007403573,
+        "sample_gain_mwh": 635.0110126521173,
+        "mean_gain_kw": 210.58232885163898,
+        "positive": 9860,
+        "negative": 4654
+      },
+      "angular": {
+        "annualized_gain_mwh8760": 25.754157708190455,
+        "sample_gain_mwh": 8.865486594640219,
+        "mean_gain_kw": 2.939972341117632,
+        "positive": 9988,
+        "negative": 4343
+      },
+      "baseline_mwh8760": 2332061.7147947378
+    }
+  }
+}

@@ -1,0 +1,255 @@
+[
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/da5fbb9a-d642-43a9-82ec-87457560c317/1490971344bwfz_20170301_fugro_metocean_campaign_ws157_location 1_period16-v01-f.zip",
+    "output": [
+      {
+        "filename": "1_20170301_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V16_1.csv",
+        "sha256": "d79784b43d276912630756914df1184dcdc5b93bffd88997e10608c9b72fc16a",
+        "compressed_bytes": 303159
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/c2f2132e-4e5d-4a0d-84b8-f9b8b6f6a01c/1487249056bwfz_20170214_fugro_metocean_campaign_ws157_location 1_period15-v02-f.zip",
+    "output": [
+      {
+        "filename": "1_20170214_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V15_Final.csv",
+        "sha256": "7ea1086907db109ea6b4e56e4dadc52ca34d9761e0bbc462ebf020a8b591d5fe",
+        "compressed_bytes": 299947
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/32bdff8f-b050-476e-bf8f-a1933414868e/1485873616bwfz_20170127_fugro_metocean_campaign_ws156 and ws157_location 1_period14-v02-f.zip",
+    "output": [
+      {
+        "filename": "1_20170127_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V14_2_Final.csv",
+        "sha256": "34c628c522c2d5a7fe57b2820fa5239509e68776c5519d7d6fef95519ec5c4e9",
+        "compressed_bytes": 301932
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/f4f933ed-6dbd-4841-b17f-19586745223d/1482247428bwfz_20161129_fugro_metocean_campaign_ws156_location 1_period13.zip",
+    "output": [
+      {
+        "filename": "1_20161129_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V13_1_Final.csv",
+        "sha256": "d28727b839f5c527dc226b8f8552849916a5eba871593eb8761833bf358a0c99",
+        "compressed_bytes": 348603
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/bc15ec3e-7a7a-4c3f-b7e1-f01330c69dfa/1478868999bwfz_20161025_fugro_metocean_campaign_ws156_location 1_period12_v1.zip",
+    "output": [
+      {
+        "filename": "1_20161025_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V12_1_Final.csv",
+        "sha256": "b8b4f2fa4fa380a4daaa738970fc4f259bba776a022d869db4ec99ffe4a2d692",
+        "compressed_bytes": 293527
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/f4ff9d94-1ae2-47f6-b8db-3923be8b4c05/1476688893bwfz_20160930_fugro_metocean_campaign_ws156_location 1_period11_v1.zip",
+    "output": [
+      {
+        "filename": "1_20160930_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V11_1_Final.csv",
+        "sha256": "17b831dd6c38b8a5b0543e56c90eff8dc73c9d9bec8a8fa02c5b7ec27a42985d",
+        "compressed_bytes": 304600
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/6efa8d33-252a-441b-bc6a-33f991cf1159/1474622221bwfz_20160909_fugro_metocean_campaign_ws156_location 1_period 10_v1.zip",
+    "output": [
+      {
+        "filename": "1_20160909_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V10_1_Final.csv",
+        "sha256": "6d4d373352884ef0cf183796fae88053cb8058b39e69d637ede6186fb47911ce",
+        "compressed_bytes": 296158
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/e459c582-796a-46d2-be61-14050518fae6/147317128520160627_sdb_fugro_lot1_ws149_15_dec_19_jan_v2_final.zip",
+    "output": [
+      {
+        "filename": "1_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot1_15_dec_19_jan_V2_Final.csv",
+        "sha256": "f00547e91ea3b4277c633db3b80a319cac6f023128a774a4bf8aea74d329d3f8",
+        "compressed_bytes": 130445
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/2ceb9e34-f7ed-48ca-a701-6ba396bf465b/147317065320160627_sdb_fugro_lot1_ws149_14_sept_2015_06_oct2015_2_final.zip",
+    "output": [
+      {
+        "filename": "1_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_recalculated_Lot1_14_sept_2015_06_oct2015_2_Final.csv",
+        "sha256": "3fd81957e1cd36eabc1f8cbc624cda9f8b2c40377ecb41facffe8808c1ce137f",
+        "compressed_bytes": 485380
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/36964f39-4a10-4648-8776-1ddb95ebc4ad/1471522697bwfz_20160817_fugro_metocean_campaign_ws157_location 1_period 9_v2-f.zip",
+    "output": [
+      {
+        "filename": "1_20160817_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V9_2_Final.csv",
+        "sha256": "17f8605480dba0d8c67aeea6e806b4af40fe57cce460dfe49ef2bbcf88131656",
+        "compressed_bytes": 342536
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/76970614-b132-47b0-9031-fb59b8d92d5e/1467982636bwfz_20160705_fugro_metocean_campaign_ws157_location 1_period 8_v2-f.zip",
+    "output": [
+      {
+        "filename": "1_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V8_1_Final.csv",
+        "sha256": "68b2e37ce4a6d3ea02d4e9c9d4c06189fdd00126a20153dcfa63a306539c2ab8",
+        "compressed_bytes": 337601
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/e6615eb1-0c00-4281-b0d1-fb962e1f4586/1467297690bwfz_20160519_fugro_metocean_campaign_ws157_location 1_period 7_v1.zip",
+    "output": [
+      {
+        "filename": "1_20160519_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V7_1_Final.csv",
+        "sha256": "e9ed5d76038e0fd62aebb681d1c8154a7e2eb677e1f26d93894b89d0ba93364e",
+        "compressed_bytes": 336758
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/16830e3d-b2f3-4747-b1da-06df8b7c410b/1466510442bwfz_20160519_fugro_metocean_campaign_ws157_location 1_period 6_v1-f.zip",
+    "output": [
+      {
+        "filename": "1_20160519_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V6_1_Final.csv",
+        "sha256": "7ddc3dcabb05636f1976bfe2465927f58617e53ac1ee7d6ec977244da2bffe95",
+        "compressed_bytes": 341866
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/751e9a42-c9c9-450e-9823-5c2f285999b3/1460719441bwfz_20160404_fugro_metocean_campaign_ws157_location 1_period 5_v1-f.zip",
+    "output": [
+      {
+        "filename": "1_20160321_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V5_1_Final.csv",
+        "sha256": "e614c6e289c0893c25685a81bb5fb92b40f6c62995c9876b7674fd3ef3a8f25d",
+        "compressed_bytes": 334212
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/812022e0-1575-4860-8b6d-b1f98a16d10a/1458899133bwfz_20160314_fugro_metocean_campaign_ws149_location 1_period 4_v2.zip",
+    "output": [
+      {
+        "filename": "1_20160314_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V4_2_Final.csv",
+        "sha256": "cc62e75fee2dcb35483cef805dba1fbbffb6903ee123bf43727e8a47df1a4490",
+        "compressed_bytes": 339071
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/9061c37a-08f0-4f47-b6b2-2b4ca89c719b/1457621344bwfz_20160204_fugro_metocean_campaign_location 1_period3_v3.zip",
+    "output": [
+      {
+        "filename": "1_20160204_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V3_3_Final.csv",
+        "sha256": "d1daeb1a5df626447cb68b45024f852ba4ce9993d1cc1985b0463e9e423e2c80",
+        "compressed_bytes": 387994
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/0bbc5c58-f709-410b-bc38-8ab422b92883/1457621242bwfz_20151118_fugro_metocean_campaign_location 1_period2_v2.zip",
+    "output": [
+      {
+        "filename": "1_20151118_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V2_2_Final.csv",
+        "sha256": "465ae280170d659923b65ab4c2316b646747123ed1c76a40649f00bf7067f5c7",
+        "compressed_bytes": 360253
+      }
+    ]
+  },
+  {
+    "site": 1,
+    "url": "https://offshorewind.rvo.nl/file/download/d6f5f891-99fc-47e9-8f7e-cca28c127f6c/1457621169bwfz_20151118_fugro_metocean_campaign_location 1_period1_v4.zip",
+    "output": [
+      {
+        "filename": "1_20151118_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS_V1_4_Final.csv",
+        "sha256": "3cf19e54c82daf277009d222851f6fbc19dfeefc7e7cc9245dc05b4ae9d8229a",
+        "compressed_bytes": 366804
+      }
+    ]
+  },
+  {
+    "site": 2,
+    "url": "https://offshorewind.rvo.nl/file/download/040873d1-aa31-4b67-8af6-361764a7d026/1472570516bwfz_20160811_fugro_metocean_campaign_ws156_location 2_period 5_v1-f.zip",
+    "output": [
+      {
+        "filename": "2_20160811_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V5_1_Final.csv",
+        "sha256": "9002386835ecee1dc7c819141787f9775fea8321455972a76b94b775545221bd",
+        "compressed_bytes": 111038
+      }
+    ]
+  },
+  {
+    "site": 2,
+    "url": "https://offshorewind.rvo.nl/file/download/a65cd10e-b9aa-49da-b707-96819e5ac87c/1467983482bwfz_20160705_fugro_metocean_campaign_ws156_location 2_period 4_v3-f.zip",
+    "output": [
+      {
+        "filename": "2_20160627_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V4_2_Final.csv",
+        "sha256": "4411c08d2182da0286752276814d57891a4f87244fcbc0a00995e1e7590f886f",
+        "compressed_bytes": 334072
+      }
+    ]
+  },
+  {
+    "site": 2,
+    "url": "https://offshorewind.rvo.nl/file/download/b70ecfc0-111c-4937-8e6b-f3d2332d1354/1467297461bwfz_20160629_fugro_metocean_campaign_ws156_location 2_period 3_v4-f.zip",
+    "output": [
+      {
+        "filename": "2_20160629_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V3_4_Final.csv",
+        "sha256": "ddd07447963f4951708989d9edcf0b3d560f76fb4e9e09a361c09c307c56e639",
+        "compressed_bytes": 336334
+      }
+    ]
+  },
+  {
+    "site": 2,
+    "url": "https://offshorewind.rvo.nl/file/download/5d15b683-d259-49dd-87ed-1b4c37843c00/1466515962bwfz_20160621_fugro_metocean_campaign_ws156_location 2_period 2_v3-f.zip",
+    "output": [
+      {
+        "filename": "2_20160615_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V2_2_Final.csv",
+        "sha256": "4fdc5ba1eff9ac6fb192ff95ee6df65a631820ce8dddfc0a261a094235425143",
+        "compressed_bytes": 338812
+      }
+    ]
+  },
+  {
+    "site": 2,
+    "url": "https://offshorewind.rvo.nl/file/download/90954e8b-d860-4a48-90d9-4a5b480a6122/1460719330bwfz_20160404_fugro_metocean_campaign_ws156_location 2_period 1_v1-f.zip",
+    "output": [
+      {
+        "filename": "2_20160401_SDB_Fugro_WindResourceSpeedDirectionTIStat_OKS__lot2_V1_1_Final.csv",
+        "sha256": "aa490a7839a4c6a5c3a03384e0114bce75062b14e7fb9aabbfd14df3ea66e2a5",
+        "compressed_bytes": 330338
+      }
+    ]
+  }
+]
