@@ -1,0 +1,227 @@
+{
+  "pin": "5f798445728f5d057cb9a4d854aa7ba61f8037a1",
+  "validator_sha256": "0b56fa75ea7de1d4a7e3dbd2d5b88e7ac779d69e4287e1247305d873a06a8afa",
+  "cases": {
+    "i19": {
+      "posted_cost": 42833,
+      "reference_path": "assets/files/solutions/public/IHTP/sol_i19.json",
+      "reference_sha256": "f9b6424596b4d4dfbe00985e104706821e906bee9ce9c0b061b11eb89795c1dd",
+      "instance_sha256": "8d5b640ace625978e634f0a94fa53d969720e83fc48b9ac3287fb3e3106dc50c"
+    },
+    "m29": {
+      "posted_cost": 48075,
+      "reference_path": "assets/files/solutions/hidden/IHTP/sol_m29.json",
+      "reference_sha256": "d08a538423005f5343df769007dd4528ee7d5e8c75b3f9acd86f770c3ad50271",
+      "instance_sha256": "bb5a0900c75654f0bf0db4470be6fe335be3ad63db141067e8c68fa0bf7d7a13"
+    }
+  },
+  "results": [
+    {
+      "label": "most-admissions",
+      "case": "i19",
+      "patch": "i19-most-admissions.json",
+      "patch_sha256": "e638ef81339acbae2075053cac1f3f1f15aef3c7675e647e9999bd5a26188e1e",
+      "schedule_signature": "341d8b849c74424390340b714ac91b938dbb4588a6dedac0650140a0c5c303e0",
+      "cost": 42830,
+      "baseline": 42833,
+      "admitted_before": 264,
+      "admitted_after": 266,
+      "admissions": [
+        {
+          "admission_day": 18,
+          "id": "p103",
+          "room": "r08",
+          "operating_theater": "t2",
+          "length_of_stay": 6
+        },
+        {
+          "admission_day": 11,
+          "id": "p205",
+          "room": "r06",
+          "operating_theater": "t0",
+          "length_of_stay": 6
+        }
+      ],
+      "reassigned_room_shifts": 86,
+      "newly_active_on_duty_shifts": 6,
+      "previously_active_now_unused": 4,
+      "cost_components_before": {
+        "RoomAgeMix": 143,
+        "RoomSkillLevel": 710,
+        "ContinuityOfCare": 7325,
+        "ExcessiveNurseWorkload": 590,
+        "OpenOperatingTheater": 1920,
+        "SurgeonTransfer": 130,
+        "PatientDelay": 8265,
+        "ElectiveUnscheduledPatients": 23750
+      },
+      "cost_components_after": {
+        "RoomAgeMix": 145,
+        "RoomSkillLevel": 750,
+        "ContinuityOfCare": 7390,
+        "ExcessiveNurseWorkload": 610,
+        "OpenOperatingTheater": 1920,
+        "SurgeonTransfer": 140,
+        "PatientDelay": 8625,
+        "ElectiveUnscheduledPatients": 23250
+      }
+    },
+    {
+      "label": "most-admissions",
+      "case": "m29",
+      "patch": "m29-most-admissions.json",
+      "patch_sha256": "7b3cd7c89d09af0ead186f4e90cb6840b4ddc6b43576d3c73b7552193fe5f49c",
+      "schedule_signature": "0637a64e8ff8d22154d08d70f800bbfdf0fd05a6db8520d9dc1d598d423f28f8",
+      "cost": 48042,
+      "baseline": 48075,
+      "admitted_before": 382,
+      "admitted_after": 386,
+      "admissions": [
+        {
+          "admission_day": 18,
+          "id": "p052",
+          "room": "r37",
+          "operating_theater": "t3",
+          "length_of_stay": 4
+        },
+        {
+          "admission_day": 19,
+          "id": "p166",
+          "room": "r20",
+          "operating_theater": "t0",
+          "length_of_stay": 9
+        },
+        {
+          "admission_day": 15,
+          "id": "p237",
+          "room": "r12",
+          "operating_theater": "t0",
+          "length_of_stay": 2
+        },
+        {
+          "admission_day": 13,
+          "id": "p238",
+          "room": "r38",
+          "operating_theater": "t4",
+          "length_of_stay": 4
+        }
+      ],
+      "reassigned_room_shifts": 676,
+      "newly_active_on_duty_shifts": 40,
+      "previously_active_now_unused": 54,
+      "cost_components_before": {
+        "RoomAgeMix": 60,
+        "RoomSkillLevel": 80,
+        "ContinuityOfCare": 2210,
+        "ExcessiveNurseWorkload": 0,
+        "OpenOperatingTheater": 3350,
+        "SurgeonTransfer": 300,
+        "PatientDelay": 4725,
+        "ElectiveUnscheduledPatients": 37350
+      },
+      "cost_components_after": {
+        "RoomAgeMix": 60,
+        "RoomSkillLevel": 80,
+        "ContinuityOfCare": 2147,
+        "ExcessiveNurseWorkload": 0,
+        "OpenOperatingTheater": 3350,
+        "SurgeonTransfer": 300,
+        "PatientDelay": 5355,
+        "ElectiveUnscheduledPatients": 36750
+      }
+    },
+    {
+      "label": "lowest-cost",
+      "case": "i19",
+      "patch": "i19-lowest-cost.json",
+      "patch_sha256": "e475de739493c7fef7d9e2f784fdd8bbe4096f63b90e754efcd959fb0c4aec01",
+      "schedule_signature": "9e0b4ce7241b7326751c2d59e09bfff09f321579b64bedceebab61e6c9c66ce8",
+      "cost": 42815,
+      "baseline": 42833,
+      "admitted_before": 264,
+      "admitted_after": 265,
+      "admissions": [
+        {
+          "admission_day": 11,
+          "id": "p205",
+          "room": "r06",
+          "operating_theater": "t0",
+          "length_of_stay": 6
+        }
+      ],
+      "reassigned_room_shifts": 77,
+      "newly_active_on_duty_shifts": 6,
+      "previously_active_now_unused": 5,
+      "cost_components_before": {
+        "RoomAgeMix": 143,
+        "RoomSkillLevel": 710,
+        "ContinuityOfCare": 7325,
+        "ExcessiveNurseWorkload": 590,
+        "OpenOperatingTheater": 1920,
+        "SurgeonTransfer": 130,
+        "PatientDelay": 8265,
+        "ElectiveUnscheduledPatients": 23750
+      },
+      "cost_components_after": {
+        "RoomAgeMix": 145,
+        "RoomSkillLevel": 740,
+        "ContinuityOfCare": 7365,
+        "ExcessiveNurseWorkload": 605,
+        "OpenOperatingTheater": 1920,
+        "SurgeonTransfer": 140,
+        "PatientDelay": 8400,
+        "ElectiveUnscheduledPatients": 23500
+      }
+    },
+    {
+      "label": "lowest-cost",
+      "case": "m29",
+      "patch": "m29-lowest-cost.json",
+      "patch_sha256": "e2ff7bcd46068f72d8ec5b17aee4a38d0569fd20123940191a8169ece73980c4",
+      "schedule_signature": "336225296b021a7b095c87a5859e9b60d2da56f6e0a434d92c7c983c5be3a3ed",
+      "cost": 47982,
+      "baseline": 48075,
+      "admitted_before": 382,
+      "admitted_after": 384,
+      "admissions": [
+        {
+          "admission_day": 18,
+          "id": "p052",
+          "room": "r37",
+          "operating_theater": "t3",
+          "length_of_stay": 4
+        },
+        {
+          "admission_day": 13,
+          "id": "p238",
+          "room": "r38",
+          "operating_theater": "t4",
+          "length_of_stay": 4
+        }
+      ],
+      "reassigned_room_shifts": 614,
+      "newly_active_on_duty_shifts": 43,
+      "previously_active_now_unused": 48,
+      "cost_components_before": {
+        "RoomAgeMix": 60,
+        "RoomSkillLevel": 80,
+        "ContinuityOfCare": 2210,
+        "ExcessiveNurseWorkload": 0,
+        "OpenOperatingTheater": 3350,
+        "SurgeonTransfer": 300,
+        "PatientDelay": 4725,
+        "ElectiveUnscheduledPatients": 37350
+      },
+      "cost_components_after": {
+        "RoomAgeMix": 60,
+        "RoomSkillLevel": 80,
+        "ContinuityOfCare": 2132,
+        "ExcessiveNurseWorkload": 0,
+        "OpenOperatingTheater": 3350,
+        "SurgeonTransfer": 300,
+        "PatientDelay": 5010,
+        "ElectiveUnscheduledPatients": 37050
+      }
+    }
+  ]
+}

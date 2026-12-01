@@ -1,0 +1,325 @@
+{
+  "maximum": 589,
+  "upper_by_surgeon": {
+    "s0": 71,
+    "s1": 50,
+    "s2": 48,
+    "s3": 59,
+    "s4": 45,
+    "s5": 58,
+    "s6": 89,
+    "s7": 51,
+    "s8": 56,
+    "s9": 62
+  },
+  "minimum_delay_proof": {
+    "new": "p297",
+    "max_shift": [
+      28,
+      4
+    ],
+    "full_stay": false,
+    "surgeon": "s3",
+    "total_cases": 59,
+    "slack": 0,
+    "feasible": false,
+    "visited": 1063
+  },
+  "schedules": {
+    "reference": {
+      "admitted": 588,
+      "optional": 168,
+      "added": [],
+      "new_day": null,
+      "changed_admissions": {},
+      "delayed": 0,
+      "advanced": 0,
+      "longest_delay": 0,
+      "maximum_absolute_shift": 0,
+      "existing_net_delay": 0,
+      "full_stays": 541,
+      "spill_stays": 47,
+      "existing_new_spills": [],
+      "existing_spills_resolved": [],
+      "existing_ward_changes": 0,
+      "existing_theatre_changes": 0,
+      "total_delay": 1494,
+      "occupied_theatre_days": 114,
+      "official": {
+        "total": 42946,
+        "hard_violations": 0,
+        "components": {
+          "RoomAgeMix": 46,
+          "RoomSkillLevel": 1855,
+          "ContinuityOfCare": 12835,
+          "ExcessiveNurseWorkload": 180,
+          "OpenOperatingTheater": 4560,
+          "SurgeonTransfer": 480,
+          "PatientDelay": 14940,
+          "ElectiveUnscheduledPatients": 8050
+        }
+      }
+    },
+    "primary": {
+      "admitted": 589,
+      "optional": 169,
+      "added": [
+        "p297"
+      ],
+      "new_day": 14,
+      "changed_admissions": {
+        "p085": [
+          22,
+          25
+        ],
+        "p172": [
+          4,
+          17
+        ],
+        "p186": [
+          4,
+          21
+        ],
+        "p267": [
+          22,
+          23
+        ],
+        "p305": [
+          17,
+          14
+        ],
+        "p306": [
+          14,
+          4
+        ],
+        "p382": [
+          23,
+          22
+        ],
+        "p393": [
+          25,
+          22
+        ],
+        "p493": [
+          21,
+          22
+        ],
+        "p577": [
+          23,
+          25
+        ]
+      },
+      "delayed": 6,
+      "advanced": 4,
+      "longest_delay": 17,
+      "maximum_absolute_shift": 17,
+      "existing_net_delay": 20,
+      "full_stays": 542,
+      "spill_stays": 47,
+      "existing_new_spills": [],
+      "existing_spills_resolved": [],
+      "existing_ward_changes": 25,
+      "existing_theatre_changes": 349,
+      "total_delay": 1528,
+      "occupied_theatre_days": 114,
+      "official": {
+        "total": 42758,
+        "hard_violations": 0,
+        "components": {
+          "RoomAgeMix": 43,
+          "RoomSkillLevel": 1815,
+          "ContinuityOfCare": 12960,
+          "ExcessiveNurseWorkload": 180,
+          "OpenOperatingTheater": 4560,
+          "SurgeonTransfer": 220,
+          "PatientDelay": 15280,
+          "ElectiveUnscheduledPatients": 7700
+        }
+      }
+    },
+    "fixed_588_initial": {
+      "admitted": 588,
+      "optional": 168,
+      "added": [],
+      "new_day": null,
+      "changed_admissions": {},
+      "delayed": 0,
+      "advanced": 0,
+      "longest_delay": 0,
+      "maximum_absolute_shift": 0,
+      "existing_net_delay": 0,
+      "full_stays": 541,
+      "spill_stays": 47,
+      "existing_new_spills": [],
+      "existing_spills_resolved": [],
+      "existing_ward_changes": 0,
+      "existing_theatre_changes": 302,
+      "total_delay": 1494,
+      "occupied_theatre_days": 114,
+      "official": {
+        "total": 42681,
+        "hard_violations": 0,
+        "components": {
+          "RoomAgeMix": 46,
+          "RoomSkillLevel": 1855,
+          "ContinuityOfCare": 12835,
+          "ExcessiveNurseWorkload": 175,
+          "OpenOperatingTheater": 4560,
+          "SurgeonTransfer": 220,
+          "PatientDelay": 14940,
+          "ElectiveUnscheduledPatients": 8050
+        }
+      }
+    },
+    "fixed_588": {
+      "admitted": 588,
+      "optional": 168,
+      "added": [],
+      "new_day": null,
+      "changed_admissions": {},
+      "delayed": 0,
+      "advanced": 0,
+      "longest_delay": 0,
+      "maximum_absolute_shift": 0,
+      "existing_net_delay": 0,
+      "full_stays": 541,
+      "spill_stays": 47,
+      "existing_new_spills": [],
+      "existing_spills_resolved": [],
+      "existing_ward_changes": 0,
+      "existing_theatre_changes": 302,
+      "total_delay": 1494,
+      "occupied_theatre_days": 114,
+      "official": {
+        "total": 42661,
+        "hard_violations": 0,
+        "components": {
+          "RoomAgeMix": 46,
+          "RoomSkillLevel": 1710,
+          "ContinuityOfCare": 12950,
+          "ExcessiveNurseWorkload": 185,
+          "OpenOperatingTheater": 4560,
+          "SurgeonTransfer": 220,
+          "PatientDelay": 14940,
+          "ElectiveUnscheduledPatients": 8050
+        }
+      }
+    },
+    "minimum_delay_589": {
+      "admitted": 589,
+      "optional": 169,
+      "added": [
+        "p297"
+      ],
+      "new_day": 14,
+      "changed_admissions": {
+        "p085": [
+          22,
+          23
+        ],
+        "p100": [
+          9,
+          13
+        ],
+        "p153": [
+          5,
+          4
+        ],
+        "p229": [
+          4,
+          5
+        ],
+        "p256": [
+          17,
+          14
+        ],
+        "p267": [
+          22,
+          25
+        ],
+        "p305": [
+          17,
+          13
+        ],
+        "p306": [
+          14,
+          9
+        ],
+        "p382": [
+          23,
+          22
+        ],
+        "p393": [
+          25,
+          22
+        ],
+        "p406": [
+          9,
+          14
+        ],
+        "p427": [
+          13,
+          17
+        ],
+        "p443": [
+          5,
+          9
+        ],
+        "p482": [
+          14,
+          19
+        ],
+        "p489": [
+          19,
+          21
+        ],
+        "p493": [
+          21,
+          22
+        ],
+        "p517": [
+          9,
+          5
+        ],
+        "p544": [
+          21,
+          19
+        ],
+        "p569": [
+          23,
+          25
+        ]
+      },
+      "delayed": 11,
+      "advanced": 8,
+      "longest_delay": 5,
+      "maximum_absolute_shift": 5,
+      "existing_net_delay": 9,
+      "full_stays": 540,
+      "spill_stays": 49,
+      "existing_new_spills": [
+        "p267",
+        "p569"
+      ],
+      "existing_spills_resolved": [],
+      "existing_ward_changes": 25,
+      "existing_theatre_changes": 323,
+      "total_delay": 1517,
+      "occupied_theatre_days": 114,
+      "official": {
+        "total": 42837,
+        "hard_violations": 0,
+        "components": {
+          "RoomAgeMix": 47,
+          "RoomSkillLevel": 1830,
+          "ContinuityOfCare": 12990,
+          "ExcessiveNurseWorkload": 320,
+          "OpenOperatingTheater": 4560,
+          "SurgeonTransfer": 220,
+          "PatientDelay": 15170,
+          "ElectiveUnscheduledPatients": 7700
+        }
+      }
+    }
+  }
+}

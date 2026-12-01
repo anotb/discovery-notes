@@ -1,4 +1,12 @@
-# 587 surgeries in 115 operating-room days
+# Hospital scheduling on the IHTP benchmarks
+
+The organizers later posted a lower-cost m28 schedule with 588 admissions. We kept all 588 and added one. The resulting **589 operations are the maximum allowed by the instance**, even if other elective patients could be substituted and the dates and wards freely reassigned. The 587-operation results below apply to the earlier pinned schedule. [589-operation schedule, cost, date changes and upper-bound proof](m28-589/)
+
+Two other cases allow additional stays with the original patients’ dates, rooms and theatres fixed. Four more patients fit on m29 and two more on i19. Both complete schedules score below the posted references. [Added admissions and official replay](insertions/)
+
+The organizers’ December 1 table contains two earlier schedules from this project, i17 at 39,685 and i19 at 42,833. Their posted JSON matches our submissions in every patient and nurse record. Both author cells in that snapshot are blank. [Posted files and matching checksums](posted-matches.json) · [Organizer table](https://ihtc2024.github.io/ihtp/index.html)
+
+## Earlier 587-operation m28 reference
 
 The published schedule for the synthetic hospital instance **m28** assigns 587 operations over four weeks. Reassigning the operating theatres lets the same cases go ahead on the same dates in **115 room-days instead of 122**, with **22 modeled surgeon transfers instead of 48**. We proved that this assignment attains the minimum weighted theatre cost for these operations on their existing dates. [Published schedule](https://github.com/ihtc2024/ihtc2024.github.io/blob/40e6e1345dd780afd052ea19ad0d4f84ea1cddb4/assets/files/solutions/hidden/IHTP/sol_m28.json)
 

@@ -1,0 +1,16 @@
+[
+  {
+    "instance": "i17",
+    "cost": 39685,
+    "canonical_sha256": "79f2e133320892f2b2d6cde917fdaf1868641207aed774362fe29d1febac52fa",
+    "organizer_file_sha256": "9e4a92aa56b9364bc214d5291cc9e3059781651366afc16c812e8371fd687c5d",
+    "organizer_url": "https://raw.githubusercontent.com/ihtc2024/ihtc2024.github.io/5f798445728f5d057cb9a4d854aa7ba61f8037a1/assets/files/solutions/public/IHTP/sol_i17.json"
+  },
+  {
+    "instance": "i19",
+    "cost": 42833,
+    "canonical_sha256": "0d8d5810bd91d0e81fb8b9580e5715308c808a276c34446c1d3fd2da45c9ebad",
+    "organizer_file_sha256": "f9b6424596b4d4dfbe00985e104706821e906bee9ce9c0b061b11eb89795c1dd",
+    "organizer_url": "https://raw.githubusercontent.com/ihtc2024/ihtc2024.github.io/5f798445728f5d057cb9a4d854aa7ba61f8037a1/assets/files/solutions/public/IHTP/sol_i19.json"
+  }
+]

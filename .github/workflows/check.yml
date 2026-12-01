@@ -24,6 +24,10 @@ jobs:
         run: python3 glass-cutting/verify.py
       - name: Reconstruct all hospital schedules and run the official validator
         run: python3 hospital-scheduling/replay.py --all --official
+      - name: Verify the m28 admissions maximum and the complete schedules
+        run: python3 hospital-scheduling/m28-589/verify.py --official
+      - name: Verify six added admissions against the posted i19 and m29 schedules
+        run: python3 hospital-scheduling/insertions/replay.py --validator hospital-scheduling/.replay/validator/IHTP_Validator --cache /tmp/ihtp-cache --output /tmp/ihtp-rebuilt
       - name: Recover edited Paley signals from their cyclic autocorrelations
         run: |
           python3 paley-recovery/check.py
