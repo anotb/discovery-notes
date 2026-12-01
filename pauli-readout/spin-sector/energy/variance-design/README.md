@@ -1,5 +1,7 @@
 # 32 local measurements beat the 131-setting LiH reference at fixed shots
 
+We later tested the same two sets of measurement axes at every one of PennyLane’s 42 archived LiH bond lengths, after re-encoding the Hamiltonians in spin-block order. Under the same training rule for both schedules, the 32 bases gave **43.52% to 56.76% lower equal-shot variance** across the full catalog. The coefficients used to score each outcome were refitted for each geometry. [Five prespecified tests](geometries/) · [Remaining 37 and full data table](geometries/extension/)
+
 At **one million shots**, a schedule selected using a classical training state estimates the neutral lithium hydride ground energy with **14.16% lower variance using 32 settings instead of 131**. Under equal shot allocation, variance falls from **7.454071 × 10⁻⁷ to 6.398439 × 10⁻⁷ Hartree²**, and root-mean-square error from **0.86337 to 0.79990 mHartree**. The 32 distinct settings comprise 19 from the original schedule and 13 others. Each uses only single-qubit Pauli readout.
 
 The comparison uses exact Born probabilities and the same one-million-shot budget, scoring model and training density for both schedules. It quantifies a reduction in configuration count and statistical variance against this particular reference. Hardware timings, gate errors and readout errors were not measured. [Reference data and method](../variance/) · [Original 12-mode LiH Hamiltonian](https://arxiv.org/abs/1701.08213)

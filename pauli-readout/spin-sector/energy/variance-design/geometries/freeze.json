@@ -1,0 +1,301 @@
+{
+  "plan_sha256": "f8ee7a73ddc3b43398838d075398dece4a6d50dfce87b719fe854377f1ef2e36",
+  "source_protocol_sha256": "1beb811e46dc467a5727508c92cd11a96ac0222867843bb3a082be76c9ae9962",
+  "primary_panel": "seed14-back32",
+  "axes": {
+    "32": [
+      "XXXZZXXZXZZX",
+      "XZXZZXXXXZZX",
+      "XXXZZXZXXZZX",
+      "ZXXZZXXXXZZX",
+      "XZXZXZXZXZXZ",
+      "ZXZZXXZXZZXX",
+      "ZZXXZXXXZXZZ",
+      "ZXZZXXXZXZXZ",
+      "XZXZXZZXZZXX",
+      "XXZXZZXXZXZZ",
+      "XXZXZZZZXXZX",
+      "XYYXXXZZZXXZ",
+      "ZZZXXZXYYXXX",
+      "YYXXZXYYXXZX",
+      "XXZZZXXXXZZX",
+      "YYZZZYXXXZZX",
+      "ZYYZZYZXXZZX",
+      "ZYZZZYYYZZZY",
+      "ZYZYZYYYZYZY",
+      "XXZZZXZYYZZY",
+      "YYZZZYZYYZZY",
+      "ZXZZXZZYZZYZ",
+      "ZYZZYYXXZZXX",
+      "ZYZZYYYYZZYY",
+      "ZZXZXXZXZZXX",
+      "ZXXZXXZYYZYZ",
+      "ZYYZYZZYYZYY",
+      "ZXXZZZXZZZZX",
+      "ZYYZZYYZZZZY",
+      "ZXZXZXZYZYZY",
+      "YYZZZYZXZZZX",
+      "ZXXZZXYZYZZY"
+    ],
+    "131": [
+      "XXXZZZZXXZZX",
+      "ZXXZXXZYYZYZ",
+      "ZYYZYZZYYZYY",
+      "ZYYZZYYZYZZZ",
+      "ZYYZZYZXXZZX",
+      "XXZZXZZZYZYZ",
+      "ZXZZXZXXZZXZ",
+      "ZYYZZZXXYZZY",
+      "XXXZZZZXZZZX",
+      "XZXZZXZYYZZY",
+      "YYYZZZZYZZZY",
+      "ZXXXZXXXZXZZ",
+      "ZXXZZXYZYZZY",
+      "ZXZZXZZYZZYZ",
+      "XXZZZXYZYZZZ",
+      "XZXZZXXXXZZX",
+      "YYXZZXXZXZZZ",
+      "YZYZZYXZXZZX",
+      "YZYZZYYYYZZY",
+      "ZXXXZXXZXXZZ",
+      "ZYZZZYXZXZZZ",
+      "XXXZXZYYZZYY",
+      "XXZZZXZYYZZY",
+      "YYZZZYZYYZZY",
+      "XXZZZXXXXZZX",
+      "XXZZZXXZXZZX",
+      "XZXZXXXZXZXZ",
+      "XZXZZXYYZZZY",
+      "XZXZZXZXZZZX",
+      "XZZZXZXZXZXZ",
+      "YYZZZYXXXZZX",
+      "YYZZZYYZYZZY",
+      "YZYZZYXXZZZX",
+      "YZYZZYYYZZZY",
+      "ZXXZZZXZZZZX",
+      "ZXZXZZXZXXZX",
+      "ZYYYZYXZXXZX",
+      "ZZXZXZYZZZYZ",
+      "XZXZZZYZZZZY",
+      "XZZZZXYYYZZZ",
+      "YYYZYYXXZZXX",
+      "YYZZYYXXXZXX",
+      "YZYYZYYZYYZY",
+      "YZYZYYXXXZXX",
+      "YZYZZZYZZZZY",
+      "YZZZZYXZXZZZ",
+      "ZYZZYZXXYZYY",
+      "XXYZYYYYZZYY",
+      "XXYZZYYYXZZX",
+      "XXZZXXXZZZXZ",
+      "XXZZXXYYXZXX",
+      "XXZZZXYYZZZY",
+      "XZZZXZXXZZXX",
+      "XZZZXZYZYZYY",
+      "YYYYYYYYZYYY",
+      "YYZYZYYYXXZX",
+      "YYZYZZXZZXZX",
+      "YYZYZZYZZYZY",
+      "YYZZYZYZZZYY",
+      "YYZZZYZXZZZX",
+      "YZYYZYYZZYZZ",
+      "YZYYZYZXZXZX",
+      "YZZYZZXXZXZX",
+      "YZZZYYZXXZXZ",
+      "YZZZYZXXZZXX",
+      "ZXZZZXZXZZZX",
+      "ZYZYZYYYZYZY",
+      "ZYZZYYXXZZXX",
+      "ZYZZYYYYZZYY",
+      "ZYZZZYYYZZZY",
+      "ZZXZXXZXZZXX",
+      "XXXZXZXZZZXX",
+      "XZXZZXXZZZZX",
+      "XZZXZXXZXXZX",
+      "XZZXZXYYZYZY",
+      "XZZXZXZYYYZY",
+      "XZZZXXZYZZYZ",
+      "XZZZZXXZXZZX",
+      "XZZZZXYZYZZY",
+      "YYZYYYXXYYYY",
+      "YYZZYYXZZZXX",
+      "YZYZYZXZZZXX",
+      "YZYZZYXZZZZX",
+      "YZZYZZXXYYZY",
+      "YZZYZZZYZYZY",
+      "YZZZYYYYYZYZ",
+      "YZZZYYYYZZYY",
+      "YZZZZYYZYZZY",
+      "ZXXXZXXZZXZX",
+      "ZXXXZXYZZYZY",
+      "ZXZXZXZYZYZY",
+      "ZXZZXZYZZZYY",
+      "ZYYYZYXZZXZX",
+      "ZYYZYYYZZZYY",
+      "ZYYZZYYZZZZY",
+      "XXXXXXZYZYXX",
+      "XXXZZXYZZZZY",
+      "XXZXXXXZZXXX",
+      "XXZXXXYZYYXX",
+      "XXZXYYZXZXXX",
+      "XYYZZXXXZZZX",
+      "XZXXXXYZYYYY",
+      "XZZXZXYZZYZY",
+      "XZZZXXXZZZXZ",
+      "XZZZXXYZZZYY",
+      "YXXZZYZYZZZY",
+      "YYYZZYXZZZZX",
+      "YZZYYYZXXXXX",
+      "YZZZYZXZZZXX",
+      "YZZZYZYZZZYY",
+      "YZZZZYXXXZZX",
+      "XXZXYYYZZYXX",
+      "XXZZZXXZZZZX",
+      "XZZXYYXXZXXX",
+      "XZZZZXXXZZZX",
+      "XZZZZXZYZZZY",
+      "YYZZZYYZZZZY",
+      "YZZZZYYYZZZY",
+      "YZZZZYZXZZZX",
+      "ZXZZZXYZZZZY",
+      "ZYZYXXZXZXXX",
+      "ZYZZZYXZZZZX",
+      "XZZXXXXZZXYY",
+      "XZZZZXYXXZZY",
+      "YZZYXXXZZXXX",
+      "YZZYXXYZZYXX",
+      "YZZZZYXYYZZX",
+      "XZZZZXXZZZZX",
+      "XZZZZXYZZZZY",
+      "YZZZZYXZZZZX",
+      "YZZZZYYZZZZY"
+    ]
+  },
+  "geometries": {
+    "0.9": {
+      "source_sha256": "7593dc413e8724352528e239664a613b14c77ee92031d5ecaeb1843fa1b387d1",
+      "training": {
+        "optimized_rhf_energy_ha": -7.705754709596325,
+        "archived_hf_energy_ha": -7.705754709596171,
+        "archived_squared_overlap": 0.9999999999991198,
+        "hf_occupation_block": 195
+      },
+      "panels": {
+        "32": {
+          "file": "0.9-32.npz",
+          "sha256": "b5135a9f761ae75999396e811e245140d7ccd36c889bd6437b1e54770d20355a",
+          "count": 32,
+          "training_uniform_variance": 2.509523484178141e-06,
+          "fit_residual": 9.325873406851315e-15
+        },
+        "131": {
+          "file": "0.9-131.npz",
+          "sha256": "9ba52b4d67cdc15c5c834636e230311504884ef8389625be7f5efcd886003730",
+          "count": 131,
+          "training_uniform_variance": 3.2312813243070116e-06,
+          "fit_residual": 1.2434497875801753e-14
+        }
+      }
+    },
+    "1.11": {
+      "source_sha256": "c91c628ef0e562c11052ee3f5669d91dd10673ed9ee4d89c31381305e8102b26",
+      "training": {
+        "optimized_rhf_energy_ha": -7.8120068524322175,
+        "archived_hf_energy_ha": -7.812006852432201,
+        "archived_squared_overlap": 0.9999999999999565,
+        "hf_occupation_block": 195
+      },
+      "panels": {
+        "32": {
+          "file": "1.11-32.npz",
+          "sha256": "a2a8b54869ed3e94c2ac2f9ad4d74914e0cd851a4004ab05ab4417158a759c6a",
+          "count": 32,
+          "training_uniform_variance": 2.44512977195833e-06,
+          "fit_residual": 8.43769498715119e-15
+        },
+        "131": {
+          "file": "1.11-131.npz",
+          "sha256": "eaaa9b455dfcc59f960c26c47709e1842191a878ca9777efc5b711c59f4a2ae5",
+          "count": 131,
+          "training_uniform_variance": 3.162918447926164e-06,
+          "fit_residual": 2.1316282072803006e-14
+        }
+      }
+    },
+    "1.5": {
+      "source_sha256": "0f326a932c8a94f251c58ff6666b6a5d1f040b08545629dd40c5afc9eb3e6939",
+      "training": {
+        "optimized_rhf_energy_ha": -7.863357635552412,
+        "archived_hf_energy_ha": -7.863357635552408,
+        "archived_squared_overlap": 1.0,
+        "hf_occupation_block": 195
+      },
+      "panels": {
+        "32": {
+          "file": "1.5-32.npz",
+          "sha256": "730aa06d27fa731be38d179b5b2652a1691b07fd8cc1d42eb068712a0bc80a68",
+          "count": 32,
+          "training_uniform_variance": 2.3170189631209845e-06,
+          "fit_residual": 1.0658141036401503e-14
+        },
+        "131": {
+          "file": "1.5-131.npz",
+          "sha256": "f8f7c55c8a79554377dbc72d1f82d046c1f64fd8563eab43ec4bdbbc6708a9b5",
+          "count": 131,
+          "training_uniform_variance": 3.0055629660287997e-06,
+          "fit_residual": 1.199040866595169e-14
+        }
+      }
+    },
+    "1.8": {
+      "source_sha256": "f53c911609191d328ceaf46df3875d9f51c83606ba0c52d4ae41a8aead433433",
+      "training": {
+        "optimized_rhf_energy_ha": -7.850018418196604,
+        "archived_hf_energy_ha": -7.850018418196604,
+        "archived_squared_overlap": 1.0,
+        "hf_occupation_block": 195
+      },
+      "panels": {
+        "32": {
+          "file": "1.8-32.npz",
+          "sha256": "9246a8cb83d94281f20c5f7d3059dbe3f17560bb28005367b00c704cb44552ff",
+          "count": 32,
+          "training_uniform_variance": 2.2239570332361643e-06,
+          "fit_residual": 6.661338147750939e-15
+        },
+        "131": {
+          "file": "1.8-131.npz",
+          "sha256": "061908b8da832b75f4594eaabd011c10e89d366985c0c969fa760f2b09d43bb2",
+          "count": 131,
+          "training_uniform_variance": 2.899666057941586e-06,
+          "fit_residual": 1.3766765505351941e-14
+        }
+      }
+    },
+    "2.1": {
+      "source_sha256": "dfb6d23bab231d0815fc4ce8081cd6048ed16240452261f0284f2fef866c647d",
+      "training": {
+        "optimized_rhf_energy_ha": -7.819769762608938,
+        "archived_hf_energy_ha": -7.819769762608927,
+        "archived_squared_overlap": 0.9999999999999831,
+        "hf_occupation_block": 195
+      },
+      "panels": {
+        "32": {
+          "file": "2.1-32.npz",
+          "sha256": "f231e5b754a805f28ab1e136120284defde8299cc774176f37785e3fbeda8392",
+          "count": 32,
+          "training_uniform_variance": 2.1575946777417124e-06,
+          "fit_residual": 7.105427357601002e-15
+        },
+        "131": {
+          "file": "2.1-131.npz",
+          "sha256": "b6babb00606401c46e0182536f0dc46e2045b8f55306bb13e0ec58d5da530adc",
+          "count": 131,
+          "training_uniform_variance": 2.8378495283949137e-06,
+          "fit_residual": 1.6431300764452317e-14
+        }
+      }
+    }
+  }
+}

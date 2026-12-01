@@ -1,0 +1,224 @@
+{
+  "0.93": {
+    "native_energy": -7.744267100655222,
+    "native_eigenpair_residual": 2.3317892166987454e-15,
+    "max_energy_difference": 3.552713678800501e-15,
+    "max_relative_variance_difference": 4.9960036108132044e-15
+  },
+  "0.96": {
+    "native_energy": -7.7628406887336725,
+    "native_eigenpair_residual": 2.1531512035985173e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 1.2434497875801753e-14
+  },
+  "0.99": {
+    "native_energy": -7.779370197314246,
+    "native_eigenpair_residual": 2.6741913114435507e-15,
+    "max_energy_difference": 0.0,
+    "max_relative_variance_difference": 9.658940314238862e-15
+  },
+  "1.02": {
+    "native_energy": -7.794057537692184,
+    "native_eigenpair_residual": 2.4757811707071617e-15,
+    "max_energy_difference": 2.6645352591003757e-15,
+    "max_relative_variance_difference": 2.4424906541753444e-15
+  },
+  "1.05": {
+    "native_energy": -7.807084016628405,
+    "native_eigenpair_residual": 4.99604530923179e-15,
+    "max_energy_difference": 3.552713678800501e-15,
+    "max_relative_variance_difference": 4.6629367034256575e-15
+  },
+  "1.08": {
+    "native_energy": -7.818612168287741,
+    "native_eigenpair_residual": 2.7393141901043454e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 1.5543122344752192e-15
+  },
+  "1.14": {
+    "native_energy": -7.837740223663252,
+    "native_eigenpair_residual": 2.6238707215910185e-15,
+    "max_energy_difference": 2.6645352591003757e-15,
+    "max_relative_variance_difference": 1.7763568394002505e-15
+  },
+  "1.17": {
+    "native_energy": -7.8455867617971835,
+    "native_eigenpair_residual": 3.3909268032105628e-15,
+    "max_energy_difference": 0.0,
+    "max_relative_variance_difference": 7.549516567451064e-15
+  },
+  "1.2": {
+    "native_energy": -7.852431376192591,
+    "native_eigenpair_residual": 2.8570253876762834e-15,
+    "max_energy_difference": 7.105427357601002e-15,
+    "max_relative_variance_difference": 2.4646951146678475e-14
+  },
+  "1.23": {
+    "native_energy": -7.858367461615065,
+    "native_eigenpair_residual": 2.837865817031947e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 1.1546319456101628e-14
+  },
+  "1.26": {
+    "native_energy": -7.863478839137854,
+    "native_eigenpair_residual": 2.8136854201881147e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 2.220446049250313e-15
+  },
+  "1.29": {
+    "native_energy": -7.867840880774069,
+    "native_eigenpair_residual": 3.2751152445411306e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 9.769962616701378e-15
+  },
+  "1.32": {
+    "native_energy": -7.871521513501441,
+    "native_eigenpair_residual": 2.750917170246035e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 7.993605777301127e-15
+  },
+  "1.35": {
+    "native_energy": -7.874582103434575,
+    "native_eigenpair_residual": 2.5203739053994015e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 2.220446049250313e-15
+  },
+  "1.38": {
+    "native_energy": -7.877078229030168,
+    "native_eigenpair_residual": 2.369128835993764e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 4.6629367034256575e-15
+  },
+  "1.41": {
+    "native_energy": -7.879060353745919,
+    "native_eigenpair_residual": 2.0054561877078853e-15,
+    "max_energy_difference": 3.552713678800501e-15,
+    "max_relative_variance_difference": 1.1324274851176597e-14
+  },
+  "1.44": {
+    "native_energy": -7.8805744092109675,
+    "native_eigenpair_residual": 8.871806292160979e-16,
+    "max_energy_difference": 2.6645352591003757e-15,
+    "max_relative_variance_difference": 2.220446049250313e-15
+  },
+  "1.47": {
+    "native_energy": -7.881662299918544,
+    "native_eigenpair_residual": 6.362330699994642e-15,
+    "max_energy_difference": 2.6645352591003757e-15,
+    "max_relative_variance_difference": 1.0658141036401503e-14
+  },
+  "1.53": {
+    "native_energy": -7.882709631169122,
+    "native_eigenpair_residual": 2.863998143549153e-15,
+    "max_energy_difference": 2.6645352591003757e-15,
+    "max_relative_variance_difference": 4.6629367034256575e-15
+  },
+  "1.56": {
+    "native_energy": -7.882736392099796,
+    "native_eigenpair_residual": 2.2626395999357146e-15,
+    "max_energy_difference": 4.440892098500626e-15,
+    "max_relative_variance_difference": 1.6653345369377348e-15
+  },
+  "1.57": {
+    "native_energy": -7.8826800006814794,
+    "native_eigenpair_residual": 2.3593157632920797e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 5.773159728050814e-15
+  },
+  "1.59": {
+    "native_energy": -7.8824722440471975,
+    "native_eigenpair_residual": 1.5332377305744344e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 9.547918011776346e-15
+  },
+  "1.62": {
+    "native_energy": -7.881944461931566,
+    "native_eigenpair_residual": 3.470715494295504e-15,
+    "max_energy_difference": 3.552713678800501e-15,
+    "max_relative_variance_difference": 4.218847493575595e-15
+  },
+  "1.65": {
+    "native_energy": -7.881178194738412,
+    "native_eigenpair_residual": 2.2845193792167357e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 2.9976021664879227e-15
+  },
+  "1.68": {
+    "native_energy": -7.880196676726951,
+    "native_eigenpair_residual": 2.5090252410529815e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 5.551115123125783e-15
+  },
+  "1.71": {
+    "native_energy": -7.879021335856497,
+    "native_eigenpair_residual": 2.828153247824114e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 1.5654144647214707e-14
+  },
+  "1.74": {
+    "native_energy": -7.8776720264845395,
+    "native_eigenpair_residual": 1.5336207428170045e-15,
+    "max_energy_difference": 8.881784197001252e-16,
+    "max_relative_variance_difference": 2.220446049250313e-15
+  },
+  "1.77": {
+    "native_energy": -7.876167193237944,
+    "native_eigenpair_residual": 3.405436733616601e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 7.771561172376096e-15
+  },
+  "1.83": {
+    "native_energy": -7.872757789946204,
+    "native_eigenpair_residual": 5.009005839346309e-15,
+    "max_energy_difference": 3.552713678800501e-15,
+    "max_relative_variance_difference": 3.3306690738754696e-15
+  },
+  "1.86": {
+    "native_energy": -7.87088373829684,
+    "native_eigenpair_residual": 2.1322924576672016e-15,
+    "max_energy_difference": 0.0,
+    "max_relative_variance_difference": 1.1102230246251565e-15
+  },
+  "1.89": {
+    "native_energy": -7.8689153840925155,
+    "native_eigenpair_residual": 2.2421029700036727e-15,
+    "max_energy_difference": 1.7763568394002505e-15,
+    "max_relative_variance_difference": 6.661338147750939e-15
+  },
+  "1.92": {
+    "native_energy": -7.866865423866874,
+    "native_eigenpair_residual": 2.7035844531698183e-15,
+    "max_energy_difference": 0.0,
+    "max_relative_variance_difference": 1.1102230246251565e-15
+  },
+  "1.95": {
+    "native_energy": -7.864745724740931,
+    "native_eigenpair_residual": 2.7709221480051456e-15,
+    "max_energy_difference": 3.552713678800501e-15,
+    "max_relative_variance_difference": 5.329070518200751e-15
+  },
+  "1.98": {
+    "native_energy": -7.862567263019608,
+    "native_eigenpair_residual": 3.893934315094674e-15,
+    "max_energy_difference": 0.0,
+    "max_relative_variance_difference": 1.1657341758564144e-14
+  },
+  "2.01": {
+    "native_energy": -7.860340411785803,
+    "native_eigenpair_residual": 2.013014328308424e-15,
+    "max_energy_difference": 0.0,
+    "max_relative_variance_difference": 3.9968028886505635e-15
+  },
+  "2.04": {
+    "native_energy": -7.8580747755071805,
+    "native_eigenpair_residual": 3.318627833793996e-15,
+    "max_energy_difference": 4.440892098500626e-15,
+    "max_relative_variance_difference": 1.9984014443252818e-15
+  },
+  "2.07": {
+    "native_energy": -7.855779354698425,
+    "native_eigenpair_residual": 4.059634996704536e-15,
+    "max_energy_difference": 5.329070518200751e-15,
+    "max_relative_variance_difference": 2.6423307986078726e-14
+  }
+}

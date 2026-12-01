@@ -1,0 +1,337 @@
+{
+  "freeze_sha256": "bf315c098fc549c3116afbd6f155d802225331e964b021779b1daa1e7c328183",
+  "state": "exact clean sector ground, no sample noise or hardware noise modeled",
+  "shots": 1000000,
+  "geometries": {
+    "0.9": {
+      "ratios": {
+        "uniform": 0.5648306975831571,
+        "bounded": 0.5711489509390835,
+        "trained": 0.5961466253071677
+      },
+      "panels": {
+        "32": {
+          "estimator_mean": -7.723425078047239,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 2.628535165684077e-07,
+              "rmse_mha": 0.5126924190666444
+            },
+            "bounded": {
+              "variance_ha2": 2.8044901781833386e-07,
+              "rmse_mha": 0.529574374208509
+            },
+            "trained": {
+              "variance_ha2": 2.618812473741638e-07,
+              "rmse_mha": 0.5117433413090626
+            }
+          },
+          "count": 32,
+          "max_full_sector_matrix_error_ha": 2.1316282072803006e-14,
+          "fit_residual": 9.325873406851315e-15
+        },
+        "131": {
+          "estimator_mean": -7.7234250780472395,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 4.653669102850224e-07,
+              "rmse_mha": 0.6821780634739162
+            },
+            "bounded": {
+              "variance_ha2": 4.910260578387116e-07,
+              "rmse_mha": 0.7007325151858672
+            },
+            "trained": {
+              "variance_ha2": 4.3928999386556644e-07,
+              "rmse_mha": 0.662789554734809
+            }
+          },
+          "count": 131,
+          "max_full_sector_matrix_error_ha": 2.842170943040401e-14,
+          "fit_residual": 1.2434497875801753e-14
+        }
+      },
+      "ground": {
+        "energy_by_spin_up": {
+          "0": -5.489118943311882,
+          "1": -7.606226756604043,
+          "2": -7.72342507804724,
+          "3": -7.606226756604045,
+          "4": -5.489118943311882
+        },
+        "spin_squared": 2.4614726155305355e-30,
+        "residual": 9.338014918219703e-16
+      },
+      "training": {
+        "optimized_rhf_energy_ha": -7.705754709596325,
+        "archived_hf_energy_ha": -7.705754709596171,
+        "archived_squared_overlap": 0.9999999999991198,
+        "hf_occupation_block": 195
+      }
+    },
+    "1.11": {
+      "ratios": {
+        "uniform": 0.5484790294588291,
+        "bounded": 0.5447314017854101,
+        "trained": 0.5737463835023456
+      },
+      "panels": {
+        "32": {
+          "estimator_mean": -7.82878750716267,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 2.407253547092754e-07,
+              "rmse_mha": 0.49063770208706486
+            },
+            "bounded": {
+              "variance_ha2": 2.5376644312328484e-07,
+              "rmse_mha": 0.5037523628959817
+            },
+            "trained": {
+              "variance_ha2": 2.365581560403439e-07,
+              "rmse_mha": 0.48637244580706246
+            }
+          },
+          "count": 32,
+          "max_full_sector_matrix_error_ha": 1.9539925233402755e-14,
+          "fit_residual": 8.43769498715119e-15
+        },
+        "131": {
+          "estimator_mean": -7.828787507162672,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 4.388961870553069e-07,
+              "rmse_mha": 0.6624924052812281
+            },
+            "bounded": {
+              "variance_ha2": 4.6585609401540037e-07,
+              "rmse_mha": 0.6825365147853998
+            },
+            "trained": {
+              "variance_ha2": 4.123043958836157e-07,
+              "rmse_mha": 0.6421093332786992
+            }
+          },
+          "count": 131,
+          "max_full_sector_matrix_error_ha": 3.197442310920451e-14,
+          "fit_residual": 2.1316282072803006e-14
+        }
+      },
+      "ground": {
+        "energy_by_spin_up": {
+          "0": -5.613996499054861,
+          "1": -7.698524509149205,
+          "2": -7.828787507162669,
+          "3": -7.698524509149207,
+          "4": -5.61399649905486
+        },
+        "spin_squared": 8.53982578958444e-31,
+        "residual": 1.794484646127042e-15
+      },
+      "training": {
+        "optimized_rhf_energy_ha": -7.8120068524322175,
+        "archived_hf_energy_ha": -7.812006852432201,
+        "archived_squared_overlap": 0.9999999999999565,
+        "hf_occupation_block": 195
+      }
+    },
+    "1.5": {
+      "ratios": {
+        "uniform": 0.5290713829880852,
+        "bounded": 0.524906394598084,
+        "trained": 0.5526171692256313
+      },
+      "panels": {
+        "32": {
+          "estimator_mean": -7.882362339921897,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 2.4444035872710437e-07,
+              "rmse_mha": 0.4944091005706755
+            },
+            "bounded": {
+              "variance_ha2": 2.5829748709707026e-07,
+              "rmse_mha": 0.5082297581774116
+            },
+            "trained": {
+              "variance_ha2": 2.3922936654092036e-07,
+              "rmse_mha": 0.4891107916831527
+            }
+          },
+          "count": 32,
+          "max_full_sector_matrix_error_ha": 1.3567272305614608e-13,
+          "fit_residual": 1.0658141036401503e-14
+        },
+        "131": {
+          "estimator_mean": -7.88236233992189,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 4.6201772877330097e-07,
+              "rmse_mha": 0.679718860098277
+            },
+            "bounded": {
+              "variance_ha2": 4.920829499416678e-07,
+              "rmse_mha": 0.7014862435869058
+            },
+            "trained": {
+              "variance_ha2": 4.3290252251146397e-07,
+              "rmse_mha": 0.657953282924756
+            }
+          },
+          "count": 131,
+          "max_full_sector_matrix_error_ha": 2.842170943040401e-14,
+          "fit_residual": 1.199040866595169e-14
+        }
+      },
+      "ground": {
+        "energy_by_spin_up": {
+          "0": -5.6960713845025355,
+          "1": -7.760609423400952,
+          "2": -7.882362339921896,
+          "3": -7.760609423400953,
+          "4": -5.696071384502534
+        },
+        "spin_squared": 7.2359841304751935e-31,
+        "residual": 1.8011580824214545e-15
+      },
+      "training": {
+        "optimized_rhf_energy_ha": -7.863357635552412,
+        "archived_hf_energy_ha": -7.863357635552408,
+        "archived_squared_overlap": 1.0,
+        "hf_occupation_block": 195
+      }
+    },
+    "1.8": {
+      "ratios": {
+        "uniform": 0.4888258449794306,
+        "bounded": 0.48629835132258603,
+        "trained": 0.5112409630239294
+      },
+      "panels": {
+        "32": {
+          "estimator_mean": -7.874523834022259,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 2.708881965785932e-07,
+              "rmse_mha": 0.5204692080984169
+            },
+            "bounded": {
+              "variance_ha2": 2.8660906761465136e-07,
+              "rmse_mha": 0.5353588213662416
+            },
+            "trained": {
+              "variance_ha2": 2.666947674209614e-07,
+              "rmse_mha": 0.5164249872159183
+            }
+          },
+          "count": 32,
+          "max_full_sector_matrix_error_ha": 2.6645352591003757e-14,
+          "fit_residual": 6.661338147750939e-15
+        },
+        "131": {
+          "estimator_mean": -7.874523834022257,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 5.54160953969183e-07,
+              "rmse_mha": 0.7444198774678057
+            },
+            "bounded": {
+              "variance_ha2": 5.893687832483093e-07,
+              "rmse_mha": 0.7677035777227492
+            },
+            "trained": {
+              "variance_ha2": 5.216615778272023e-07,
+              "rmse_mha": 0.7222614331578298
+            }
+          },
+          "count": 131,
+          "max_full_sector_matrix_error_ha": 2.7533531010703882e-14,
+          "fit_residual": 1.3766765505351941e-14
+        }
+      },
+      "ground": {
+        "energy_by_spin_up": {
+          "0": -5.711825305961734,
+          "1": -7.773434846089859,
+          "2": -7.874523834022258,
+          "3": -7.773434846089859,
+          "4": -5.711825305961736
+        },
+        "spin_squared": 3.329124234181442e-29,
+        "residual": 9.526784264603557e-16
+      },
+      "training": {
+        "optimized_rhf_energy_ha": -7.850018418196604,
+        "archived_hf_energy_ha": -7.850018418196604,
+        "archived_squared_overlap": 1.0,
+        "hf_occupation_block": 195
+      }
+    },
+    "2.1": {
+      "ratios": {
+        "uniform": 0.4323682366393905,
+        "bounded": 0.43096038919165647,
+        "trained": 0.4521475222460361
+      },
+      "panels": {
+        "32": {
+          "estimator_mean": -7.853462571325947,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 3.235559751232972e-07,
+              "rmse_mha": 0.5688198090109884
+            },
+            "bounded": {
+              "variance_ha2": 3.4312662483165433e-07,
+              "rmse_mha": 0.58577011261386
+            },
+            "trained": {
+              "variance_ha2": 3.2206811207779813e-07,
+              "rmse_mha": 0.5675104510736327
+            }
+          },
+          "count": 32,
+          "max_full_sector_matrix_error_ha": 1.7763568394002505e-14,
+          "fit_residual": 7.105427357601002e-15
+        },
+        "131": {
+          "estimator_mean": -7.853462571325945,
+          "policies": {
+            "uniform": {
+              "variance_ha2": 7.483342847711398e-07,
+              "rmse_mha": 0.8650631680814643
+            },
+            "bounded": {
+              "variance_ha2": 7.96190632450583e-07,
+              "rmse_mha": 0.8922951487319558
+            },
+            "trained": {
+              "variance_ha2": 7.123075904030825e-07,
+              "rmse_mha": 0.8439831695022612
+            }
+          },
+          "count": 131,
+          "max_full_sector_matrix_error_ha": 2.842170943040401e-14,
+          "fit_residual": 1.6431300764452317e-14
+        }
+      },
+      "ground": {
+        "energy_by_spin_up": {
+          "0": -5.714177154150351,
+          "1": -7.7768690481263825,
+          "2": -7.853462571325945,
+          "3": -7.7768690481263825,
+          "4": -5.714177154150353
+        },
+        "spin_squared": 1.2376036508416306e-29,
+        "residual": 1.1699472581738619e-15
+      },
+      "training": {
+        "optimized_rhf_energy_ha": -7.819769762608938,
+        "archived_hf_energy_ha": -7.819769762608927,
+        "archived_squared_overlap": 0.9999999999999831,
+        "hf_occupation_block": 195
+      }
+    }
+  }
+}

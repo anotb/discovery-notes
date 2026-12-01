@@ -12,6 +12,8 @@ One setting chooses X, Y or Z on every qubit. The resulting data can estimate ea
 
 **On states with two spin-up and two spin-down electrons, eleven local settings recover all 630 LiH terms in the original orbital order.** Each term can use a signed linear combination of measured parities. All 631 operator identities including the identity have an exact offline check. [Recipes, fixed-shot tests and state assumptions](spin-sector/)
 
+A separate set of **25 local settings** handles every real, spin-independent one- and two-electron Hamiltonian on six spatial orbitals in four specified particle sectors. The same physical settings work for one, two, four or five electrons of each spin. Postprocessing depends on the sector and integrals. [Generic six-orbital formulas and independent replay](six-orbital/)
+
 For LiH, 112 selected terms have weight one and another 38 have weight one half. Every full-weight term conflicts with every other weighted term. Among the half-weight terms, no three can be measured in one setting. A setting can therefore cover weight at most one. The total weight is 112 + 38/2 = 131, and the published witness here covers every term in 131 settings. The other two certificates use the same argument. Their lower bounds exceed the paper's maximum pairwise-incompatible sets. [Three proofs and independent checkers](checks/)
 
 ## Two ways to reach 100 on LiH
