@@ -5,6 +5,8 @@ For every prime $p\equiv1\pmod 4$, fix the center and orientation of the quadrat
 * If $4R^2+2|\sum f|<p$, then $C$ determines the word up to reversal among all words in this neighborhood. The sum magnitude is observable as $\sqrt{\sum C}$. A uniform sufficient condition, independent of the word, is $4R^2+4R+2<p$.
 * With the **signed** row sum known, $4R^2<p$ suffices. At the same radius without that sign, the data determine at most two reversal classes, hence at most four words.
 
+The possible second class is necessary. At $p=5$ and $R=1$, consider the two rows $(+,+,-,-,+)$ and $(+,-,-,-,+)$, indexed starting at zero. The first has no noncentral flips from the reference and the second has one. Both give autocorrelation $(5,1,-3,-3,1)$, yet their row sums are $+1$ and $-1$. Reversal preserves the sum. Including the reversal of the second row gives exactly three compatible words.
+
 ## Proof
 
 Write $*$ for cyclic convolution and $a^\vee(x)=a(-x)$. The quadratic-character identity $\chi^\vee*\chi=p\delta-\mathbf1$ also holds for these primes. Here $\chi^\vee=\chi$. Put $d=f-\chi$, $h=d+d^\vee$, and define

@@ -94,6 +94,10 @@ def exhaustive(p, radius):
 
 
 if __name__ == "__main__":
+    c = (5, 1, -3, -3, 1)
+    assert correlation(12,5) == c == correlation(14,5)
+    assert decode(c,1) == {12,14,28}
+    assert decode(c,1,1) == {12} and decode(c,1,-1) == {14,28}
     for p, radius in [(13,1),(29,2),(53,3)]:
         assert 4*radius**2 + 4*radius + 2 < p
         print(exhaustive(p,radius))
