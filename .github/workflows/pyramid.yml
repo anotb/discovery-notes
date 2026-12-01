@@ -26,3 +26,9 @@ jobs:
       - run: python replay.py
       - run: python certify.py
       - run: python independent/cartesian.py
+      - run: python degree-seven/replay.py
+      - run: python degree-seven/certify.py
+      - run: python degree-seven/independent/cartesian.py
+      - run: python degree-eight/replay.py
+      - run: python degree-eight/certify.py
+      - run: python degree-eight/independent/cartesian.py

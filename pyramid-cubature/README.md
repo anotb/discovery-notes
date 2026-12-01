@@ -1,4 +1,16 @@
-# A 22-point degree-six cubature rule on the square pyramid
+# Integrating on the square pyramid
+
+Each formula gives interior sample points and positive weights for integrating a polynomial on the reference pyramid. Two independent interval calculations certify each rule.
+
+| Polynomial degree | Evaluations | Published fully symmetric comparison | Coordinates and proof |
+| --- | ---: | ---: | --- |
+| 6 | 22 | 23 | [Coordinates](nodes.csv) · [Proof](certify.py) |
+| 7 | 30 | 31 | [30-point rule](degree-seven/) |
+| 8 | 41 | 44 | [41-point rule](degree-eight/) |
+
+The comparison uses rules with all eight symmetries of the square. The new rules retain fewer symmetries. For the degree-eight rule, a function symmetric under exchange of the horizontal coordinates takes 27 evaluations, compared with 29 for the published rule using that same symmetry. [Published comparison](https://arxiv.org/html/2601.14488v1#S6)
+
+## The degree-six rule
 
 This rule integrates every polynomial of total degree at most six on the reference pyramid below. The CSV gives rounded coordinates and weights for numerical use. Two interval proofs locate an exact rule near those decimals. [Nodes and weights](nodes.csv)
 
