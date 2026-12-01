@@ -1,6 +1,6 @@
 # A tighter global cost bound for the congested IEEE 118-bus grid
 
-The minimum generation cost on PGLib-OPF v23.07's **118-bus Active Power Increase case** is between **$247,179.777443 and $249,615.004913 per hour**. The October 2026 rigorous interval was about $25,751/h wide. The 13-region certificate narrows it to **$2,435.23/h**, removing **90.54%** of that uncertainty. The exact global minimum remains unresolved. [13-region lower bound](localization/subpercent/) · [Independently verified feasible upper bound](independent/) · [October catalogue](https://doi.org/10.5281/zenodo.23592205)
+The minimum generation cost on PGLib-OPF v23.07's **118-bus Active Power Increase case** lies between **$247,922.213584 and $249,615.004913 per hour**. The October 2026 rigorous interval was about $25,751/h wide. The 292-region certificate narrows it to **$1,692.79/h**, removing **93.43%** of that uncertainty. The exact global minimum remains unresolved. [292-region certificate](localization/terminal/) · [Offline independent replay](localization/terminal/independent/) · [October catalogue](https://doi.org/10.5281/zenodo.23592205)
 
 ## One certificate for the whole grid
 

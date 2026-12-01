@@ -28,6 +28,7 @@ jobs:
           python ieee118-api/localization/independent/check.py
           python ieee118-api/localization/subpercent/verify.py
           python ieee118-api/localization/subpercent/independent/check.py
+          python ieee118-api/localization/terminal/independent/check.py
           python rts24-api/verify.py
           python verify_lower.py epri39-sad
           python verify_lower.py ieee57-sad

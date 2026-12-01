@@ -1,6 +1,6 @@
 # Global cost bounds for AC power dispatch
 
-On the congested IEEE 118-bus case, current constraints and 13 operating regions reduce the certified range of possible minimum costs from roughly $25,751/h to **$2,435.23/h**, closing **90.54%** of the October 2026 gap. On IEEE RTS 24, the remaining uncertainty is **$6.91/h**, which fixes the v23.07 global optimum to the nearest $10. Each result includes a check of a feasible dispatch and a lower bound. [IEEE 118-bus checkpoint](ieee118-api/localization/subpercent/) · [IEEE RTS 24-bus result](rts24-api/)
+On the congested IEEE 118-bus case, current constraints and 292 operating regions reduce the certified range of possible minimum costs from roughly $25,751/h to **$1,692.79/h**, closing **93.43%** of the October 2026 gap. On IEEE RTS 24, the remaining uncertainty is **$6.91/h**, which fixes the v23.07 global optimum to the nearest $10. Each result includes a check of a feasible dispatch and a lower bound. [IEEE 118-bus result](ieee118-api/localization/terminal/) · [IEEE RTS 24-bus result](rts24-api/)
 
 ## Small-angle cases
 
