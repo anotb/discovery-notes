@@ -1,0 +1,50 @@
+{
+  "candidate_sha256": "2e32180de5c90f8bff6d9c89487ac1d86b27d2ec7a7364f6825908ec2dba15c7",
+  "scenarios": {
+    "nominal": {
+      "parent_mwh": 2913220.6041702842,
+      "candidate_mwh": 2915071.673115304,
+      "gain_mwh": 1851.0689450199716
+    },
+    "wind direction -0.5 deg": {
+      "parent_mwh": 2913218.4438865804,
+      "candidate_mwh": 2915044.5216437513,
+      "gain_mwh": 1826.0777571708895
+    },
+    "wind direction +0.5 deg": {
+      "parent_mwh": 2913068.0447298116,
+      "candidate_mwh": 2914964.3008049726,
+      "gain_mwh": 1896.2560751610436
+    },
+    "wind direction -2 deg": {
+      "parent_mwh": 2913494.5494837086,
+      "candidate_mwh": 2915196.8266193997,
+      "gain_mwh": 1702.2771356911398
+    },
+    "wind direction +2 deg": {
+      "parent_mwh": 2912897.8696013303,
+      "candidate_mwh": 2914879.019426283,
+      "gain_mwh": 1981.1498249527067
+    },
+    "all wind speeds -3%": {
+      "parent_mwh": 2740913.0032278183,
+      "candidate_mwh": 2743443.826475799,
+      "gain_mwh": 2530.823247980792
+    },
+    "all wind speeds +3%": {
+      "parent_mwh": 3085429.8897607625,
+      "candidate_mwh": 3086545.668905,
+      "gain_mwh": 1115.7791442377493
+    },
+    "wake expansion -10%": {
+      "parent_mwh": 2875214.934789516,
+      "candidate_mwh": 2878391.6414169404,
+      "gain_mwh": 3176.7066274243407
+    },
+    "wake expansion +10%": {
+      "parent_mwh": 2946500.295552005,
+      "candidate_mwh": 2947256.407737938,
+      "gain_mwh": 756.1121859331615
+    }
+  }
+}

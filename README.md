@@ -20,6 +20,7 @@ R. S. McMillan and Spacewatch took these three images at Kitt Peak in 2008. A fa
 
 | Experiment | Result | Evidence |
 | --- | --- | --- |
+| Lay out an offshore wind farm | On IEA Wind Task 37 case 4, repositioning the same 81 turbines raises modeled annual output by 1,851 MWh (0.0635%) over the best layout in a published eight-method comparison. | [Layouts, model and independent geometry checks](wind-layout/) |
 | Measure molecular Hamiltonians | Changing the order of the orbitals cuts lithium hydride from 131 to 100 distinct readout settings and water from 356 to 322. Both are the best possible counts for these Hamiltonians under any ordering of their fermionic modes. | [Lithium hydride proof](pauli-readout/orbital-order/global/) · [Water proof](pauli-readout/water-order/global/) · [Fixed-shot LiH test](pauli-readout/variance/) |
 | Integrate on a square pyramid | Positive interior rules use 22, 30 and 41 points at degrees six, seven and eight. Published fully symmetric rules use 23, 31 and 44. Eight nodes of the 30-point rule have exact heights, radii and weights. | [Rules and interval proofs](pyramid-cubature/) · [Eight exact nodes](pyramid-cubature/degree-seven/independent/) |
 | Select a median | A 5×5 image window takes 88 comparisons in 13 layers. The 58- and 60-input circuits need one fewer layer than the fastest in the comparison archive. | [All ten circuits and proofs](median-networks/) |

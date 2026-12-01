@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "name": "debo",
+    "turbine_count": 81,
+    "allocation_nearest_or_containing_region": {
+      "IIIa": 30,
+      "IIIb": 10,
+      "IVa": 15,
+      "IVb": 13,
+      "IVc": 13
+    },
+    "boundary_violations_1based": [],
+    "on_boundary_1based": [],
+    "min_signed_boundary_m": 1.138805084376197e-05,
+    "min_signed_spacing_m": 11.547214764921705,
+    "closest_pair_1based": [
+      75,
+      1
+    ],
+    "min_turbine_distance_m": 407.5472147649217,
+    "spacing_violations": 0,
+    "source_yaml_default_mwh": 2861182.50569,
+    "aep_mwh": 2913220.604170285,
+    "aep_gwh": 2913.2206041702852,
+    "coordinate_source_sha256_lf": "fab704ba71aedebc79f91e5341cada67ef3fd4bff7a0ebea04c8ed47846d3c99"
+  },
+  "candidate": {
+    "name": "frozen",
+    "turbine_count": 81,
+    "allocation_nearest_or_containing_region": {
+      "IIIa": 30,
+      "IIIb": 10,
+      "IVa": 15,
+      "IVb": 12,
+      "IVc": 14
+    },
+    "boundary_violations_1based": [],
+    "on_boundary_1based": [],
+    "min_signed_boundary_m": 0.014999999998453438,
+    "min_signed_spacing_m": 0.015000000000213731,
+    "closest_pair_1based": [
+      75,
+      1
+    ],
+    "min_turbine_distance_m": 396.0150000000002,
+    "spacing_violations": 0,
+    "source_yaml_default_mwh": null,
+    "aep_mwh": 2915071.6731153047,
+    "aep_gwh": 2915.0716731153047,
+    "coordinate_source_sha256_lf": "2e32180de5c90f8bff6d9c89487ac1d86b27d2ec7a7364f6825908ec2dba15c7"
+  },
+  "difference_mwh_per_year": 1851.068945019506,
+  "relative_improvement_percent": 0.06354029428357055,
+  "calendar": "365 days, 8760 hours",
+  "tagged_commit": "5e06b812a9855cd4ee5ea536b49a0463157e6733"
+}

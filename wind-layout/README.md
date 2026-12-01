@@ -1,0 +1,31 @@
+# A higher-yield layout for the IEA offshore wind benchmark
+
+![The published DEBO turbine positions and the new positions, with the annual energy gain under the reference model and eight one-at-a-time changes.](layout-comparison.png)
+
+On IEA Wind Task 37 Case Study 4, the published evaluator predicts **1,851.07 MWh more electricity per year** for this 81-turbine layout than for the DEBO design, the best of eight algorithms in Thomas et al. The gain is **0.06354%** of the DEBO layout's modeled annual generation. This is a comparison to a specific archived design. The case is inspired by Borssele III and IV, and neither measured farm production nor worldwide record status follows from the calculation. [Primary study](https://doi.org/10.5194/wes-8-865-2023) · [Archived DEBO geometry](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/blob/41d7290b8cc9bf3d90b25d844312f4790037806d/results/optimization-results/debo.yaml)
+
+| Quantity | Published DEBO | New layout |
+|---|---:|---:|
+| Annual energy, MWh | 2,913,220.604 | 2,915,071.673 |
+| Closest turbine centers, m | 407.547 | 396.015 |
+| Closest turbine center to parcel edge, m | 0.000011 | 0.015 |
+| Turbines in IIIa / IIIb / IVa / IVb / IVc | 30 / 10 / 15 / 13 / 13 | 30 / 10 / 15 / 12 / 14 |
+
+Each turbine center belongs to a permitted polygon and each pair is separated by at least 396 m, twice the reference rotor diameter. The **1.5 cm margin** above the spacing threshold is meaningful only as a numerical feasibility check. Both layouts put turbine centers effectively on parcel boundaries. A construction design would need setbacks, installation tolerances, geotechnical, cable and other site-specific constraints. [Boundary data](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/blob/41d7290b8cc9bf3d90b25d844312f4790037806d/src/input-files/farms/iea37-boundary-cs4.yaml)
+
+## How the layout changed
+
+We started with the published DEBO coordinates. Small simultaneous turbine adjustments improved modeled generation by 40.7 MWh/year. We then opened boundary slots by sliding neighboring turbines along their perimeter, moved one turbine from another parcel into each promising slot, and locally reoptimized the coordinated positions. A 120-direction approximation screened moves. The full 360 directions and 20 speed bins selected finalists. The first successful relocation initially lost energy before refinement. Three rounds produced the frozen layout, with a net transfer of one turbine from IVb to IVc. This uses established wake-model and constrained-optimization techniques. [Trial results and full per-direction evaluator receipts](receipts.json)
+
+After freezing the result, we tested eight variations of the same wake model. Across fixed wind-direction rotations of ±0.5° and ±2°, speed scaling of ±3%, and wake-expansion changes of ±10%, the modeled improvement ranged from **756 to 3,177 MWh/year**. These comparisons test sensitivity to individual assumptions. They do not establish a field confidence interval or resolve wind-model error at the scale of the reported gain. [Sensitivity results](sensitivity.json)
+
+## Verification and search
+
+From this directory, run the first command to validate the frozen result. The second reruns the search in a temporary work directory with up to three Numba threads.
+
+```sh
+uv run --script verify.py
+uv run --script search/reproduce.py
+```
+
+The verifier downloads five source files at commit `41d7290b8cc9bf3d90b25d844312f4790037806d` and checks each SHA-256 before use. It recalculates the parent and candidate from their coordinates using the authors' unmodified Python implementation. The checker separately verifies the turbine count, polygon containment, pairwise distance, and every AEP value in the candidate YAML. Search replay may vary slightly with the optimizer and platform. The frozen coordinates and official evaluation determine the result. [Original evaluator](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/blob/41d7290b8cc9bf3d90b25d844312f4790037806d/src/physics-models/provided_model.py) · [IEA-format candidate](layout.yaml) · [Coordinate pairs in meters](coordinates.json)
