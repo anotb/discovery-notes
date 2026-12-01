@@ -20,6 +20,8 @@ R. S. McMillan and Spacewatch took these three images at Kitt Peak in 2008. A fa
 
 | Experiment | Result | Evidence |
 | --- | --- | --- |
+| Measure molecular Hamiltonians | Swapping two spatial orbitals cuts lithium hydride's readout from 131 to 100 local Pauli settings. All 479,001,600 mode orderings are covered by a proof that 99 is impossible for this Hamiltonian. | [Schedules, global proof and shot-budget tests](pauli-readout/) |
+| Integrate on a square pyramid | A positive 22-point rule integrates all degree-six polynomials while preserving a diagonal reflection. Seven mirrored pairs are necessary, and the rule uses exactly seven. | [Coordinates and two interval proofs](pyramid-cubature/) |
 | Select a median | A 5×5 image window takes 88 comparisons in 13 layers. The 58- and 60-input circuits need one fewer layer than the fastest in the comparison archive. | [All ten circuits and proofs](median-networks/) |
 | Compute an eight-point Walsh–Hadamard transform | One exact circuit uses 21 adders at depth five. On the FPGA tested, the published Alman–Rao design used fewer cells and had a higher median clock estimate. | [Circuits and four-way hardware comparison](walsh-hadamard/) |
 | Simulate string breaking | In a noiseless 49-link reconstruction, changing the matter-creation energy changes eight-step connectivity by at least 66.24 percentage points. Across one period the four- and eight-step curves cross at least six times. | [Curves and certified crossings](string-breaking/resonances/crossover/) · [Original-route probability](string-breaking/certified/) |

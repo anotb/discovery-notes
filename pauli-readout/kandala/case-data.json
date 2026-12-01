@@ -1,0 +1,2152 @@
+{
+  "provenance": {
+    "primary_source": "Kandala et al., Nature 549, 242-246 (2017), DOI 10.1038/nature23879, Supplementary Table S2",
+    "secondary_source": "Gokhale et al., arXiv:1907.13623, Table 2",
+    "source_file": "ibm-vqe/Kandala-SI.tex, extracted from arXiv:1704.05018 source archive",
+    "supplementary_tex_sha256": "e022691f9ae2aaa571e9a3aee117e9d05535cb35a1b8a6c0554589efd6b77e90",
+    "primary_url": "https://doi.org/10.1038/nature23879",
+    "arxiv_source_url": "https://arxiv.org/src/1704.05018",
+    "secondary_url": "https://arxiv.org/abs/1907.13623",
+    "measurement_rule": "Qubit-wise commutation / tensor-product-basis (TPB); each 4- or 6-qubit Pauli word is covered by local X/Y/Z basis rotations, with identity positions unconstrained",
+    "constant_shift_note": "Kandala Table S2 explicitly excludes energy shifts from frozen-core filling and nuclear repulsion; these scalar identity offsets do not require a measurement setting.",
+    "geometry_scope_note": "The exact term/coefficient lists in Supplementary Table S2 are labeled only 'at the bond distance'. Kandala's main text explicitly shows the BeH2 optimization example at l=1.7 Angstrom, but does not attach numeric geometry metadata to each Table S2 list. Fig. 3 is a multi-distance sweep; this case certifies only the disclosed Table S2 support and makes no claim that its setting count was separately enumerated at every sweep point.",
+    "gokhale_table_note": "Gokhale Table 2 cites Kandala and labels 25/44 as QWC partitions actually measured via ad hoc inspection; their separate 9/8 GC counts are algorithmic general-commuting partitions, not local product-basis settings or a reported hardware run."
+  },
+  "benchmarks": {
+    "LiH": {
+      "optimum_settings": 25,
+      "selected_settings": [
+        "XXXX",
+        "XXXZ",
+        "XXYY",
+        "XXZX",
+        "XXZZ",
+        "XZXX",
+        "XZXZ",
+        "XZYY",
+        "XZZX",
+        "XZZZ",
+        "YYXX",
+        "YYXZ",
+        "YYYY",
+        "YYZX",
+        "YYZZ",
+        "ZXXX",
+        "ZXXZ",
+        "ZXYY",
+        "ZXZX",
+        "ZXZZ",
+        "ZZXX",
+        "ZZXZ",
+        "ZZYY",
+        "ZZZX",
+        "ZZZZ"
+      ],
+      "solver": "SciPy HiGHS MILP, proven optimal (zero reported MIP gap)",
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "solver_dual_bound": 25.0,
+      "solver_mip_gap": 0.0,
+      "integer_lower_certificate": {
+        "decision_problem": "cover every term with at most 24 local bases",
+        "status": "infeasible by integer branch-and-bound",
+        "solver_status": 2,
+        "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "set_cover_upper_certificate": "selected basis strings collectively cover every listed Pauli word",
+      "lp_dual_lower_certificate": {
+        "meaning": "nonnegative rational term weights; every one of the 3^n local settings covers weight <= 1",
+        "dual_value": "25/1",
+        "integer_lower_bound": 25,
+        "matches_integer_optimum": true,
+        "maximum_setting_load": "0/1",
+        "positive_term_weights": [
+          {
+            "word": "XXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "XZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "XZYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "XZZX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XZZZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYZX",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYZZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZZYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZZZX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZZZZ",
+            "weight": "1/1"
+          }
+        ]
+      },
+      "conflict_clique_lower_certificate": {
+        "maximum_pairwise_incompatible_term_count": 25,
+        "term_list": [
+          "XXXX",
+          "XXXZ",
+          "XXYY",
+          "XXZX",
+          "XXZZ",
+          "XZXX",
+          "XZXZ",
+          "XZYY",
+          "XZZX",
+          "XZZZ",
+          "YYXX",
+          "YYXZ",
+          "YYYY",
+          "YYZX",
+          "YYZZ",
+          "ZXXX",
+          "ZXXZ",
+          "ZXYY",
+          "ZXZX",
+          "ZXZZ",
+          "ZZXX",
+          "ZZXZ",
+          "ZZYY",
+          "ZZZX",
+          "ZZZZ"
+        ],
+        "solver": "SciPy HiGHS MILP, proven optimal (zero reported MIP gap)",
+        "solver_dual_bound": 25.0,
+        "solver_mip_gap": 0.0
+      },
+      "published_TPB_setting_count": 25,
+      "published_table_cells": 25,
+      "published_basis_signatures": [
+        {
+          "basis": "XXXX",
+          "terms": [
+            "XXII",
+            "IXII",
+            "IIXX",
+            "IIIX",
+            "XIXX",
+            "XIIX",
+            "XXXI",
+            "XXXX",
+            "XXIX",
+            "IXXI",
+            "IXXX",
+            "IXIX"
+          ]
+        },
+        {
+          "basis": "XXXZ",
+          "terms": [
+            "XXXZ",
+            "IXXZ"
+          ]
+        },
+        {
+          "basis": "XXYY",
+          "terms": [
+            "XXYY",
+            "IXYY"
+          ]
+        },
+        {
+          "basis": "XXZX",
+          "terms": [
+            "XXZX"
+          ]
+        },
+        {
+          "basis": "XXZZ",
+          "terms": [
+            "XXZI",
+            "XXZZ",
+            "XXIZ",
+            "IXZZ",
+            "IXIZ"
+          ]
+        },
+        {
+          "basis": "XZXX",
+          "terms": [
+            "XZXX",
+            "XZIX"
+          ]
+        },
+        {
+          "basis": "XZXZ",
+          "terms": [
+            "XZII",
+            "XIII",
+            "IIXZ",
+            "IIXI",
+            "XZXZ",
+            "XZXI",
+            "XIXZ",
+            "XIXI",
+            "XZIZ",
+            "XIIZ",
+            "IZXZ",
+            "IZXI"
+          ]
+        },
+        {
+          "basis": "XZYY",
+          "terms": [
+            "XZYY",
+            "XIYY"
+          ]
+        },
+        {
+          "basis": "XZZX",
+          "terms": [
+            "XZZX",
+            "XIZX",
+            "IZZX"
+          ]
+        },
+        {
+          "basis": "XZZZ",
+          "terms": [
+            "XZZI",
+            "XIZI",
+            "XZZZ",
+            "XIZZ"
+          ]
+        },
+        {
+          "basis": "YYXX",
+          "terms": [
+            "YYXX",
+            "YYIX"
+          ]
+        },
+        {
+          "basis": "YYXZ",
+          "terms": [
+            "YYXZ",
+            "YYXI"
+          ]
+        },
+        {
+          "basis": "YYYY",
+          "terms": [
+            "YYII",
+            "IIYY",
+            "YYYY"
+          ]
+        },
+        {
+          "basis": "YYZX",
+          "terms": [
+            "YYZX"
+          ]
+        },
+        {
+          "basis": "YYZZ",
+          "terms": [
+            "YYZI",
+            "YYZZ",
+            "YYIZ"
+          ]
+        },
+        {
+          "basis": "ZXXX",
+          "terms": [
+            "ZXXX"
+          ]
+        },
+        {
+          "basis": "ZXXZ",
+          "terms": [
+            "ZXXZ",
+            "ZXXI",
+            "ZXIZ"
+          ]
+        },
+        {
+          "basis": "ZXYY",
+          "terms": [
+            "ZXYY"
+          ]
+        },
+        {
+          "basis": "ZXZX",
+          "terms": [
+            "ZXII",
+            "IIZX",
+            "ZIZX",
+            "ZIIX",
+            "ZXZI",
+            "IXZI",
+            "ZXZX",
+            "ZXIX",
+            "IXZX"
+          ]
+        },
+        {
+          "basis": "ZXZZ",
+          "terms": [
+            "ZXZZ"
+          ]
+        },
+        {
+          "basis": "ZZXX",
+          "terms": [
+            "ZIXX",
+            "ZZXX",
+            "ZZIX",
+            "IZXX",
+            "IZIX"
+          ]
+        },
+        {
+          "basis": "ZZXZ",
+          "terms": [
+            "ZIXZ",
+            "ZIXI",
+            "ZZXZ",
+            "ZZXI"
+          ]
+        },
+        {
+          "basis": "ZZYY",
+          "terms": [
+            "ZIYY",
+            "ZZYY",
+            "IZYY"
+          ]
+        },
+        {
+          "basis": "ZZZX",
+          "terms": [
+            "ZZZX"
+          ]
+        },
+        {
+          "basis": "ZZZZ",
+          "terms": [
+            "ZIII",
+            "ZZII",
+            "IZII",
+            "IIZI",
+            "IIZZ",
+            "IIIZ",
+            "ZIZI",
+            "ZIZZ",
+            "ZIIZ",
+            "ZZZI",
+            "ZZZZ",
+            "ZZIZ",
+            "IZZI",
+            "IZZZ",
+            "IZIZ"
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "word": "IIIX",
+          "coefficient": 0.002792
+        },
+        {
+          "word": "IIIZ",
+          "coefficient": -0.364746
+        },
+        {
+          "word": "IIXI",
+          "coefficient": 0.012585
+        },
+        {
+          "word": "IIXX",
+          "coefficient": -0.02964
+        },
+        {
+          "word": "IIXZ",
+          "coefficient": 0.012585
+        },
+        {
+          "word": "IIYY",
+          "coefficient": 0.02964
+        },
+        {
+          "word": "IIZI",
+          "coefficient": 0.096022
+        },
+        {
+          "word": "IIZX",
+          "coefficient": -0.002792
+        },
+        {
+          "word": "IIZZ",
+          "coefficient": -0.206128
+        },
+        {
+          "word": "IXII",
+          "coefficient": 0.002792
+        },
+        {
+          "word": "IXIX",
+          "coefficient": 0.009327
+        },
+        {
+          "word": "IXIZ",
+          "coefficient": 0.008025
+        },
+        {
+          "word": "IXXI",
+          "coefficient": -0.001271
+        },
+        {
+          "word": "IXXX",
+          "coefficient": 0.007499
+        },
+        {
+          "word": "IXXZ",
+          "coefficient": -0.001271
+        },
+        {
+          "word": "IXYY",
+          "coefficient": -0.007499
+        },
+        {
+          "word": "IXZI",
+          "coefficient": -0.016781
+        },
+        {
+          "word": "IXZX",
+          "coefficient": -0.009327
+        },
+        {
+          "word": "IXZZ",
+          "coefficient": -0.009769
+        },
+        {
+          "word": "IZII",
+          "coefficient": 0.364746
+        },
+        {
+          "word": "IZIX",
+          "coefficient": -0.008025
+        },
+        {
+          "word": "IZIZ",
+          "coefficient": -0.095216
+        },
+        {
+          "word": "IZXI",
+          "coefficient": 0.007265
+        },
+        {
+          "word": "IZXX",
+          "coefficient": -0.02428
+        },
+        {
+          "word": "IZXZ",
+          "coefficient": 0.007265
+        },
+        {
+          "word": "IZYY",
+          "coefficient": 0.02428
+        },
+        {
+          "word": "IZZI",
+          "coefficient": 0.110811
+        },
+        {
+          "word": "IZZX",
+          "coefficient": 0.008025
+        },
+        {
+          "word": "IZZZ",
+          "coefficient": -0.063673
+        },
+        {
+          "word": "XIII",
+          "coefficient": 0.012585
+        },
+        {
+          "word": "XIIX",
+          "coefficient": -0.001271
+        },
+        {
+          "word": "XIIZ",
+          "coefficient": -0.007265
+        },
+        {
+          "word": "XIXI",
+          "coefficient": 0.002667
+        },
+        {
+          "word": "XIXX",
+          "coefficient": -0.008195
+        },
+        {
+          "word": "XIXZ",
+          "coefficient": 0.002667
+        },
+        {
+          "word": "XIYY",
+          "coefficient": 0.008195
+        },
+        {
+          "word": "XIZI",
+          "coefficient": 0.011962
+        },
+        {
+          "word": "XIZX",
+          "coefficient": 0.001271
+        },
+        {
+          "word": "XIZZ",
+          "coefficient": 0.000247
+        },
+        {
+          "word": "XXII",
+          "coefficient": -0.02964
+        },
+        {
+          "word": "XXIX",
+          "coefficient": 0.007499
+        },
+        {
+          "word": "XXIZ",
+          "coefficient": 0.02428
+        },
+        {
+          "word": "XXXI",
+          "coefficient": -0.008195
+        },
+        {
+          "word": "XXXX",
+          "coefficient": 0.028926
+        },
+        {
+          "word": "XXXZ",
+          "coefficient": -0.008195
+        },
+        {
+          "word": "XXYY",
+          "coefficient": -0.028926
+        },
+        {
+          "word": "XXZI",
+          "coefficient": -0.039155
+        },
+        {
+          "word": "XXZX",
+          "coefficient": -0.007499
+        },
+        {
+          "word": "XXZZ",
+          "coefficient": -0.002895
+        },
+        {
+          "word": "XZII",
+          "coefficient": -0.012585
+        },
+        {
+          "word": "XZIX",
+          "coefficient": 0.001271
+        },
+        {
+          "word": "XZIZ",
+          "coefficient": 0.007265
+        },
+        {
+          "word": "XZXI",
+          "coefficient": -0.002667
+        },
+        {
+          "word": "XZXX",
+          "coefficient": 0.008195
+        },
+        {
+          "word": "XZXZ",
+          "coefficient": -0.002667
+        },
+        {
+          "word": "XZYY",
+          "coefficient": -0.008195
+        },
+        {
+          "word": "XZZI",
+          "coefficient": -0.011962
+        },
+        {
+          "word": "XZZX",
+          "coefficient": -0.001271
+        },
+        {
+          "word": "XZZZ",
+          "coefficient": -0.000247
+        },
+        {
+          "word": "YYII",
+          "coefficient": 0.02964
+        },
+        {
+          "word": "YYIX",
+          "coefficient": -0.007499
+        },
+        {
+          "word": "YYIZ",
+          "coefficient": -0.02428
+        },
+        {
+          "word": "YYXI",
+          "coefficient": 0.008195
+        },
+        {
+          "word": "YYXX",
+          "coefficient": -0.028926
+        },
+        {
+          "word": "YYXZ",
+          "coefficient": 0.008195
+        },
+        {
+          "word": "YYYY",
+          "coefficient": 0.028926
+        },
+        {
+          "word": "YYZI",
+          "coefficient": 0.039155
+        },
+        {
+          "word": "YYZX",
+          "coefficient": 0.007499
+        },
+        {
+          "word": "YYZZ",
+          "coefficient": 0.002895
+        },
+        {
+          "word": "ZIII",
+          "coefficient": -0.096022
+        },
+        {
+          "word": "ZIIX",
+          "coefficient": 0.016781
+        },
+        {
+          "word": "ZIIZ",
+          "coefficient": 0.110811
+        },
+        {
+          "word": "ZIXI",
+          "coefficient": -0.011962
+        },
+        {
+          "word": "ZIXX",
+          "coefficient": 0.039155
+        },
+        {
+          "word": "ZIXZ",
+          "coefficient": -0.011962
+        },
+        {
+          "word": "ZIYY",
+          "coefficient": -0.039155
+        },
+        {
+          "word": "ZIZI",
+          "coefficient": -0.145438
+        },
+        {
+          "word": "ZIZX",
+          "coefficient": -0.016781
+        },
+        {
+          "word": "ZIZZ",
+          "coefficient": 0.05604
+        },
+        {
+          "word": "ZXII",
+          "coefficient": 0.002792
+        },
+        {
+          "word": "ZXIX",
+          "coefficient": 0.009327
+        },
+        {
+          "word": "ZXIZ",
+          "coefficient": 0.008025
+        },
+        {
+          "word": "ZXXI",
+          "coefficient": -0.001271
+        },
+        {
+          "word": "ZXXX",
+          "coefficient": 0.007499
+        },
+        {
+          "word": "ZXXZ",
+          "coefficient": -0.001271
+        },
+        {
+          "word": "ZXYY",
+          "coefficient": -0.007499
+        },
+        {
+          "word": "ZXZI",
+          "coefficient": -0.016781
+        },
+        {
+          "word": "ZXZX",
+          "coefficient": -0.009327
+        },
+        {
+          "word": "ZXZZ",
+          "coefficient": -0.009769
+        },
+        {
+          "word": "ZZII",
+          "coefficient": -0.206128
+        },
+        {
+          "word": "ZZIX",
+          "coefficient": -0.009769
+        },
+        {
+          "word": "ZZIZ",
+          "coefficient": 0.063673
+        },
+        {
+          "word": "ZZXI",
+          "coefficient": 0.000247
+        },
+        {
+          "word": "ZZXX",
+          "coefficient": -0.002895
+        },
+        {
+          "word": "ZZXZ",
+          "coefficient": 0.000247
+        },
+        {
+          "word": "ZZYY",
+          "coefficient": 0.002895
+        },
+        {
+          "word": "ZZZI",
+          "coefficient": -0.05604
+        },
+        {
+          "word": "ZZZX",
+          "coefficient": 0.009769
+        },
+        {
+          "word": "ZZZZ",
+          "coefficient": 0.080334
+        }
+      ],
+      "term_count": 99,
+      "candidate_local_basis_count": 81,
+      "geometry": "Kandala Supplementary Table S2, labeled 'at the bond distance'"
+    },
+    "BeH2": {
+      "optimum_settings": 41,
+      "selected_settings": [
+        "XXXXXX",
+        "XXXXXZ",
+        "XXXYXY",
+        "XXXYYY",
+        "XXXZXX",
+        "XXXZXZ",
+        "XXZXXX",
+        "XXZXXZ",
+        "XXZYXY",
+        "XXZYYY",
+        "XXZZXX",
+        "XXZZXZ",
+        "XZXZZZ",
+        "XZZXZX",
+        "YXYXXX",
+        "YXYXXZ",
+        "YXYYXY",
+        "YXYYYY",
+        "YXYZXX",
+        "YXYZXZ",
+        "YYYXXX",
+        "YYYXXZ",
+        "YYYYXY",
+        "YYYYYY",
+        "YYYZXX",
+        "YYYZXZ",
+        "ZXXXXX",
+        "ZXXXXZ",
+        "ZXXYXY",
+        "ZXXYYY",
+        "ZXXZXX",
+        "ZXXZXZ",
+        "ZXZXXX",
+        "ZXZXXZ",
+        "ZXZYXY",
+        "ZXZYYY",
+        "ZXZZXX",
+        "ZXZZXZ",
+        "ZZXXZX",
+        "ZZZXZZ",
+        "ZZZZZX"
+      ],
+      "solver": "SciPy HiGHS MILP, proven optimal (zero reported MIP gap)",
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "solver_dual_bound": 41.0,
+      "solver_mip_gap": 0.0,
+      "integer_lower_certificate": {
+        "decision_problem": "cover every term with at most 40 local bases",
+        "status": "infeasible by integer branch-and-bound",
+        "solver_status": 2,
+        "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "set_cover_upper_certificate": "selected basis strings collectively cover every listed Pauli word",
+      "lp_dual_lower_certificate": {
+        "meaning": "nonnegative rational term weights; every one of the 3^n local settings covers weight <= 1",
+        "dual_value": "40/1",
+        "integer_lower_bound": 40,
+        "matches_integer_optimum": false,
+        "maximum_setting_load": "0/1",
+        "positive_term_weights": [
+          {
+            "word": "IIZXZI",
+            "weight": "1/1"
+          },
+          {
+            "word": "IYYIYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "IYYXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "IYYXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "IZXXII",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXXXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXXXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXXYXY",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXXYYI",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXXZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXXZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZIYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZYXY",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "XXZZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "XZIZII",
+            "weight": "1/1"
+          },
+          {
+            "word": "YXYIYY",
+            "weight": "1/1"
+          },
+          {
+            "word": "YXYXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "YXYXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "YXYYXY",
+            "weight": "1/1"
+          },
+          {
+            "word": "YXYZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "YXYZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYIYXY",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYIZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "YYIZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXYXY",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXYYI",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXXZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZXXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZXXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZYXY",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZYYI",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZZXX",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZXZZXZ",
+            "weight": "1/1"
+          },
+          {
+            "word": "ZZIZZI",
+            "weight": "1/1"
+          }
+        ]
+      },
+      "conflict_clique_lower_certificate": {
+        "maximum_pairwise_incompatible_term_count": 40,
+        "term_list": [
+          "IYYYYI",
+          "XXXIYY",
+          "XXXXXX",
+          "XXXXXZ",
+          "XXXYXY",
+          "XXXZXX",
+          "XXXZXZ",
+          "XXZIYY",
+          "XXZXXX",
+          "XXZXXZ",
+          "XXZYXY",
+          "XXZZXX",
+          "XXZZXZ",
+          "XZIIZX",
+          "XZIIZZ",
+          "YXYIYY",
+          "YXYXXX",
+          "YXYXXZ",
+          "YXYYXY",
+          "YXYZXX",
+          "YXYZXZ",
+          "YYIXXX",
+          "YYIXXZ",
+          "YYIYXY",
+          "YYIZXX",
+          "YYIZXZ",
+          "ZXXXXX",
+          "ZXXXXZ",
+          "ZXXYXY",
+          "ZXXYYI",
+          "ZXXZXX",
+          "ZXXZXZ",
+          "ZXZIYY",
+          "ZXZXXX",
+          "ZXZXXZ",
+          "ZXZYXY",
+          "ZXZZXX",
+          "ZXZZXZ",
+          "ZZIIZX",
+          "ZZIIZZ"
+        ],
+        "solver": "SciPy HiGHS MILP, proven optimal (zero reported MIP gap)",
+        "solver_dual_bound": 40.0,
+        "solver_mip_gap": 0.0
+      },
+      "published_TPB_setting_count": 44,
+      "published_table_cells": 46,
+      "published_basis_signatures": [
+        {
+          "basis": "IIIXZZ",
+          "terms": [
+            "IIIXZZ"
+          ]
+        },
+        {
+          "basis": "IIIZZX",
+          "terms": [
+            "IIIZZX"
+          ]
+        },
+        {
+          "basis": "IZXZZZ",
+          "terms": [
+            "IZXZII",
+            "IZXZZI",
+            "IIXZZI",
+            "IZXIZZ",
+            "IIXIZZ",
+            "IZXIIZ"
+          ]
+        },
+        {
+          "basis": "IZZXZX",
+          "terms": [
+            "IZZXZI",
+            "IZZXII",
+            "IZZIZX",
+            "IZZIIX",
+            "IIZXZI",
+            "IIZIZX"
+          ]
+        },
+        {
+          "basis": "XXXXXX",
+          "terms": [
+            "XXXXXX"
+          ]
+        },
+        {
+          "basis": "XXXXXZ",
+          "terms": [
+            "XXXXXZ",
+            "XXXIXI",
+            "IIXIIZ"
+          ]
+        },
+        {
+          "basis": "XXXYXY",
+          "terms": [
+            "XXXYXY"
+          ]
+        },
+        {
+          "basis": "XXXYYY",
+          "terms": [
+            "XXXYYI",
+            "XXXIYY"
+          ]
+        },
+        {
+          "basis": "XXXZXX",
+          "terms": [
+            "XXXZXX"
+          ]
+        },
+        {
+          "basis": "XXXZXZ",
+          "terms": [
+            "XXXZXZ",
+            "IIXZII"
+          ]
+        },
+        {
+          "basis": "XXZXXX",
+          "terms": [
+            "XXZXXX",
+            "IXIXXX",
+            "IIZIIX"
+          ]
+        },
+        {
+          "basis": "XXZXXZ",
+          "terms": [
+            "XXZXXZ",
+            "XXZIXI",
+            "IXIXXZ",
+            "IXIIXI",
+            "IIZXII"
+          ]
+        },
+        {
+          "basis": "XXZYXY",
+          "terms": [
+            "XXZYXY",
+            "IXIYXY"
+          ]
+        },
+        {
+          "basis": "XXZYYY",
+          "terms": [
+            "XXZYYI",
+            "XXZIYY",
+            "IXIYYI",
+            "IXIIYY",
+            "IIIYIY"
+          ]
+        },
+        {
+          "basis": "XXZZXX",
+          "terms": [
+            "XXZZXX",
+            "IXIZXX",
+            "IIIZIX"
+          ]
+        },
+        {
+          "basis": "XXZZXZ",
+          "terms": [
+            "XXZZXZ",
+            "IXIZXZ"
+          ]
+        },
+        {
+          "basis": "XZXXZX",
+          "terms": [
+            "XZIIII",
+            "XIIIII",
+            "IZXIII",
+            "IIXIII",
+            "IIIXZI",
+            "IIIXII",
+            "IIIIZX",
+            "IIIIIX",
+            "XIXIII",
+            "XZXIII",
+            "XZIXZI",
+            "XZIXII",
+            "XIIXZI",
+            "XIIXII",
+            "XZIIZX",
+            "XZIIIX",
+            "XIIIZX",
+            "XIIIIX",
+            "IZXXZI",
+            "IZXXII",
+            "IIXXZI",
+            "IIXXII",
+            "IZXIZX",
+            "IZXIIX",
+            "IIXIZX",
+            "IIXIIX",
+            "IIIXIX",
+            "IIIXZX"
+          ]
+        },
+        {
+          "basis": "XZZZZZ",
+          "terms": [
+            "XIZIII",
+            "XZZIII",
+            "XZIZII",
+            "XIIZII",
+            "XZIZZI",
+            "XIIZZI",
+            "XZIIZZ",
+            "XIIIZZ",
+            "XZIIIZ",
+            "XIIIIZ"
+          ]
+        },
+        {
+          "basis": "YXYXXX",
+          "terms": [
+            "YXYXXX"
+          ]
+        },
+        {
+          "basis": "YXYXXZ",
+          "terms": [
+            "YXYXXZ",
+            "YXYIXI"
+          ]
+        },
+        {
+          "basis": "YXYYXY",
+          "terms": [
+            "YXYYXY"
+          ]
+        },
+        {
+          "basis": "YXYYYY",
+          "terms": [
+            "YXYYYI",
+            "YXYIYY"
+          ]
+        },
+        {
+          "basis": "YXYZXX",
+          "terms": [
+            "YXYZXX"
+          ]
+        },
+        {
+          "basis": "YXYZXZ",
+          "terms": [
+            "YXYZXZ"
+          ]
+        },
+        {
+          "basis": "YYYXXX",
+          "terms": [
+            "YYIXXX",
+            "IYYXXX"
+          ]
+        },
+        {
+          "basis": "YYYXXZ",
+          "terms": [
+            "YIYIII",
+            "YYIXXZ",
+            "YYIIXI",
+            "IYYXXZ",
+            "IYYIXI",
+            "IIIXIZ"
+          ]
+        },
+        {
+          "basis": "YYYYXY",
+          "terms": [
+            "YYIYXY",
+            "IYYYXY"
+          ]
+        },
+        {
+          "basis": "YYYYYY",
+          "terms": [
+            "YYIYYI",
+            "YYIIYY",
+            "IYYYYI",
+            "IYYIYY"
+          ]
+        },
+        {
+          "basis": "YYYZXX",
+          "terms": [
+            "YYIZXX",
+            "IYYZXX"
+          ]
+        },
+        {
+          "basis": "YYYZXZ",
+          "terms": [
+            "YYIZXZ",
+            "IYYZXZ"
+          ]
+        },
+        {
+          "basis": "ZXXXXX",
+          "terms": [
+            "ZXXXXX"
+          ]
+        },
+        {
+          "basis": "ZXXXXZ",
+          "terms": [
+            "ZXXXXZ",
+            "ZXXIXI"
+          ]
+        },
+        {
+          "basis": "ZXXYXY",
+          "terms": [
+            "ZXXYXY"
+          ]
+        },
+        {
+          "basis": "ZXXYYY",
+          "terms": [
+            "ZXXYYI",
+            "ZXXIYY"
+          ]
+        },
+        {
+          "basis": "ZXXZXX",
+          "terms": [
+            "ZXXZXX"
+          ]
+        },
+        {
+          "basis": "ZXXZXZ",
+          "terms": [
+            "ZXXZXZ"
+          ]
+        },
+        {
+          "basis": "ZXZXXX",
+          "terms": [
+            "ZXZXXX"
+          ]
+        },
+        {
+          "basis": "ZXZXXZ",
+          "terms": [
+            "ZXZXXZ",
+            "ZXZIXI"
+          ]
+        },
+        {
+          "basis": "ZXZYXY",
+          "terms": [
+            "ZXZYXY"
+          ]
+        },
+        {
+          "basis": "ZXZYYY",
+          "terms": [
+            "ZXZYYI",
+            "ZXZIYY"
+          ]
+        },
+        {
+          "basis": "ZXZZXX",
+          "terms": [
+            "ZXZZXX"
+          ]
+        },
+        {
+          "basis": "ZXZZXZ",
+          "terms": [
+            "ZXZZXZ"
+          ]
+        },
+        {
+          "basis": "ZZXXZX",
+          "terms": [
+            "ZZXIII",
+            "ZIXIII",
+            "ZIIXZI",
+            "ZIIXII",
+            "ZIIIZX",
+            "ZIIIIX",
+            "ZZIXZI",
+            "ZZIXII",
+            "ZZIIZX",
+            "ZZIIIX"
+          ]
+        },
+        {
+          "basis": "ZZZZZZ",
+          "terms": [
+            "ZIIIII",
+            "ZZIIII",
+            "IZZIII",
+            "IIZIII",
+            "IIIZII",
+            "IIIZZI",
+            "IIIIZZ",
+            "IIIIIZ",
+            "IZIIII",
+            "ZZZIII",
+            "ZIZIII",
+            "ZIIZII",
+            "ZIIZZI",
+            "ZIIIZZ",
+            "ZIIIIZ",
+            "ZZIZII",
+            "ZZIZZI",
+            "ZZIIZZ",
+            "ZZIIIZ",
+            "IZZZII",
+            "IZZZZI",
+            "IZZIZZ",
+            "IZZIIZ",
+            "IIZZII",
+            "IIZZZI",
+            "IIZIZZ",
+            "IIZIIZ",
+            "IIIIZI",
+            "IIIZZZ",
+            "IIIZIZ"
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "word": "IIIIIX",
+          "coefficient": -0.161019
+        },
+        {
+          "word": "IIIIIZ",
+          "coefficient": -0.325651
+        },
+        {
+          "word": "IIIIZI",
+          "coefficient": 0.172191
+        },
+        {
+          "word": "IIIIZX",
+          "coefficient": 0.161019
+        },
+        {
+          "word": "IIIIZZ",
+          "coefficient": 0.038195
+        },
+        {
+          "word": "IIIXII",
+          "coefficient": -0.05911
+        },
+        {
+          "word": "IIIXIX",
+          "coefficient": -0.038098
+        },
+        {
+          "word": "IIIXIZ",
+          "coefficient": -0.006154
+        },
+        {
+          "word": "IIIXZI",
+          "coefficient": 0.05911
+        },
+        {
+          "word": "IIIXZX",
+          "coefficient": -0.0033
+        },
+        {
+          "word": "IIIXZZ",
+          "coefficient": 0.006154
+        },
+        {
+          "word": "IIIYIY",
+          "coefficient": -0.041398
+        },
+        {
+          "word": "IIIZII",
+          "coefficient": -0.143021
+        },
+        {
+          "word": "IIIZIX",
+          "coefficient": 0.002246
+        },
+        {
+          "word": "IIIZIZ",
+          "coefficient": 0.136055
+        },
+        {
+          "word": "IIIZZI",
+          "coefficient": 0.104962
+        },
+        {
+          "word": "IIIZZX",
+          "coefficient": -0.002246
+        },
+        {
+          "word": "IIIZZZ",
+          "coefficient": 0.174763
+        },
+        {
+          "word": "IIXIII",
+          "coefficient": -0.161019
+        },
+        {
+          "word": "IIXIIX",
+          "coefficient": 0.013836
+        },
+        {
+          "word": "IIXIIZ",
+          "coefficient": -0.010064
+        },
+        {
+          "word": "IIXIZX",
+          "coefficient": -0.013836
+        },
+        {
+          "word": "IIXIZZ",
+          "coefficient": 0.007952
+        },
+        {
+          "word": "IIXXII",
+          "coefficient": 0.011986
+        },
+        {
+          "word": "IIXXZI",
+          "coefficient": -0.011986
+        },
+        {
+          "word": "IIXZII",
+          "coefficient": -0.009922
+        },
+        {
+          "word": "IIXZZI",
+          "coefficient": 0.007016
+        },
+        {
+          "word": "IIZIII",
+          "coefficient": -0.325651
+        },
+        {
+          "word": "IIZIIX",
+          "coefficient": -0.010064
+        },
+        {
+          "word": "IIZIIZ",
+          "coefficient": 0.133557
+        },
+        {
+          "word": "IIZIZX",
+          "coefficient": 0.010064
+        },
+        {
+          "word": "IIZIZZ",
+          "coefficient": 0.105708
+        },
+        {
+          "word": "IIZXII",
+          "coefficient": -0.017678
+        },
+        {
+          "word": "IIZXZI",
+          "coefficient": 0.017678
+        },
+        {
+          "word": "IIZZII",
+          "coefficient": 0.123367
+        },
+        {
+          "word": "IIZZZI",
+          "coefficient": 0.097795
+        },
+        {
+          "word": "IXIIXI",
+          "coefficient": 0.026631
+        },
+        {
+          "word": "IXIIYY",
+          "coefficient": -0.005725
+        },
+        {
+          "word": "IXIXXX",
+          "coefficient": -0.031035
+        },
+        {
+          "word": "IXIXXZ",
+          "coefficient": -0.011094
+        },
+        {
+          "word": "IXIYXY",
+          "coefficient": -0.031035
+        },
+        {
+          "word": "IXIYYI",
+          "coefficient": -0.011094
+        },
+        {
+          "word": "IXIZXX",
+          "coefficient": -0.005725
+        },
+        {
+          "word": "IXIZXZ",
+          "coefficient": -0.026631
+        },
+        {
+          "word": "IYYIXI",
+          "coefficient": -0.005725
+        },
+        {
+          "word": "IYYIYY",
+          "coefficient": 0.0106
+        },
+        {
+          "word": "IYYXXX",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "IYYXXZ",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "IYYYXY",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "IYYYYI",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "IYYZXX",
+          "coefficient": 0.0106
+        },
+        {
+          "word": "IYYZXZ",
+          "coefficient": 0.005725
+        },
+        {
+          "word": "IZIIII",
+          "coefficient": 0.172191
+        },
+        {
+          "word": "IZXIII",
+          "coefficient": 0.161019
+        },
+        {
+          "word": "IZXIIX",
+          "coefficient": -0.013836
+        },
+        {
+          "word": "IZXIIZ",
+          "coefficient": 0.010064
+        },
+        {
+          "word": "IZXIZX",
+          "coefficient": 0.013836
+        },
+        {
+          "word": "IZXIZZ",
+          "coefficient": -0.007952
+        },
+        {
+          "word": "IZXXII",
+          "coefficient": -0.011986
+        },
+        {
+          "word": "IZXXZI",
+          "coefficient": 0.011986
+        },
+        {
+          "word": "IZXZII",
+          "coefficient": 0.009922
+        },
+        {
+          "word": "IZXZZI",
+          "coefficient": -0.007016
+        },
+        {
+          "word": "IZZIII",
+          "coefficient": 0.038195
+        },
+        {
+          "word": "IZZIIX",
+          "coefficient": 0.007952
+        },
+        {
+          "word": "IZZIIZ",
+          "coefficient": 0.105708
+        },
+        {
+          "word": "IZZIZX",
+          "coefficient": -0.007952
+        },
+        {
+          "word": "IZZIZZ",
+          "coefficient": 0.112045
+        },
+        {
+          "word": "IZZXII",
+          "coefficient": -0.001124
+        },
+        {
+          "word": "IZZXZI",
+          "coefficient": 0.001124
+        },
+        {
+          "word": "IZZZII",
+          "coefficient": 0.099152
+        },
+        {
+          "word": "IZZZZI",
+          "coefficient": 0.102525
+        },
+        {
+          "word": "XIIIII",
+          "coefficient": -0.05911
+        },
+        {
+          "word": "XIIIIX",
+          "coefficient": 0.011986
+        },
+        {
+          "word": "XIIIIZ",
+          "coefficient": -0.017678
+        },
+        {
+          "word": "XIIIZX",
+          "coefficient": -0.011986
+        },
+        {
+          "word": "XIIIZZ",
+          "coefficient": -0.001124
+        },
+        {
+          "word": "XIIXII",
+          "coefficient": 0.013745
+        },
+        {
+          "word": "XIIXZI",
+          "coefficient": -0.013745
+        },
+        {
+          "word": "XIIZII",
+          "coefficient": -0.014815
+        },
+        {
+          "word": "XIIZZI",
+          "coefficient": 0.002038
+        },
+        {
+          "word": "XIXIII",
+          "coefficient": -0.038098
+        },
+        {
+          "word": "XIZIII",
+          "coefficient": -0.006154
+        },
+        {
+          "word": "XXXIXI",
+          "coefficient": -0.031035
+        },
+        {
+          "word": "XXXIYY",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "XXXXXX",
+          "coefficient": 0.063207
+        },
+        {
+          "word": "XXXXXZ",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "XXXYXY",
+          "coefficient": 0.063207
+        },
+        {
+          "word": "XXXYYI",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "XXXZXX",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "XXXZXZ",
+          "coefficient": 0.031035
+        },
+        {
+          "word": "XXZIXI",
+          "coefficient": -0.011094
+        },
+        {
+          "word": "XXZIYY",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "XXZXXX",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "XXZXXZ",
+          "coefficient": 0.011583
+        },
+        {
+          "word": "XXZYXY",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "XXZYYI",
+          "coefficient": 0.011583
+        },
+        {
+          "word": "XXZZXX",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "XXZZXZ",
+          "coefficient": 0.011094
+        },
+        {
+          "word": "XZIIII",
+          "coefficient": 0.05911
+        },
+        {
+          "word": "XZIIIX",
+          "coefficient": -0.011986
+        },
+        {
+          "word": "XZIIIZ",
+          "coefficient": 0.017678
+        },
+        {
+          "word": "XZIIZX",
+          "coefficient": 0.011986
+        },
+        {
+          "word": "XZIIZZ",
+          "coefficient": 0.001124
+        },
+        {
+          "word": "XZIXII",
+          "coefficient": -0.013745
+        },
+        {
+          "word": "XZIXZI",
+          "coefficient": 0.013745
+        },
+        {
+          "word": "XZIZII",
+          "coefficient": 0.014815
+        },
+        {
+          "word": "XZIZZI",
+          "coefficient": -0.002038
+        },
+        {
+          "word": "XZXIII",
+          "coefficient": -0.0033
+        },
+        {
+          "word": "XZZIII",
+          "coefficient": 0.006154
+        },
+        {
+          "word": "YIYIII",
+          "coefficient": -0.041398
+        },
+        {
+          "word": "YXYIXI",
+          "coefficient": -0.031035
+        },
+        {
+          "word": "YXYIYY",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "YXYXXX",
+          "coefficient": 0.063207
+        },
+        {
+          "word": "YXYXXZ",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "YXYYXY",
+          "coefficient": 0.063207
+        },
+        {
+          "word": "YXYYYI",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "YXYZXX",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "YXYZXZ",
+          "coefficient": 0.031035
+        },
+        {
+          "word": "YYIIXI",
+          "coefficient": -0.011094
+        },
+        {
+          "word": "YYIIYY",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "YYIXXX",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "YYIXXZ",
+          "coefficient": 0.011583
+        },
+        {
+          "word": "YYIYXY",
+          "coefficient": 0.024909
+        },
+        {
+          "word": "YYIYYI",
+          "coefficient": 0.011583
+        },
+        {
+          "word": "YYIZXX",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "YYIZXZ",
+          "coefficient": 0.011094
+        },
+        {
+          "word": "ZIIIII",
+          "coefficient": -0.143021
+        },
+        {
+          "word": "ZIIIIX",
+          "coefficient": -0.009922
+        },
+        {
+          "word": "ZIIIIZ",
+          "coefficient": 0.123367
+        },
+        {
+          "word": "ZIIIZX",
+          "coefficient": 0.009922
+        },
+        {
+          "word": "ZIIIZZ",
+          "coefficient": 0.099152
+        },
+        {
+          "word": "ZIIXII",
+          "coefficient": -0.014815
+        },
+        {
+          "word": "ZIIXZI",
+          "coefficient": 0.014815
+        },
+        {
+          "word": "ZIIZII",
+          "coefficient": 0.116134
+        },
+        {
+          "word": "ZIIZZI",
+          "coefficient": 0.094064
+        },
+        {
+          "word": "ZIXIII",
+          "coefficient": 0.002246
+        },
+        {
+          "word": "ZIZIII",
+          "coefficient": 0.136055
+        },
+        {
+          "word": "ZXXIXI",
+          "coefficient": -0.005725
+        },
+        {
+          "word": "ZXXIYY",
+          "coefficient": 0.0106
+        },
+        {
+          "word": "ZXXXXX",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "ZXXXXZ",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "ZXXYXY",
+          "coefficient": 0.021494
+        },
+        {
+          "word": "ZXXYYI",
+          "coefficient": 0.010336
+        },
+        {
+          "word": "ZXXZXX",
+          "coefficient": 0.0106
+        },
+        {
+          "word": "ZXXZXZ",
+          "coefficient": 0.005725
+        },
+        {
+          "word": "ZXZIXI",
+          "coefficient": -0.026631
+        },
+        {
+          "word": "ZXZIYY",
+          "coefficient": 0.005725
+        },
+        {
+          "word": "ZXZXXX",
+          "coefficient": 0.031035
+        },
+        {
+          "word": "ZXZXXZ",
+          "coefficient": 0.011094
+        },
+        {
+          "word": "ZXZYXY",
+          "coefficient": 0.031035
+        },
+        {
+          "word": "ZXZYYI",
+          "coefficient": 0.011094
+        },
+        {
+          "word": "ZXZZXX",
+          "coefficient": 0.005725
+        },
+        {
+          "word": "ZXZZXZ",
+          "coefficient": 0.026631
+        },
+        {
+          "word": "ZZIIII",
+          "coefficient": 0.104962
+        },
+        {
+          "word": "ZZIIIX",
+          "coefficient": 0.007016
+        },
+        {
+          "word": "ZZIIIZ",
+          "coefficient": 0.097795
+        },
+        {
+          "word": "ZZIIZX",
+          "coefficient": -0.007016
+        },
+        {
+          "word": "ZZIIZZ",
+          "coefficient": 0.102525
+        },
+        {
+          "word": "ZZIXII",
+          "coefficient": 0.002038
+        },
+        {
+          "word": "ZZIXZI",
+          "coefficient": -0.002038
+        },
+        {
+          "word": "ZZIZII",
+          "coefficient": 0.094064
+        },
+        {
+          "word": "ZZIZZI",
+          "coefficient": 0.098003
+        },
+        {
+          "word": "ZZXIII",
+          "coefficient": -0.002246
+        },
+        {
+          "word": "ZZZIII",
+          "coefficient": 0.174763
+        }
+      ],
+      "term_count": 164,
+      "candidate_local_basis_count": 729,
+      "geometry": "Kandala Supplementary Table S2, labeled 'at the bond distance'"
+    }
+  }
+}

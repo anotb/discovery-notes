@@ -1,0 +1,90 @@
+{
+  "archive_sha256": "b4c3e42e462b8218c563ca5ea824b2a33efcb2d81be0f21ea80319bf9d0fb47e",
+  "archive_url": "https://arxiv.org/src/1701.08213v1/anc/TaperingPaperHamiltonians.rar",
+  "instances": [
+    {
+      "name": "LiH-parity",
+      "molecule": "LiH",
+      "encoding": "parity",
+      "source_file": "LiHParity.txt",
+      "source_sha256": "824616a7f82f2d3af8b6b915459b30ef1f5a49f40f96a43ce1bbd70cb98cb3ed",
+      "jw_sha256": "f31e5a83b8f2f1ed0583bc58c16b132eecc8f10cb18a865d2582befce8888b2d",
+      "qubits": 12,
+      "nonidentity": 630,
+      "paper_tpb": 165,
+      "paper_clique": 160,
+      "optimum": 160,
+      "certificate": "certificates/LiH-parity.json"
+    },
+    {
+      "name": "LiH-BK",
+      "molecule": "LiH",
+      "encoding": "BK",
+      "source_file": "LiHBinaryTree.txt",
+      "source_sha256": "a9293deb9215a1fd93c2529bd7cbf77d96787391b2bafb61b09ad480a5cc20f0",
+      "jw_sha256": "f31e5a83b8f2f1ed0583bc58c16b132eecc8f10cb18a865d2582befce8888b2d",
+      "qubits": 12,
+      "nonidentity": 630,
+      "paper_tpb": 211,
+      "paper_clique": 208,
+      "optimum": 208,
+      "certificate": "certificates/LiH-BK.json"
+    },
+    {
+      "name": "BeH2-parity",
+      "molecule": "BeH2",
+      "encoding": "parity",
+      "source_file": "BeH2Parity.txt",
+      "source_sha256": "58246ccbea4af212ae15998129927c250f8b640a8093e2763d6bef380d5e6550",
+      "jw_sha256": "36016230856531a8ce901b6b13953b27031b0631cc2798ff47a568bb43acddf2",
+      "qubits": 14,
+      "nonidentity": 1149,
+      "paper_tpb": 323,
+      "paper_clique": 313,
+      "optimum": 316,
+      "certificate": "certificates/BeH2-parity.json"
+    },
+    {
+      "name": "BeH2-BK",
+      "molecule": "BeH2",
+      "encoding": "BK",
+      "source_file": "BeH2BinaryTree.txt",
+      "source_sha256": "94dc21fa39f6c7c15b41e9195af1ec6b21f05d78efa08baf75774f24e7f7f302",
+      "jw_sha256": "36016230856531a8ce901b6b13953b27031b0631cc2798ff47a568bb43acddf2",
+      "qubits": 14,
+      "nonidentity": 1149,
+      "paper_tpb": 341,
+      "paper_clique": 335,
+      "optimum": 335,
+      "certificate": "certificates/BeH2-BK.json"
+    },
+    {
+      "name": "H2O-parity",
+      "molecule": "H2O",
+      "encoding": "parity",
+      "source_file": "H2OParity.txt",
+      "source_sha256": "afa7e5ffab4845a3f5326e7b5792f2f529ef97dc5cdc3a524162efe9b2c3404f",
+      "jw_sha256": "6b2fb26912eca561e89492478575d2ff789c7b7a5a087823609585b79dc4aaa6",
+      "qubits": 14,
+      "nonidentity": 1857,
+      "paper_tpb": 495,
+      "paper_clique": 482,
+      "optimum": 488,
+      "certificate": "certificates/H2O-parity.json"
+    },
+    {
+      "name": "H2O-BK",
+      "molecule": "H2O",
+      "encoding": "BK",
+      "source_file": "H2OBinaryTree.txt",
+      "source_sha256": "3171b90ed4b59a6cb85efe3091208e4458277e09f499880834de9e8ccd738099",
+      "jw_sha256": "6b2fb26912eca561e89492478575d2ff789c7b7a5a087823609585b79dc4aaa6",
+      "qubits": 14,
+      "nonidentity": 1857,
+      "paper_tpb": 515,
+      "paper_clique": 508,
+      "optimum": 508,
+      "certificate": "certificates/H2O-BK.json"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "LiHJW": {
+    "original_sha256": "f31e5a83b8f2f1ed0583bc58c16b132eecc8f10cb18a865d2582befce8888b2d",
+    "words_sha256": "3f8297cca8a8c23bdf0aa27645233f60ec2bdd5140e0681d5682292bf448546b",
+    "qubits": 12,
+    "terms_including_identity": 631,
+    "archive_member": "TaperingPaperHamiltonians/LiH/LiHJW.txt"
+  },
+  "BeH2JW": {
+    "original_sha256": "36016230856531a8ce901b6b13953b27031b0631cc2798ff47a568bb43acddf2",
+    "words_sha256": "7e742c5d66378874cf77fe79f3fe156ff48e26273cb58d0031852029fe489ae0",
+    "qubits": 14,
+    "terms_including_identity": 1150,
+    "archive_member": "TaperingPaperHamiltonians/BeH2/BeH2JW.txt"
+  },
+  "H2OJW": {
+    "original_sha256": "6b2fb26912eca561e89492478575d2ff789c7b7a5a087823609585b79dc4aaa6",
+    "words_sha256": "5032d95a7264f73a2ddb24c22f7a422a0fe76e08172c277c00a612d8e9a535f5",
+    "qubits": 14,
+    "terms_including_identity": 1858,
+    "archive_member": "TaperingPaperHamiltonians/H2O/H2OJW.txt"
+  }
+}

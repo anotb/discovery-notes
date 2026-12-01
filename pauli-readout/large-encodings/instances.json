@@ -1,0 +1,62 @@
+{
+  "archive_sha256": "b4c3e42e462b8218c563ca5ea824b2a33efcb2d81be0f21ea80319bf9d0fb47e",
+  "archive_url": "https://arxiv.org/src/1701.08213v1/anc/TaperingPaperHamiltonians.rar",
+  "instances": [
+    {
+      "name": "HCl-BK",
+      "molecule": "HCl",
+      "source_file": "HClBinaryTree.txt",
+      "source_sha256": "3e08efc275e8dd72505a8edf074a17cc44e9b49f7678cc767a714fc742c64617",
+      "nonidentity": 4426,
+      "qubits": 20,
+      "paper_clique": 1413,
+      "paper_clique_proven": true,
+      "paper_tpb": 1434,
+      "lower": 1413,
+      "upper": 1413,
+      "certificate": "certificates/HCl-BK.json"
+    },
+    {
+      "name": "HCl-parity",
+      "molecule": "HCl",
+      "source_file": "HClParity.txt",
+      "source_sha256": "25151ae59654a6ecb2ca9f45b923caa3b5e554e6875baa828cbd0ff29d94979b",
+      "nonidentity": 4426,
+      "qubits": 20,
+      "paper_clique": 1047,
+      "paper_clique_proven": true,
+      "paper_tpb": 1098,
+      "lower": 1047,
+      "upper": 1066,
+      "certificate": "certificates/HCl-parity.json"
+    },
+    {
+      "name": "NH3-BK",
+      "molecule": "NH3",
+      "source_file": "NH3BinaryTree.txt",
+      "source_sha256": "98775208215638ac56dbbf7220ca5be130504a394fd343240da5d2aa2e20d24e",
+      "nonidentity": 4972,
+      "qubits": 16,
+      "paper_clique": 1040,
+      "paper_clique_proven": false,
+      "paper_tpb": 1086,
+      "lower": 1044,
+      "upper": 1054,
+      "certificate": "certificates/NH3-BK.json"
+    },
+    {
+      "name": "NH3-parity",
+      "molecule": "NH3",
+      "source_file": "NH3Parity.txt",
+      "source_sha256": "93e375b1c5b0ba403800b988b5545e0e26faf5707885c5c80923bc57d8a5be4a",
+      "nonidentity": 4972,
+      "qubits": 16,
+      "paper_clique": 955,
+      "paper_clique_proven": false,
+      "paper_tpb": 1091,
+      "lower": 1027,
+      "upper": 1045,
+      "certificate": "certificates/NH3-parity.json"
+    }
+  ]
+}

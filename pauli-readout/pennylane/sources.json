@@ -1,0 +1,35 @@
+{
+  "H2O": {
+    "source": "https://datasets.cloud.pennylane.ai/user/cb352b2f-9d07-43f4-86ba-afc96a74ad32",
+    "hdf5_sha256": "812b4a30108d4202cc3566bdd11f58f96af9fcb42b878bba3e59ce70ae564e24",
+    "qubits": 14,
+    "support_sha256": "84275e54c805a9c3d2eef3df3766bdf6f9687f533ace9c57d2b786602cbcf7f9",
+    "deposited": {
+      "deposited_rows": 321,
+      "identity_only_rows": 1,
+      "distinct_nonidentity_settings": 320
+    }
+  },
+  "LiH": {
+    "source": "https://datasets.cloud.pennylane.ai/user/85eefbd8-16b0-4364-8281-fcc38f601999",
+    "hdf5_sha256": "a692a8906f170db45cfa27250ccb656794f8beb5cb063b0651c0accb904d4129",
+    "qubits": 12,
+    "support_sha256": "59f771981c386c2307d0c10168cc4d3dd189d0c6184696f9f9814d7fa3710275",
+    "deposited": {
+      "deposited_rows": 155,
+      "identity_only_rows": 1,
+      "distinct_nonidentity_settings": 154
+    }
+  },
+  "BH3": {
+    "source": "https://datasets.cloud.pennylane.ai/user/4c43d19b-7b8b-436b-856f-b1765dd049c6",
+    "hdf5_sha256": "a7b11ca225f4bcc9bb0551f2648d687c4a61f72797ccaebe6d0379695499d26f",
+    "qubits": 16,
+    "support_sha256": "69033546ddc60f602d4ea5b883ec6c1b3b9621d61ad5b48484be9b1d216c131f",
+    "deposited": {
+      "deposited_rows": 817,
+      "identity_only_rows": 1,
+      "distinct_nonidentity_settings": 816
+    }
+  }
+}

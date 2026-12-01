@@ -1,0 +1,289 @@
+{
+  "neutral_spin_sector_minima": {
+    "0": -7.148493660253762,
+    "1": -9.246462415806489,
+    "2": -9.371992418286242,
+    "3": -9.246462415806496,
+    "4": -7.148493660253759
+  },
+  "determinant_occupied": [
+    0,
+    5,
+    6,
+    7
+  ],
+  "min_energy_determinant_hartree": -8.926087506154651,
+  "full_hamiltonian_conjugation_error": 0.0,
+  "unsigned_conjugation_negative_control": 0.6331910922846105,
+  "ground_spin_squared": 1.2275861461059281e-29,
+  "rhf_energy_hartree": -9.354894011274823,
+  "source_sha256": "f31e5a83b8f2f1ed0583bc58c16b132eecc8f10cb18a865d2582befce8888b2d",
+  "orders": {
+    "original": {
+      "determinant": {
+        "equal_coefficient_split": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 3.108084937292625e-06,
+          "rmse_at_one_million_ha": 0.0017629761590255907,
+          "uniform_allocation_asymptotic_coefficient": 4.33645460862742,
+          "minimum_asymptotic_coefficient_for_this_split": 3.1080849228860092
+        },
+        "equal_split_equal_shots": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 4.336468952708218e-06,
+          "rmse_at_one_million_ha": 0.0020824190146817756,
+          "uniform_allocation_asymptotic_coefficient": 4.33645460862742,
+          "minimum_asymptotic_coefficient_for_this_split": 3.1080849228860092
+        },
+        "optimized_split": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 1.4276093540274906e-06,
+          "rmse_at_one_million_ha": 0.0011948260768946627,
+          "uniform_allocation_asymptotic_coefficient": 8.537253684174262,
+          "minimum_asymptotic_coefficient_for_this_split": 1.4276093289486773
+        },
+        "equal_split_coefficient_only_allocation": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 4.883386037905732e-06,
+          "rmse_at_one_million_ha": 0.0022098384642108416,
+          "uniform_allocation_asymptotic_coefficient": 4.33645460862742,
+          "minimum_asymptotic_coefficient_for_this_split": 3.1080849228860092
+        },
+        "solver": {
+          "status": "Solved",
+          "solver_primal_sd": 1.1948260442209961,
+          "solver_dual_sd": 1.1948260442285794,
+          "evaluated_sd": 1.1948260663999075,
+          "iterations": 9,
+          "max_input_coefficient_correction": 8.881784197001252e-16
+        },
+        "product_basis_verification_maxerr": 1.1102230246251565e-16
+      },
+      "rhf": {
+        "equal_coefficient_split": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 5.687462837785316e-06,
+          "rmse_at_one_million_ha": 0.0023848402122124066,
+          "uniform_allocation_asymptotic_coefficient": 7.780787588090098,
+          "minimum_asymptotic_coefficient_for_this_split": 5.68746282522477
+        },
+        "equal_split_equal_shots": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 7.780648358698811e-06,
+          "rmse_at_one_million_ha": 0.002789381357702602,
+          "uniform_allocation_asymptotic_coefficient": 7.780787588090098,
+          "minimum_asymptotic_coefficient_for_this_split": 5.68746282522477
+        },
+        "optimized_split": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 2.0553238457014666e-06,
+          "rmse_at_one_million_ha": 0.0014336400683928538,
+          "uniform_allocation_asymptotic_coefficient": 5.15400268880873,
+          "minimum_asymptotic_coefficient_for_this_split": 2.0553238339080866
+        },
+        "equal_split_coefficient_only_allocation": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 6.4475302528590224e-06,
+          "rmse_at_one_million_ha": 0.0025391987422923442,
+          "uniform_allocation_asymptotic_coefficient": 7.780787588090098,
+          "minimum_asymptotic_coefficient_for_this_split": 5.68746282522477
+        },
+        "solver": {
+          "status": "Solved",
+          "solver_primal_sd": 1.433640031797472,
+          "solver_dual_sd": 1.4336400317775846,
+          "evaluated_sd": 1.4336400642797646,
+          "iterations": 10,
+          "max_input_coefficient_correction": 4.440892098500626e-16
+        },
+        "product_basis_verification_maxerr": 7.216449660063518e-16
+      },
+      "ground": {
+        "equal_coefficient_split": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 5.697302509294776e-06,
+          "rmse_at_one_million_ha": 0.0023869022831475056,
+          "uniform_allocation_asymptotic_coefficient": 7.763125125919035,
+          "minimum_asymptotic_coefficient_for_this_split": 5.697302498504296
+        },
+        "equal_split_equal_shots": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 7.76298376602311e-06,
+          "rmse_at_one_million_ha": 0.002786213158755645,
+          "uniform_allocation_asymptotic_coefficient": 7.763125125919035,
+          "minimum_asymptotic_coefficient_for_this_split": 5.697302498504296
+        },
+        "optimized_split": {
+          "energy": -9.37199241828458,
+          "variance_at_one_million": 2.0711262568211873e-06,
+          "rmse_at_one_million_ha": 0.0014391408050712714,
+          "uniform_allocation_asymptotic_coefficient": 4.6800409591436605,
+          "minimum_asymptotic_coefficient_for_this_split": 2.0711262416016547
+        },
+        "equal_split_coefficient_only_allocation": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 6.4681346480338376e-06,
+          "rmse_at_one_million_ha": 0.0025432527691981064,
+          "uniform_allocation_asymptotic_coefficient": 7.763125125919035,
+          "minimum_asymptotic_coefficient_for_this_split": 5.697302498504296
+        },
+        "solver": {
+          "status": "Solved",
+          "solver_primal_sd": 1.4391408346385581,
+          "solver_dual_sd": 1.4391408349035388,
+          "evaluated_sd": 1.4391407997835572,
+          "iterations": 13,
+          "max_input_coefficient_correction": 1.3819501099021636e-12
+        },
+        "product_basis_verification_maxerr": 6.61262711254551e-13,
+        "rhf_split_and_allocation": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 2.285430807332258e-06,
+          "rmse_at_one_million_ha": 0.0015117641374673028,
+          "uniform_allocation_asymptotic_coefficient": 5.363395391492747,
+          "minimum_asymptotic_coefficient_for_this_split": 2.2345049330407347
+        },
+        "equal_split_rhf_allocation": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 5.699839677805578e-06,
+          "rmse_at_one_million_ha": 0.0023874337012377072,
+          "uniform_allocation_asymptotic_coefficient": 7.763125125919035,
+          "minimum_asymptotic_coefficient_for_this_split": 5.697302498504296
+        }
+      }
+    },
+    "reordered": {
+      "determinant": {
+        "equal_coefficient_split": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 2.6120075745766506e-06,
+          "rmse_at_one_million_ha": 0.001616170651440203,
+          "uniform_allocation_asymptotic_coefficient": 3.1342348428140663,
+          "minimum_asymptotic_coefficient_for_this_split": 2.6120075714537965
+        },
+        "equal_split_equal_shots": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 3.134234842814067e-06,
+          "rmse_at_one_million_ha": 0.0017703770340845666,
+          "uniform_allocation_asymptotic_coefficient": 3.1342348428140663,
+          "minimum_asymptotic_coefficient_for_this_split": 2.6120075714537965
+        },
+        "optimized_split": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 1.2423500025985769e-06,
+          "rmse_at_one_million_ha": 0.001114607555419654,
+          "uniform_allocation_asymptotic_coefficient": 5.9582895299876615,
+          "minimum_asymptotic_coefficient_for_this_split": 1.242349994163225
+        },
+        "equal_split_coefficient_only_allocation": {
+          "energy": -8.926087506154651,
+          "variance_at_one_million": 4.296910056291293e-06,
+          "rmse_at_one_million_ha": 0.002072898949850497,
+          "uniform_allocation_asymptotic_coefficient": 3.1342348428140663,
+          "minimum_asymptotic_coefficient_for_this_split": 2.6120075714537965
+        },
+        "solver": {
+          "status": "Solved",
+          "solver_primal_sd": 1.1146075218086653,
+          "solver_dual_sd": 1.1146075218228007,
+          "evaluated_sd": 1.1146075516356535,
+          "iterations": 10,
+          "max_input_coefficient_correction": 6.661338147750939e-16
+        },
+        "product_basis_verification_maxerr": 1.3877787807814457e-16
+      },
+      "rhf": {
+        "equal_coefficient_split": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 5.793118675507183e-06,
+          "rmse_at_one_million_ha": 0.002406889834518228,
+          "uniform_allocation_asymptotic_coefficient": 8.618213160705563,
+          "minimum_asymptotic_coefficient_for_this_split": 5.79311866877987
+        },
+        "equal_split_equal_shots": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 8.618213160705566e-06,
+          "rmse_at_one_million_ha": 0.0029356793354699973,
+          "uniform_allocation_asymptotic_coefficient": 8.618213160705563,
+          "minimum_asymptotic_coefficient_for_this_split": 5.79311866877987
+        },
+        "optimized_split": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 1.9172288033869814e-06,
+          "rmse_at_one_million_ha": 0.0013846403155285424,
+          "uniform_allocation_asymptotic_coefficient": 5.030726525647506,
+          "minimum_asymptotic_coefficient_for_this_split": 1.9172287954131617
+        },
+        "equal_split_coefficient_only_allocation": {
+          "energy": -9.354894011274823,
+          "variance_at_one_million": 6.342371480639767e-06,
+          "rmse_at_one_million_ha": 0.002518406536014344,
+          "uniform_allocation_asymptotic_coefficient": 8.618213160705563,
+          "minimum_asymptotic_coefficient_for_this_split": 5.79311866877987
+        },
+        "solver": {
+          "status": "Solved",
+          "solver_primal_sd": 1.3846402966533096,
+          "solver_dual_sd": 1.3846402961838065,
+          "evaluated_sd": 1.384640312649159,
+          "iterations": 10,
+          "max_input_coefficient_correction": 2.220446049250313e-16
+        },
+        "product_basis_verification_maxerr": 9.992007221626409e-16
+      },
+      "ground": {
+        "equal_coefficient_split": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 5.708571204627192e-06,
+          "rmse_at_one_million_ha": 0.002389261644238067,
+          "uniform_allocation_asymptotic_coefficient": 8.368302925425366,
+          "minimum_asymptotic_coefficient_for_this_split": 5.708571197614829
+        },
+        "equal_split_equal_shots": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 8.368302925425368e-06,
+          "rmse_at_one_million_ha": 0.0028928019160366597,
+          "uniform_allocation_asymptotic_coefficient": 8.368302925425366,
+          "minimum_asymptotic_coefficient_for_this_split": 5.708571197614829
+        },
+        "optimized_split": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 1.9454976514719904e-06,
+          "rmse_at_one_million_ha": 0.0013948109733838453,
+          "uniform_allocation_asymptotic_coefficient": 5.034772516569063,
+          "minimum_asymptotic_coefficient_for_this_split": 1.9454976451388295
+        },
+        "equal_split_coefficient_only_allocation": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 6.272059290129762e-06,
+          "rmse_at_one_million_ha": 0.0025044079719825528,
+          "uniform_allocation_asymptotic_coefficient": 8.368302925425366,
+          "minimum_asymptotic_coefficient_for_this_split": 5.708571197614829
+        },
+        "solver": {
+          "status": "Solved",
+          "solver_primal_sd": 1.3948109580001693,
+          "solver_dual_sd": 1.3948109580070907,
+          "evaluated_sd": 1.3948109711135874,
+          "iterations": 11,
+          "max_input_coefficient_correction": 1.3625168701625334e-15
+        },
+        "product_basis_verification_maxerr": 6.661338147750939e-16,
+        "rhf_split_and_allocation": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 2.226053549695698e-06,
+          "rmse_at_one_million_ha": 0.001491996497883188,
+          "uniform_allocation_asymptotic_coefficient": 5.333753796396782,
+          "minimum_asymptotic_coefficient_for_this_split": 2.1442583622335056
+        },
+        "equal_split_rhf_allocation": {
+          "energy": -9.371992418286244,
+          "variance_at_one_million": 5.711003185565937e-06,
+          "rmse_at_one_million_ha": 0.002389770529897366,
+          "uniform_allocation_asymptotic_coefficient": 8.368302925425366,
+          "minimum_asymptotic_coefficient_for_this_split": 5.708571197614829
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "claim": "No qubit-wise commuting local product-basis cover of the exact 164 BeH2 Table S2 Pauli words has 40 or fewer settings.",
+  "reduction": "A 40-term pairwise-incompatible clique forces exactly one selected setting per clique word in any cover of size <=40; no setting covering none can be used. Dominated settings within a clique-word group are replaced by a setting covering a superset.",
+  "clique_terms": [
+    "IYYYYI",
+    "XXXIYY",
+    "XXXXXX",
+    "XXXXXZ",
+    "XXXYXY",
+    "XXXZXX",
+    "XXXZXZ",
+    "XXZIYY",
+    "XXZXXX",
+    "XXZXXZ",
+    "XXZYXY",
+    "XXZZXX",
+    "XXZZXZ",
+    "XZIIZX",
+    "XZIIZZ",
+    "YXYIYY",
+    "YXYXXX",
+    "YXYXXZ",
+    "YXYYXY",
+    "YXYZXX",
+    "YXYZXZ",
+    "YYIXXX",
+    "YYIXXZ",
+    "YYIYXY",
+    "YYIZXX",
+    "YYIZXZ",
+    "ZXXXXX",
+    "ZXXXXZ",
+    "ZXXYXY",
+    "ZXXYYI",
+    "ZXXZXX",
+    "ZXXZXZ",
+    "ZXZIYY",
+    "ZXZXXX",
+    "ZXZXXZ",
+    "ZXZYXY",
+    "ZXZZXX",
+    "ZXZZXZ",
+    "ZZIIZX",
+    "ZZIIZZ"
+  ],
+  "all_local_bases": 729,
+  "candidate_bases_after_clique_reduction": 80,
+  "dominated_basis_count": 20,
+  "dominated_bases": [
+    {
+      "basis": "XZXYZX",
+      "replaced_by": "XZXXZX"
+    },
+    {
+      "basis": "XZYXZX",
+      "replaced_by": "XZXXZX"
+    },
+    {
+      "basis": "XZYYZX",
+      "replaced_by": "XZXXZX"
+    },
+    {
+      "basis": "XZYZZX",
+      "replaced_by": "XZXZZX"
+    },
+    {
+      "basis": "XZZYZX",
+      "replaced_by": "XZZXZX"
+    },
+    {
+      "basis": "XZXYZZ",
+      "replaced_by": "XZXXZZ"
+    },
+    {
+      "basis": "XZYXZZ",
+      "replaced_by": "XZXXZZ"
+    },
+    {
+      "basis": "XZYYZZ",
+      "replaced_by": "XZXXZZ"
+    },
+    {
+      "basis": "XZYZZZ",
+      "replaced_by": "XZXZZZ"
+    },
+    {
+      "basis": "XZZYZZ",
+      "replaced_by": "XZZXZZ"
+    },
+    {
+      "basis": "ZZXYZX",
+      "replaced_by": "ZZXXZX"
+    },
+    {
+      "basis": "ZZYXZX",
+      "replaced_by": "ZZXXZX"
+    },
+    {
+      "basis": "ZZYYZX",
+      "replaced_by": "ZZXXZX"
+    },
+    {
+      "basis": "ZZYZZX",
+      "replaced_by": "ZZXZZX"
+    },
+    {
+      "basis": "ZZZYZX",
+      "replaced_by": "ZZZXZX"
+    },
+    {
+      "basis": "ZZXYZZ",
+      "replaced_by": "ZZXXZZ"
+    },
+    {
+      "basis": "ZZYXZZ",
+      "replaced_by": "ZZXXZZ"
+    },
+    {
+      "basis": "ZZYYZZ",
+      "replaced_by": "ZZXXZZ"
+    },
+    {
+      "basis": "ZZYZZZ",
+      "replaced_by": "ZZXZZZ"
+    },
+    {
+      "basis": "ZZZYZZ",
+      "replaced_by": "ZZZXZZ"
+    }
+  ],
+  "cnf_variables": 80,
+  "cnf_clauses": 254,
+  "cnf_sha256": "767f8ec2c6fa1bb66d1141c3dc4a195c3459027b384ab3f2c381515d76141b43",
+  "drat_sha256": "db0e55c649d0635c5a99b33ec72c3a103736c2fcde05934272a877f72f769d75",
+  "solver": "PySAT CaDiCaL 1.9.5 DRAT proof logger",
+  "variables": [
+    {
+      "variable": 1,
+      "basis": "XYYYYX",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 2,
+      "basis": "XYYYYY",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 3,
+      "basis": "XYYYYZ",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 4,
+      "basis": "YYYYYX",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 5,
+      "basis": "YYYYYY",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 6,
+      "basis": "YYYYYZ",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 7,
+      "basis": "ZYYYYX",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 8,
+      "basis": "ZYYYYY",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 9,
+      "basis": "ZYYYYZ",
+      "clique_word": "IYYYYI"
+    },
+    {
+      "variable": 10,
+      "basis": "XXXXYY",
+      "clique_word": "XXXIYY"
+    },
+    {
+      "variable": 11,
+      "basis": "XXXYYY",
+      "clique_word": "XXXIYY"
+    },
+    {
+      "variable": 12,
+      "basis": "XXXZYY",
+      "clique_word": "XXXIYY"
+    },
+    {
+      "variable": 13,
+      "basis": "XXXXXX",
+      "clique_word": "XXXXXX"
+    },
+    {
+      "variable": 14,
+      "basis": "XXXXXZ",
+      "clique_word": "XXXXXZ"
+    },
+    {
+      "variable": 15,
+      "basis": "XXXYXY",
+      "clique_word": "XXXYXY"
+    },
+    {
+      "variable": 16,
+      "basis": "XXXZXX",
+      "clique_word": "XXXZXX"
+    },
+    {
+      "variable": 17,
+      "basis": "XXXZXZ",
+      "clique_word": "XXXZXZ"
+    },
+    {
+      "variable": 18,
+      "basis": "XXZXYY",
+      "clique_word": "XXZIYY"
+    },
+    {
+      "variable": 19,
+      "basis": "XXZYYY",
+      "clique_word": "XXZIYY"
+    },
+    {
+      "variable": 20,
+      "basis": "XXZZYY",
+      "clique_word": "XXZIYY"
+    },
+    {
+      "variable": 21,
+      "basis": "XXZXXX",
+      "clique_word": "XXZXXX"
+    },
+    {
+      "variable": 22,
+      "basis": "XXZXXZ",
+      "clique_word": "XXZXXZ"
+    },
+    {
+      "variable": 23,
+      "basis": "XXZYXY",
+      "clique_word": "XXZYXY"
+    },
+    {
+      "variable": 24,
+      "basis": "XXZZXX",
+      "clique_word": "XXZZXX"
+    },
+    {
+      "variable": 25,
+      "basis": "XXZZXZ",
+      "clique_word": "XXZZXZ"
+    },
+    {
+      "variable": 26,
+      "basis": "XZXXZX",
+      "clique_word": "XZIIZX"
+    },
+    {
+      "variable": 27,
+      "basis": "XZXZZX",
+      "clique_word": "XZIIZX"
+    },
+    {
+      "variable": 28,
+      "basis": "XZZXZX",
+      "clique_word": "XZIIZX"
+    },
+    {
+      "variable": 29,
+      "basis": "XZZZZX",
+      "clique_word": "XZIIZX"
+    },
+    {
+      "variable": 30,
+      "basis": "XZXXZZ",
+      "clique_word": "XZIIZZ"
+    },
+    {
+      "variable": 31,
+      "basis": "XZXZZZ",
+      "clique_word": "XZIIZZ"
+    },
+    {
+      "variable": 32,
+      "basis": "XZZXZZ",
+      "clique_word": "XZIIZZ"
+    },
+    {
+      "variable": 33,
+      "basis": "XZZZZZ",
+      "clique_word": "XZIIZZ"
+    },
+    {
+      "variable": 34,
+      "basis": "YXYXYY",
+      "clique_word": "YXYIYY"
+    },
+    {
+      "variable": 35,
+      "basis": "YXYYYY",
+      "clique_word": "YXYIYY"
+    },
+    {
+      "variable": 36,
+      "basis": "YXYZYY",
+      "clique_word": "YXYIYY"
+    },
+    {
+      "variable": 37,
+      "basis": "YXYXXX",
+      "clique_word": "YXYXXX"
+    },
+    {
+      "variable": 38,
+      "basis": "YXYXXZ",
+      "clique_word": "YXYXXZ"
+    },
+    {
+      "variable": 39,
+      "basis": "YXYYXY",
+      "clique_word": "YXYYXY"
+    },
+    {
+      "variable": 40,
+      "basis": "YXYZXX",
+      "clique_word": "YXYZXX"
+    },
+    {
+      "variable": 41,
+      "basis": "YXYZXZ",
+      "clique_word": "YXYZXZ"
+    },
+    {
+      "variable": 42,
+      "basis": "YYXXXX",
+      "clique_word": "YYIXXX"
+    },
+    {
+      "variable": 43,
+      "basis": "YYYXXX",
+      "clique_word": "YYIXXX"
+    },
+    {
+      "variable": 44,
+      "basis": "YYZXXX",
+      "clique_word": "YYIXXX"
+    },
+    {
+      "variable": 45,
+      "basis": "YYXXXZ",
+      "clique_word": "YYIXXZ"
+    },
+    {
+      "variable": 46,
+      "basis": "YYYXXZ",
+      "clique_word": "YYIXXZ"
+    },
+    {
+      "variable": 47,
+      "basis": "YYZXXZ",
+      "clique_word": "YYIXXZ"
+    },
+    {
+      "variable": 48,
+      "basis": "YYXYXY",
+      "clique_word": "YYIYXY"
+    },
+    {
+      "variable": 49,
+      "basis": "YYYYXY",
+      "clique_word": "YYIYXY"
+    },
+    {
+      "variable": 50,
+      "basis": "YYZYXY",
+      "clique_word": "YYIYXY"
+    },
+    {
+      "variable": 51,
+      "basis": "YYXZXX",
+      "clique_word": "YYIZXX"
+    },
+    {
+      "variable": 52,
+      "basis": "YYYZXX",
+      "clique_word": "YYIZXX"
+    },
+    {
+      "variable": 53,
+      "basis": "YYZZXX",
+      "clique_word": "YYIZXX"
+    },
+    {
+      "variable": 54,
+      "basis": "YYXZXZ",
+      "clique_word": "YYIZXZ"
+    },
+    {
+      "variable": 55,
+      "basis": "YYYZXZ",
+      "clique_word": "YYIZXZ"
+    },
+    {
+      "variable": 56,
+      "basis": "YYZZXZ",
+      "clique_word": "YYIZXZ"
+    },
+    {
+      "variable": 57,
+      "basis": "ZXXXXX",
+      "clique_word": "ZXXXXX"
+    },
+    {
+      "variable": 58,
+      "basis": "ZXXXXZ",
+      "clique_word": "ZXXXXZ"
+    },
+    {
+      "variable": 59,
+      "basis": "ZXXYXY",
+      "clique_word": "ZXXYXY"
+    },
+    {
+      "variable": 60,
+      "basis": "ZXXYYX",
+      "clique_word": "ZXXYYI"
+    },
+    {
+      "variable": 61,
+      "basis": "ZXXYYY",
+      "clique_word": "ZXXYYI"
+    },
+    {
+      "variable": 62,
+      "basis": "ZXXYYZ",
+      "clique_word": "ZXXYYI"
+    },
+    {
+      "variable": 63,
+      "basis": "ZXXZXX",
+      "clique_word": "ZXXZXX"
+    },
+    {
+      "variable": 64,
+      "basis": "ZXXZXZ",
+      "clique_word": "ZXXZXZ"
+    },
+    {
+      "variable": 65,
+      "basis": "ZXZXYY",
+      "clique_word": "ZXZIYY"
+    },
+    {
+      "variable": 66,
+      "basis": "ZXZYYY",
+      "clique_word": "ZXZIYY"
+    },
+    {
+      "variable": 67,
+      "basis": "ZXZZYY",
+      "clique_word": "ZXZIYY"
+    },
+    {
+      "variable": 68,
+      "basis": "ZXZXXX",
+      "clique_word": "ZXZXXX"
+    },
+    {
+      "variable": 69,
+      "basis": "ZXZXXZ",
+      "clique_word": "ZXZXXZ"
+    },
+    {
+      "variable": 70,
+      "basis": "ZXZYXY",
+      "clique_word": "ZXZYXY"
+    },
+    {
+      "variable": 71,
+      "basis": "ZXZZXX",
+      "clique_word": "ZXZZXX"
+    },
+    {
+      "variable": 72,
+      "basis": "ZXZZXZ",
+      "clique_word": "ZXZZXZ"
+    },
+    {
+      "variable": 73,
+      "basis": "ZZXXZX",
+      "clique_word": "ZZIIZX"
+    },
+    {
+      "variable": 74,
+      "basis": "ZZXZZX",
+      "clique_word": "ZZIIZX"
+    },
+    {
+      "variable": 75,
+      "basis": "ZZZXZX",
+      "clique_word": "ZZIIZX"
+    },
+    {
+      "variable": 76,
+      "basis": "ZZZZZX",
+      "clique_word": "ZZIIZX"
+    },
+    {
+      "variable": 77,
+      "basis": "ZZXXZZ",
+      "clique_word": "ZZIIZZ"
+    },
+    {
+      "variable": 78,
+      "basis": "ZZXZZZ",
+      "clique_word": "ZZIIZZ"
+    },
+    {
+      "variable": 79,
+      "basis": "ZZZXZZ",
+      "clique_word": "ZZIIZZ"
+    },
+    {
+      "variable": 80,
+      "basis": "ZZZZZZ",
+      "clique_word": "ZZIIZZ"
+    }
+  ]
+}
