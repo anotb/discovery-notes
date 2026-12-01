@@ -2,6 +2,8 @@
 
 Research notes from experiments I run with Codex. Each folder has the data sources and the code to check the result.
 
+**A path through Google's hardware snapshots.** At the strongest coupling and final time in a published string-breaking experiment, 20.51% of accepted snapshots had a continuous route between the two attachment sites. Only 1.68% retained the five original links. A matched preparation without an inserted string gave 7.36% connectivity. [Measurements, controls and replay](google-flux/)
+
 **First on QArena's BB90 board, December 1, 2026.** QArena's verifier accepted our gate schedule with 16,586 minimum-weight fault sets, down from 16,605 on the published baseline. Both schedules have circuit distance nine and use the same seven gate layers. [Official verdict](https://qarena.ai/b/bbdcirc/s/9) · [1.3 KB schedule and replay](quantum-memory/six-cycle/)
 
 Could a different gate order reach distance ten? In one construction, each check takes its timing from one of two published schedules. We found 96 short failure examples that cover over 1.68 quadrillion distinct schedules from 48 parent pairs. Each of those schedules admits an undetected error from at most nine faults. The general question is open. [Proof and offline checker](quantum-memory/two-schedule-mixtures/)

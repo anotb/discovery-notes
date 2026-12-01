@@ -1,0 +1,32 @@
+{
+  "record": "https://doi.org/10.5281/zenodo.15008487",
+  "archive_url": "https://zenodo.org/api/records/15008487/files/Fig5.zip/content",
+  "archive_size": 4720566633,
+  "source_license": "CC-BY-4.0",
+  "raw_members": {
+    "fig5bc_raw_bitstrings_initial_string.pkl": {
+      "size": 1179566803,
+      "member_header_offset": 1334,
+      "next_header_offset": 757584422,
+      "zip_compressed_size": 757582970,
+      "zip_crc32": "73697342",
+      "sha256": "77415f98bde7a0ec84b10cb5b957327b7999a0ef8524ee2c5888bfda1c4ada34"
+    },
+    "fig5bc_raw_bitstrings_no_initial_string.pkl": {
+      "size": 853917851,
+      "member_header_offset": 757584691,
+      "next_header_offset": 1297851296,
+      "zip_compressed_size": 540266484,
+      "zip_crc32": "3e5031c6",
+      "sha256": "08c3548a2bfc7e00e716d7cc16150965b9273364ee389398b2307d61757eab4b"
+    }
+  },
+  "derived_sha256": {
+    "fig5bc_raw_bitstrings_initial_string.batches.npz": "8fcede5af5d66c9fc8555a7894c822dd4bc6b64f8afd00eebba14ed93954a517",
+    "fig5bc_raw_bitstrings_initial_string.hist.json": "a48eb58c8eb18a221a1831413ab744b2f5da966a4194d36fb376dc694ef27b03",
+    "fig5bc_raw_bitstrings_initial_string.hist.npz": "fe8103080f482f73eb90c12094763aa31575b6f0afd188a45e577821726e8203",
+    "fig5bc_raw_bitstrings_no_initial_string.batches.npz": "d16430307b3555f437bdb9500a69f299bed7dacd43bc8665f5258a786a9184c3",
+    "fig5bc_raw_bitstrings_no_initial_string.hist.json": "0e5de60b45d1de97edacd80ee008ef1a26e3c0d97e7c69174736f92d8cdbab8f",
+    "fig5bc_raw_bitstrings_no_initial_string.hist.npz": "4d84e357da57696847935e774e1ab3c912e3aaefc4b410c54ca8d24011d69ba3"
+  }
+}
