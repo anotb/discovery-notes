@@ -1,0 +1,230 @@
+{
+  "axes_order": "Character j is Jordan-Wigner mode j. For readout result -1 set bit j in the outcome integer.",
+  "energy_constant_ha": -5.3443352538405176,
+  "settings": [
+    {
+      "setting": 0,
+      "basis": "XXXZZXXZXZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 25666,
+      "training_variance_shots": 30725
+    },
+    {
+      "setting": 1,
+      "basis": "XZXZZXXXXZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 28183,
+      "training_variance_shots": 30371
+    },
+    {
+      "setting": 2,
+      "basis": "XXXZZXZXXZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 37864,
+      "training_variance_shots": 34393
+    },
+    {
+      "setting": 3,
+      "basis": "ZXXZZXXXXZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 29449,
+      "training_variance_shots": 31489
+    },
+    {
+      "setting": 4,
+      "basis": "XZXZXZXZXZXZ",
+      "uniform_shots": 31250,
+      "bounded_shots": 35352,
+      "training_variance_shots": 26754
+    },
+    {
+      "setting": 5,
+      "basis": "ZXZZXXZXZZXX",
+      "uniform_shots": 31250,
+      "bounded_shots": 28438,
+      "training_variance_shots": 32703
+    },
+    {
+      "setting": 6,
+      "basis": "ZZXXZXXXZXZZ",
+      "uniform_shots": 31250,
+      "bounded_shots": 30232,
+      "training_variance_shots": 30933
+    },
+    {
+      "setting": 7,
+      "basis": "ZXZZXXXZXZXZ",
+      "uniform_shots": 31250,
+      "bounded_shots": 29336,
+      "training_variance_shots": 29760
+    },
+    {
+      "setting": 8,
+      "basis": "XZXZXZZXZZXX",
+      "uniform_shots": 31250,
+      "bounded_shots": 28264,
+      "training_variance_shots": 31451
+    },
+    {
+      "setting": 9,
+      "basis": "XXZXZZXXZXZZ",
+      "uniform_shots": 31250,
+      "bounded_shots": 28696,
+      "training_variance_shots": 26463
+    },
+    {
+      "setting": 10,
+      "basis": "XXZXZZZZXXZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 28513,
+      "training_variance_shots": 31466
+    },
+    {
+      "setting": 11,
+      "basis": "XYYXXXZZZXXZ",
+      "uniform_shots": 31250,
+      "bounded_shots": 22309,
+      "training_variance_shots": 29576
+    },
+    {
+      "setting": 12,
+      "basis": "ZZZXXZXYYXXX",
+      "uniform_shots": 31250,
+      "bounded_shots": 17777,
+      "training_variance_shots": 27047
+    },
+    {
+      "setting": 13,
+      "basis": "YYXXZXYYXXZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 20189,
+      "training_variance_shots": 22744
+    },
+    {
+      "setting": 14,
+      "basis": "XXZZZXXXXZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 26767,
+      "training_variance_shots": 31689
+    },
+    {
+      "setting": 15,
+      "basis": "YYZZZYXXXZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 26767,
+      "training_variance_shots": 31689
+    },
+    {
+      "setting": 16,
+      "basis": "ZYYZZYZXXZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 39499,
+      "training_variance_shots": 33988
+    },
+    {
+      "setting": 17,
+      "basis": "ZYZZZYYYZZZY",
+      "uniform_shots": 31250,
+      "bounded_shots": 30088,
+      "training_variance_shots": 30890
+    },
+    {
+      "setting": 18,
+      "basis": "ZYZYZYYYZYZY",
+      "uniform_shots": 31250,
+      "bounded_shots": 27059,
+      "training_variance_shots": 30623
+    },
+    {
+      "setting": 19,
+      "basis": "XXZZZXZYYZZY",
+      "uniform_shots": 31250,
+      "bounded_shots": 36487,
+      "training_variance_shots": 34011
+    },
+    {
+      "setting": 20,
+      "basis": "YYZZZYZYYZZY",
+      "uniform_shots": 31250,
+      "bounded_shots": 36487,
+      "training_variance_shots": 34011
+    },
+    {
+      "setting": 21,
+      "basis": "ZXZZXZZYZZYZ",
+      "uniform_shots": 31250,
+      "bounded_shots": 30548,
+      "training_variance_shots": 34229
+    },
+    {
+      "setting": 22,
+      "basis": "ZYZZYYXXZZXX",
+      "uniform_shots": 31250,
+      "bounded_shots": 25589,
+      "training_variance_shots": 30351
+    },
+    {
+      "setting": 23,
+      "basis": "ZYZZYYYYZZYY",
+      "uniform_shots": 31250,
+      "bounded_shots": 25589,
+      "training_variance_shots": 30351
+    },
+    {
+      "setting": 24,
+      "basis": "ZZXZXXZXZZXX",
+      "uniform_shots": 31250,
+      "bounded_shots": 32689,
+      "training_variance_shots": 33656
+    },
+    {
+      "setting": 25,
+      "basis": "ZXXZXXZYYZYZ",
+      "uniform_shots": 31250,
+      "bounded_shots": 45033,
+      "training_variance_shots": 33635
+    },
+    {
+      "setting": 26,
+      "basis": "ZYYZYZZYYZYY",
+      "uniform_shots": 31250,
+      "bounded_shots": 38108,
+      "training_variance_shots": 33887
+    },
+    {
+      "setting": 27,
+      "basis": "ZXXZZZXZZZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 54114,
+      "training_variance_shots": 32279
+    },
+    {
+      "setting": 28,
+      "basis": "ZYYZZYYZZZZY",
+      "uniform_shots": 31250,
+      "bounded_shots": 34719,
+      "training_variance_shots": 31535
+    },
+    {
+      "setting": 29,
+      "basis": "ZXZXZXZYZYZY",
+      "uniform_shots": 31250,
+      "bounded_shots": 32942,
+      "training_variance_shots": 33355
+    },
+    {
+      "setting": 30,
+      "basis": "YYZZZYZXZZZX",
+      "uniform_shots": 31250,
+      "bounded_shots": 37366,
+      "training_variance_shots": 33813
+    },
+    {
+      "setting": 31,
+      "basis": "ZXXZZXYZYZZY",
+      "uniform_shots": 31250,
+      "bounded_shots": 29881,
+      "training_variance_shots": 30133
+    }
+  ]
+}

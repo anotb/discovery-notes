@@ -1,0 +1,3 @@
+plan.md -text whitespace=cr-at-eol
+freeze.json -text whitespace=cr-at-eol
+frozen/*.npz binary

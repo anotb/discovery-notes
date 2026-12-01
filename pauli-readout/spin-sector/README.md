@@ -27,6 +27,10 @@ At one million simulated shots on the neutral LiH ground state, a 14-setting est
 
 We also trained the scoring weights in the same way on the 11-, 12-, 14- and 131-setting LiH schedules, then evaluated each on the correlated ground state. With one million shots split uniformly, the respective energy variances were **1.203, 1.699, 1.012 and 0.745** in units of 10⁻⁶ Hartree². The 131-setting schedule gave the lowest variance in that test. The eleven-setting schedule requires fewer distinct instrument configurations. [Matched training, coefficients and checks](energy/variance/)
 
+**A 32-setting schedule improved both numbers.** We chose the settings and fitted the weights on a classical training state, froze all twelve candidate schedules, then scored them on the exact neutral LiH ground state. The selected 32-setting schedule had **14.16% lower energy variance than the identically trained 131-setting reference** at one million uniformly allocated ideal shots. Root-mean-square error fell from 0.86337 to 0.79990 mHartree. None of the tested 16- or 24-setting candidates beat the reference under equal allocation. [All candidates, frozen scores and measurement instructions](energy/variance-design/)
+
+For water, **29 settings recover all 1,857 nonconstant observables** in the five-up, five-down sector when readings from several settings can be combined. The source observables span 674 independent projected operators including identity. [Water reconstruction and per-observable formulas](water-energy/universal/)
+
 ## Replay
 
 From this directory, the first two commands need only Python. They compare signed matrix elements on every allowed occupation state. Passing `--recipe out.json.gz` also writes a row for each source observable with its setting, measured Pauli product, and sign. In this simple recipe each term uses one representative. The shot-budget test uses the overlapping assignments in its own folder.
