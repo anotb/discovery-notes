@@ -32,6 +32,8 @@ jobs:
       - run: python energy/variance-design/geometries/verify.py
       - run: python energy/variance-design/geometries/verify.py --extension
       - run: python energy/lower-bound/verify.py
+      - run: python energy/optimal-lower/verify.py
+      - run: python energy/optimal-lower/independent/verify.py
       - run: python energy/verify.py
       - run: python lih-optimum/verify.py --negative-test
       - run: python water-bounds/verify.py

@@ -4,7 +4,7 @@ The same eleven local Pauli measurement bases recover the expectation of **every
 
 For example, within this sector the expectation of `IIXZZXXXIIII` equals the expectation of `IIXIIXXXIIII` minus the expectations of `ZIXIIXXXIIII` and `IZXIIXXXIIII`. The recipe measures the first and third parities in setting 8 and the second in setting 9, counting from zero. All three parities can be scored from the same shot records used for the other 629 observables.
 
-The 14-setting optimum in the related experiment required one signed Pauli representative per source word. Here a word may use a linear combination of parities from several settings. Eleven is a certified upper bound for this more general measurement rule. [Fourteen-setting problem](../../lih-optimum/README.md)
+The 14-setting optimum in the related experiment required one signed Pauli representative per source word. Here a word may use a linear combination of parities from several settings. Eleven settings are necessary and sufficient in the original orbital order. [Fourteen-setting problem](../../lih-optimum/README.md) · [Proof excluding ten settings](../optimal-lower/)
 
 ## Reproduce and use the estimator
 

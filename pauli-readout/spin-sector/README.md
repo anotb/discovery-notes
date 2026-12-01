@@ -4,7 +4,7 @@ In its published 12-qubit ordering, the lithium hydride Hamiltonian has 630 nonc
 
 **Eleven settings suffice when readings can be combined across settings.** The same eleven bases recover every one of the 630 nonconstant observables. Each possible bit string gets a score, and the sum of the per-setting mean scores gives the chosen observable's expectation for any pure or mixed state in the full 225-dimensional sector. The projected observables span 237 independent operators including identity. The verifier reconstructs each complete 225-by-225 complex matrix exactly. Any change to the Hamiltonian coefficients on these same words can be handled in postprocessing. [Per-observable recipes, instructions and offline verifier](energy/universal/) · [Energy scores](energy/)
 
-**The optimum is either ten or eleven.** Even to recover just the original energy, nine settings cannot suffice. The lower bound allows an arbitrary real score for each possible bit string from each setting. An integer proof checks all 531,441 product settings and the exact coefficients of the archived Hamiltonian. Whether ten settings suffice remains open. [Lower bound and offline replay](energy/lower-bound/)
+**Eleven is optimal, even to recover the energy alone.** The lower bound allows an arbitrary real score for each possible bit string from each setting. Two independent implementations use the exact Hamiltonian coefficients, check all 531,441 product settings, and exclude every possible ten-setting schedule. Since the eleven-setting construction recovers each observable individually, the energy and all-observables problems have the same answer. [Proof that ten cannot suffice](energy/optimal-lower/) · [Independent verifier](energy/optimal-lower/independent/)
 
 ![The eleven local Pauli measurement settings and matched one-million-shot variance tests using eleven, twelve, fourteen and 131 settings.](lih-eleven.png)
 
@@ -39,9 +39,10 @@ From this directory, the first two commands need only Python. They compare signe
 python replay.py ../inputs/LiHJW.txt LiH.json
 python replay.py ../inputs/H2OJW.txt H2O.json
 python energy/universal/verify.py --settings 11
+python energy/optimal-lower/verify.py
 python lih-optimum/verify.py --negative-test
 python water-bounds/verify.py
 python compare_rotations.py ../inputs/LiHJW.txt rotation-comparison/LiH-global-rotation.json
 ```
 
-The last three commands use NumPy. The rotation checker validates the integer prices across every possible product basis. The fixed geometry, spin counts, orbital order and term lists define each problem. At 42 PennyLane LiH bond lengths the native, spin-interleaved data use 21 settings under the single-parity rule. [Native-order schedules and proof](pennylane/)
+The lower-bound and rotation checkers use NumPy. The rotation checker validates the integer prices across every possible product basis. The fixed geometry, spin counts, orbital order and term lists define each problem. At 42 PennyLane LiH bond lengths the native, spin-interleaved data use 21 settings under the single-parity rule. [Native-order schedules and proof](pennylane/)
