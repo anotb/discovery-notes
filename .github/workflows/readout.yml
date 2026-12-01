@@ -29,6 +29,10 @@ jobs:
       - run: python water-energy/verify.py
       - run: python ../six-orbital/verify.py
       - run: python ../six-orbital/controls.py
+      - run: python ../six-orbital/all-fillings/verify.py
+      - run: python ../six-orbital/all-fillings/independent/verify.py
+      - run: python ../six-orbital/all-fillings/verify.py
+      - run: python ../six-orbital/all-fillings/independent/verify.py
       - run: python energy/variance-design/geometries/verify.py
       - run: python energy/variance-design/geometries/verify.py --extension
       - run: python energy/lower-bound/verify.py

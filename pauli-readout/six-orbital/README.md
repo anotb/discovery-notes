@@ -1,5 +1,7 @@
 # 25 local measurement settings for six-orbital electronic Hamiltonians
 
+A single **36-setting schedule** covers every possible pair of spin occupations, including half filling and unequal populations. It uses the known spin counts when scoring the bit strings. [All 49 sectors and independent verification](all-fillings/)
+
 The same **25 product-Pauli bases** suffice to measure the expectation of **every real spin-independent electronic Hamiltonian on six spatial orbitals**, with arbitrary real one-electron integrals and arbitrary two-electron integrals satisfying the usual eightfold permutation symmetry, in any of the four spin sectors below. The score formulas differ by sector. A state can be pure or mixed and can have complex amplitudes. The result imposes no molecular point-group symmetry or integral threshold. [Measurement bases](settings.json)
 
 | Electrons of each spin | Sector dimension | Independently verified integral-generator matrices |
