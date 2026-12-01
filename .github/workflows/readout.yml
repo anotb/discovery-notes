@@ -33,3 +33,4 @@ jobs:
       - run: python kandala/verify_drat.py
       - run: python larger/verify.py
       - run: python pennylane/check.py
+      - run: python pennylane/geometry/check.py

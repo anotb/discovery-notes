@@ -58,4 +58,4 @@ These datasets have different term lists and are checked separately.
 
 * In Table S2 of Kandala et al.'s 2017 hardware experiment, LiH already used the minimum of 25 product settings. The BeH₂ observable list can be covered in 41, down from 44. [Bond-distance Hamiltonians and proof](kandala/)
 * For the hydrogen benchmark archived by Gokhale et al., the 28-qubit superfast Bravyi–Kitaev encoding takes exactly 25 settings. The archived algorithm reported 27. [All five named encodings](hydrogen/)
-* PennyLane's deposited water, LiH and borane datasets have 320, 154 and 816 nonconstant settings respectively. The exact optima for these files are 314, 144 and 800. The supplied samples belong to the original bases. [Dataset checks and alternative readouts](pennylane/)
+* PennyLane's deposited water, LiH and borane reference datasets have 320, 154 and 816 nonconstant settings respectively. The exact optima for these files are 314, 144 and 800. The same 144-setting result holds at all 42 deposited LiH bond lengths. The supplied samples belong to the original bases. [Dataset checks and alternative readouts](pennylane/)

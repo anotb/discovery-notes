@@ -1,5 +1,7 @@
 # Exact local Pauli settings for three PennyLane molecules
 
+The 144-setting LiH certificate applies to all 42 deposited STO-3G bond lengths from 0.90 to 2.10 Å. It was transferred only after checking the nonzero Pauli support at each length. Water and borane have several support classes across their series. [Geometry-by-geometry results, omissions and source hashes](geometry/)
+
 The minimum number of local Pauli measurement settings is **800 for borane**, **314 for water** and **144 for lithium hydride** on the PennyLane instances below. One setting chooses X, Y or Z independently on each qubit. The table counts settings needed to cover every nonconstant Pauli term of the deposited, untapered STO-3G Jordan–Wigner Hamiltonian in its original wire order. Borane has a 1.19 Å B–H bond and 120° H–B–H angle. Water has a 0.958 Å O–H bond and 104.5° H–O–H angle. The Li–H distance is 1.57 Å. [Borane](https://pennylane.ai/datasets/bh3-molecule) · [Water](https://pennylane.ai/datasets/h2o-molecule) · [Lithium hydride](https://pennylane.ai/datasets/lih-molecule)
 
 | Molecule | Qubits | Nonconstant terms | Deposited settings needed | Exact minimum | Saved |
