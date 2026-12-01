@@ -28,4 +28,7 @@ jobs:
       - name: Check the frozen candidate in the original Maxwell solver
         run: python bayer-sorter/verify.py --design candidate --check-reference
       - name: Reconcile the independent wavelength and resolution checks
-        run: python bayer-sorter/independent/read_results.py
+        run: |
+          python bayer-sorter/independent/read_results.py
+          python bayer-sorter/wider-band/check.py --geometry-only
+          python bayer-sorter/wider-band/validation/read_result.py

@@ -1,0 +1,8 @@
+{
+  "candidate_sha256": "6a602ca494600133ded10b4dfd961977fca6541fdf7a5daae86d8782ac08933d",
+  "parent_sha256": "2af51093114c8180f7539879f218ec9cab96098a682e6c37538f716f58c18df2",
+  "wavelengths_nm": [438,462,538,562,638,662],
+  "fourier_terms_requested": 1000,
+  "comparison": "Frozen +6,+6 registration and 2.2515 micrometer detector depth versus Schubert 100 nm parent. Unpolarized band average per color followed by minimum. No optimization on this panel. Record reflection, transmission and closure per polarization.",
+  "source_commit": "ed27c5c872940658e637ef37b6554e01785bd04c"
+}

@@ -6,6 +6,8 @@ A 50 nm lateral shift of an existing silicon-nitride mask in each direction, com
 
 The gain depends on which wavelengths the sensor has to collect. At higher Fourier resolution the six official wavelengths still improve from **51.1305% to 52.3624%**. On a separate green pair, **525 and 575 nm**, collection falls from **51.3178% to 50.6624%**. The independently simulated candidate at 675 nm also failed a passive-flux check at this resolution. We exclude that red reading from physical conclusions. [Independent convergence and wavelength checks](independent/)
 
+A second registration trades some benchmark score for more consistent performance across wavelengths. Its six-wavelength archive gain is **0.370 percentage points**. After its coordinates were frozen, a separate six-wavelength test raised the worst-color efficiency from **50.421% to 50.893%**, a **0.472-point** gain. Both figures describe simulated light collection at normal incidence. [Second design and blind test](wider-band/)
+
 | Quantity | Schubert parent | Translated design |
 |---|---:|---:|
 | Simulated blue efficiency | 57.0172% | 56.9100% |
@@ -24,7 +26,7 @@ The direct rerun at 450, 550 and 650 nm also improved the minimum. Red at 650 nm
 ## Reproduce
 
 ```sh
-uv run --script verify.py --output measured.json
+uv run --script verify.py --check-reference --output my-scores.json
 ```
 
 The script checks the two SHA-256 hashes, binary patterns, diagonal symmetry, both dimensional bounds and both minimum feature sizes. It then runs the unmodified INVRS Fourier modal response on CPU with 64-bit precision and the archive's requested 1,000 Fourier terms. The six benchmark wavelengths are 433, 467, 533, 567, 633 and 667 nm. Solving one wavelength at a time reduces peak memory. The script uses the original INVRS metric to aggregate their transmission for both incident polarizations. It also scores three additional wavelengths, 450, 550 and 650 nm, that were excluded from selection. [Archive scorer settings](https://github.com/invrs-io/leaderboard/blob/ed27c5c872940658e637ef37b6554e01785bd04c/src/invrs_leaderboard/utils.py)
