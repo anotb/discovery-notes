@@ -14,6 +14,8 @@ We froze the candidate and ran the full INVRS Maxwell solver directly on its tra
 
 After the design was frozen, an independent check used six previously unused wavelengths: 438/462 nm for blue, 538/562 nm for green and 638/662 nm for red. The minimum rose from **50.420889% to 50.893132%**; red was limiting in both layouts. The directly computed transmission remained below 100% for every input. The largest absolute residual in reflected plus transmitted power was 0.5041 percentage points on a green sample, and at most 0.0729 points on the limiting red samples. [Predeclared panel and replay](validation/)
 
+The same design was tested at **8° incidence** along the positive and negative x directions. Averaging the directions before scoring the weakest color gives **42.0881% for the parent and 42.4647% for this design**, a gain of 0.377 percentage points. Both results are lower than at normal incidence. This tests two specified incoming directions. [Off-axis simulations and assumptions](incidence/)
+
 Run the following command from this directory.
 
 ```sh

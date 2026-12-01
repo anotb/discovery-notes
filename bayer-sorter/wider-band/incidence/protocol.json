@@ -1,0 +1,12 @@
+{
+  "parent_sha256": "2af51093114c8180f7539879f218ec9cab96098a682e6c37538f716f58c18df2",
+  "candidate_sha256": "6a602ca494600133ded10b4dfd961977fca6541fdf7a5daae86d8782ac08933d",
+  "wavelengths_nm": [433,467,533,567,633,667],
+  "cases_degrees": {"normal":[0,0],"plus_x":[8,0],"minus_x":[8,180]},
+  "scoring": "Average the two incident polarizations, the two off-axis directions with equal weights per wavelength, and the two wavelengths in each color. Blue uses quadrant 0, green 1+2, red 3. Primary endpoint is minimum of three color means. Retain separate direction results.",
+  "control": {"parent_normal":0.5104963056,"candidate_normal":0.5141980164,"absolute_score_tolerance":0.0005},
+  "approximate_num_terms": 1000,
+  "solver": "invrs-gym 1.6.2, fmmax 1.7.1, JAX 0.12.1 CPU x64. Full independent component.response for both masks; ambient plane-wave angles passed in radians.",
+  "physical_checks": "Record both polarizations separately. Flag |R+sum(T)-1| > 0.01, any nonfinite entries, negative total reflected/transmitted power below -0.001 or either total exceeding 1.01. Upon a flagged solve repeat once; stop if it recurs. Recheck plausible but imperfect energy balance in the final report.",
+  "runtime": "One process with at most 3 logical CPUs and three BLAS threads. Terminate after 35 minutes with atomic row checkpoints. Complete 12 normal-incidence evaluations before off-axis reductions."
+}
