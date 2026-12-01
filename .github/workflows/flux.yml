@@ -55,3 +55,9 @@ jobs:
         run: |
           python control.py
           python fast.py --steps 4 --cap 128
+      - name: Verify corner connectivity and certify the signs from the archived endpoints
+        working-directory: string-breaking/resonances
+        run: |
+          python graph-audit/replay.py
+          python graph-certified/replay.py --quick
+          python graph-certified/replay.py --archived --strong

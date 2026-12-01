@@ -1,0 +1,35 @@
+{
+  "star_coupling": 4,
+  "cap": 256,
+  "steps": 8,
+  "order": "order-none",
+  "input_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+  "trial_sha256": "4b2722fc0131198915fe3ef972e16cdd4c09924ea5b3951abac3f23be5143421",
+  "decimal_scale": 1000000000000,
+  "probability_on_trial": [
+    707705935249,
+    707705987741
+  ],
+  "total_state_angle_upper": 35885785545,
+  "layer_angle_uppers": [
+    1,
+    109392470,
+    243310101,
+    510592489,
+    928410012,
+    1321523187,
+    1744237669,
+    1921435457,
+    2916731834,
+    2894964704,
+    4038725180,
+    3347545245,
+    4739542861,
+    5423987690,
+    5745386655
+  ],
+  "lower_outward": 674556309133,
+  "upper_outward": 739786145027,
+  "max_bdd_nodes": 90,
+  "seconds": 492.45
+}

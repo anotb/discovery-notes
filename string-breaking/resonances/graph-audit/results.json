@@ -1,0 +1,11 @@
+{
+  "links": 49,
+  "assignments": 562949953421312,
+  "residual_graph_states": 3659,
+  "reachable_node_pairs_checked": 2481,
+  "connected_words": 74568672196498,
+  "fair_probability": "37284336098249/281474976710656",
+  "seven_link_dense_mass": "32428112165/1099511627776",
+  "fair_kernel_radius": 1.4720686747242211e-13,
+  "dense_kernel_radius": 1.0995241463861898e-12
+}
