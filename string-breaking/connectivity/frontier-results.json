@@ -1,0 +1,1353 @@
+{
+  "input_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+  "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "python": "3.13.15",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "blas_threads_per_process": 1,
+  "runs": {
+    "cap16": {
+      "settings": {
+        "cap": 16,
+        "steps": 4,
+        "order": "column",
+        "no_matter": false,
+        "frontier_vertices_with_terminals": 8,
+        "max_raw_partitions": 264,
+        "max_bdd_states": 152,
+        "bdd_setup_seconds": 0.056
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 0.999904313519907,
+          "original": 0.8435045470424709,
+          "any_path": 0.913804586954123,
+          "joint_unnormalized": 0.9137171482097046,
+          "state_error_bound": 0.03902564090745747,
+          "measurement_seconds": 0.028,
+          "total_seconds": 0.102,
+          "cpu_seconds": 0.469,
+          "peak_MiB": 55.6
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.9979753728856332,
+          "original": 0.5068696579295067,
+          "any_path": 0.7011179316822784,
+          "joint_unnormalized": 0.6996984293074258,
+          "state_error_bound": 0.31547596443675113,
+          "measurement_seconds": 0.038,
+          "total_seconds": 0.272,
+          "cpu_seconds": 0.641,
+          "peak_MiB": 57.5
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.9890204996493628,
+          "original": 0.21873777615915121,
+          "any_path": 0.4630979681538713,
+          "joint_unnormalized": 0.45801338385014645,
+          "state_error_bound": 0.8879200699310733,
+          "measurement_seconds": 0.038,
+          "total_seconds": 0.438,
+          "cpu_seconds": 0.812,
+          "peak_MiB": 57.5
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.9766052160159316,
+          "original": 0.06326127519294054,
+          "any_path": 0.2572893542066531,
+          "joint_unnormalized": 0.251270125343588,
+          "state_error_bound": 1.5603122964736929,
+          "measurement_seconds": 0.046,
+          "total_seconds": 0.604,
+          "cpu_seconds": 0.984,
+          "peak_MiB": 57.5
+        }
+      ]
+    },
+    "cap32": {
+      "settings": {
+        "cap": 32,
+        "steps": 4,
+        "order": "column",
+        "no_matter": false,
+        "frontier_vertices_with_terminals": 8,
+        "max_raw_partitions": 264,
+        "max_bdd_states": 152,
+        "bdd_setup_seconds": 0.039
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 1.0000000000000115,
+          "original": 0.8434321181121982,
+          "any_path": 0.9138030878792331,
+          "joint_unnormalized": 0.9138030878792437,
+          "state_error_bound": 0.0,
+          "measurement_seconds": 0.086,
+          "total_seconds": 0.147,
+          "cpu_seconds": 0.5,
+          "peak_MiB": 60.5
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.9997929012839776,
+          "original": 0.5063554604722424,
+          "any_path": 0.7008592452074808,
+          "joint_unnormalized": 0.7007140981576858,
+          "state_error_bound": 0.0890981193066795,
+          "measurement_seconds": 0.171,
+          "total_seconds": 0.762,
+          "cpu_seconds": 1.078,
+          "peak_MiB": 65.4
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.9980376923899297,
+          "original": 0.21732208707380718,
+          "any_path": 0.4626073351235663,
+          "joint_unnormalized": 0.46169955722937894,
+          "state_error_bound": 0.33538334898297745,
+          "measurement_seconds": 0.163,
+          "total_seconds": 1.401,
+          "cpu_seconds": 1.672,
+          "peak_MiB": 66.4
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.9942663358713202,
+          "original": 0.06218295393694911,
+          "any_path": 0.25665965762307824,
+          "joint_unnormalized": 0.25518805735088557,
+          "state_error_bound": 0.6902082821057479,
+          "measurement_seconds": 0.164,
+          "total_seconds": 2.035,
+          "cpu_seconds": 2.312,
+          "peak_MiB": 66.4
+        }
+      ]
+    },
+    "cap64": {
+      "settings": {
+        "cap": 64,
+        "steps": 8,
+        "order": "column",
+        "no_matter": false,
+        "frontier_vertices_with_terminals": 8,
+        "max_raw_partitions": 264,
+        "max_bdd_states": 152,
+        "bdd_setup_seconds": 0.044
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 1.0000000000000115,
+          "original": 0.8434321181121982,
+          "any_path": 0.9138030878792331,
+          "joint_unnormalized": 0.9138030878792437,
+          "state_error_bound": 0.0,
+          "measurement_seconds": 0.093,
+          "total_seconds": 0.164,
+          "cpu_seconds": 0.531,
+          "peak_MiB": 60.6
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.9999849724305593,
+          "original": 0.5062710636684324,
+          "any_path": 0.7008189893504058,
+          "joint_unnormalized": 0.7008084577443779,
+          "state_error_bound": 0.02104452338149022,
+          "measurement_seconds": 0.816,
+          "total_seconds": 2.994,
+          "cpu_seconds": 3.281,
+          "peak_MiB": 105.9
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.9997699094386671,
+          "original": 0.2169972344123547,
+          "any_path": 0.4625405352886354,
+          "joint_unnormalized": 0.46243410907723165,
+          "state_error_bound": 0.10405101696150688,
+          "measurement_seconds": 0.827,
+          "total_seconds": 6.189,
+          "cpu_seconds": 6.438,
+          "peak_MiB": 106.3
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.9991332930362731,
+          "original": 0.06191551445366979,
+          "any_path": 0.25650536188093837,
+          "joint_unnormalized": 0.25628304689756287,
+          "state_error_bound": 0.24807108960437876,
+          "measurement_seconds": 0.808,
+          "total_seconds": 9.269,
+          "cpu_seconds": 9.5,
+          "peak_MiB": 106.3
+        },
+        {
+          "step": 5,
+          "norm_sq": 0.99796202443287,
+          "original": 0.009034901859448557,
+          "any_path": 0.11472156086243666,
+          "joint_unnormalized": 0.114487761124376,
+          "state_error_bound": 0.43921860483434044,
+          "measurement_seconds": 0.846,
+          "total_seconds": 12.355,
+          "cpu_seconds": 12.531,
+          "peak_MiB": 106.6
+        },
+        {
+          "step": 6,
+          "norm_sq": 0.9959564986078125,
+          "original": 0.00042776867125976406,
+          "any_path": 0.04184548614116644,
+          "joint_unnormalized": 0.04167628385969788,
+          "state_error_bound": 0.703415118784523,
+          "measurement_seconds": 0.762,
+          "total_seconds": 15.395,
+          "cpu_seconds": 15.562,
+          "peak_MiB": 106.6
+        },
+        {
+          "step": 7,
+          "norm_sq": 0.9928393746131525,
+          "original": 1.0190302200495336e-05,
+          "any_path": 0.013641860971977348,
+          "joint_unnormalized": 0.013544176715977563,
+          "state_error_bound": 1.0435204685995667,
+          "measurement_seconds": 0.645,
+          "total_seconds": 18.249,
+          "cpu_seconds": 18.391,
+          "peak_MiB": 108.7
+        },
+        {
+          "step": 8,
+          "norm_sq": 0.9883370223339127,
+          "original": 9.147057867418733e-06,
+          "any_path": 0.004131791701266559,
+          "joint_unnormalized": 0.004083602706933762,
+          "state_error_bound": 1.4429077397101282,
+          "measurement_seconds": 0.666,
+          "total_seconds": 21.238,
+          "cpu_seconds": 21.328,
+          "peak_MiB": 108.7
+        }
+      ]
+    },
+    "cap128": {
+      "settings": {
+        "cap": 128,
+        "steps": 8,
+        "order": "column",
+        "no_matter": false,
+        "frontier_vertices_with_terminals": 8,
+        "max_raw_partitions": 264,
+        "max_bdd_states": 152,
+        "bdd_setup_seconds": 0.038
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 1.0000000000000115,
+          "original": 0.8434321181121982,
+          "any_path": 0.9138030878792331,
+          "joint_unnormalized": 0.9138030878792437,
+          "state_error_bound": 0.0,
+          "measurement_seconds": 0.096,
+          "total_seconds": 0.154,
+          "cpu_seconds": 0.531,
+          "peak_MiB": 60.5
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.9999994092552136,
+          "original": 0.5062675569296312,
+          "any_path": 0.700815389060471,
+          "joint_unnormalized": 0.7008149750574337,
+          "state_error_bound": 0.0036496678973011874,
+          "measurement_seconds": 4.092,
+          "total_seconds": 14.078,
+          "cpu_seconds": 14.266,
+          "peak_MiB": 244.5
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.99997857224963,
+          "original": 0.2169632049690734,
+          "any_path": 0.46251993507889855,
+          "joint_unnormalized": 0.4625100243171886,
+          "state_error_bound": 0.028425530312292956,
+          "measurement_seconds": 3.416,
+          "total_seconds": 30.806,
+          "cpu_seconds": 30.828,
+          "peak_MiB": 244.7
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.9998842079452541,
+          "original": 0.06188299373134551,
+          "any_path": 0.256450602923266,
+          "joint_unnormalized": 0.2564209079810127,
+          "state_error_bound": 0.08249377545489862,
+          "measurement_seconds": 3.056,
+          "total_seconds": 46.786,
+          "cpu_seconds": 46.688,
+          "peak_MiB": 244.7
+        },
+        {
+          "step": 5,
+          "norm_sq": 0.9996681008979807,
+          "original": 0.009010182851471763,
+          "any_path": 0.11464050570319002,
+          "joint_unnormalized": 0.1146024566222921,
+          "state_error_bound": 0.16364682955679033,
+          "measurement_seconds": 3.021,
+          "total_seconds": 62.398,
+          "cpu_seconds": 62.203,
+          "peak_MiB": 244.7
+        },
+        {
+          "step": 6,
+          "norm_sq": 0.99924569566636,
+          "original": 0.00042747393699352844,
+          "any_path": 0.041782580294502054,
+          "joint_unnormalized": 0.04175106351311525,
+          "state_error_bound": 0.28266336320323177,
+          "measurement_seconds": 3.21,
+          "total_seconds": 78.276,
+          "cpu_seconds": 77.984,
+          "peak_MiB": 244.7
+        },
+        {
+          "step": 7,
+          "norm_sq": 0.9985188320492452,
+          "original": 1.1019499534556944e-05,
+          "any_path": 0.013635852694451058,
+          "joint_unnormalized": 0.013615655706458823,
+          "state_error_bound": 0.44257851056893593,
+          "measurement_seconds": 3.137,
+          "total_seconds": 94.287,
+          "cpu_seconds": 93.859,
+          "peak_MiB": 244.7
+        },
+        {
+          "step": 8,
+          "norm_sq": 0.9973517861910519,
+          "original": 9.506079421862823e-06,
+          "any_path": 0.004159002333973641,
+          "joint_unnormalized": 0.0041479884065613645,
+          "state_error_bound": 0.6416735061433912,
+          "measurement_seconds": 3.108,
+          "total_seconds": 110.342,
+          "cpu_seconds": 109.781,
+          "peak_MiB": 244.7
+        }
+      ]
+    },
+    "column96-both": {
+      "settings": {
+        "cap": 96,
+        "steps": 8,
+        "order": "column",
+        "no_matter": false,
+        "frontier_vertices_with_terminals": 8,
+        "max_raw_partitions": 264,
+        "max_bdd_states": 152,
+        "geometric_shortest_paths": 126,
+        "shortest_bdd_states": 39,
+        "bdd_setup_seconds": 0.128
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 1.0000000000000115,
+          "original": 0.8434321181121982,
+          "any_shortest": 0.9121964521654707,
+          "any_path": 0.9138030878792331,
+          "connected_without_original": 0.0703709697670349,
+          "detour_only": 0.0016066357137623868,
+          "joint_unnormalized": 0.9138030878792437,
+          "state_error_bound": 0.0,
+          "measurement_seconds": 0.123,
+          "total_seconds": 0.271,
+          "cpu_seconds": 0.562,
+          "peak_MiB": 60.8
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.9999970638503083,
+          "original": 0.5062676042963166,
+          "any_shortest": 0.6956214186384219,
+          "any_path": 0.7008157784399635,
+          "connected_without_original": 0.19454817414364683,
+          "detour_only": 0.005194359801541616,
+          "joint_unnormalized": 0.7008137207399316,
+          "state_error_bound": 0.008991191047096133,
+          "measurement_seconds": 2.394,
+          "total_seconds": 7.211,
+          "cpu_seconds": 7.406,
+          "peak_MiB": 166.4
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.9999336863872463,
+          "original": 0.21696602818064353,
+          "any_shortest": 0.4542680461390589,
+          "any_path": 0.46252073564390156,
+          "connected_without_original": 0.24555470746325803,
+          "detour_only": 0.008252689504842634,
+          "joint_unnormalized": 0.46249006422294753,
+          "state_error_bound": 0.05318200244910281,
+          "measurement_seconds": 2.246,
+          "total_seconds": 15.215,
+          "cpu_seconds": 15.312,
+          "peak_MiB": 166.4
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.9997098309627309,
+          "original": 0.06189286853901088,
+          "any_shortest": 0.24957901386903442,
+          "any_path": 0.2564668947956233,
+          "connected_without_original": 0.1945740262566124,
+          "detour_only": 0.006887880926588876,
+          "joint_unnormalized": 0.25639247604366905,
+          "state_error_bound": 0.1377809743745188,
+          "measurement_seconds": 2.095,
+          "total_seconds": 23.001,
+          "cpu_seconds": 22.984,
+          "peak_MiB": 166.4
+        },
+        {
+          "step": 5,
+          "norm_sq": 0.9992560211735552,
+          "original": 0.009017272369516681,
+          "any_shortest": 0.11102505193668047,
+          "any_path": 0.11465427246526524,
+          "connected_without_original": 0.10563700009574857,
+          "detour_only": 0.0036292205285847787,
+          "joint_unnormalized": 0.11456897211418965,
+          "state_error_bound": 0.2570400098526901,
+          "measurement_seconds": 2.192,
+          "total_seconds": 30.662,
+          "cpu_seconds": 30.516,
+          "peak_MiB": 166.4
+        },
+        {
+          "step": 6,
+          "norm_sq": 0.9984162446947178,
+          "original": 0.0004272681638931507,
+          "any_shortest": 0.04084812724068226,
+          "any_path": 0.04179537630805001,
+          "connected_without_original": 0.04136810814415687,
+          "detour_only": 0.000947249067367754,
+          "joint_unnormalized": 0.04172918265908587,
+          "state_error_bound": 0.4268049411371322,
+          "measurement_seconds": 2.249,
+          "total_seconds": 38.571,
+          "cpu_seconds": 38.359,
+          "peak_MiB": 166.4
+        },
+        {
+          "step": 7,
+          "norm_sq": 0.9970905074048255,
+          "original": 1.0859132105593565e-05,
+          "any_shortest": 0.013211752352954409,
+          "any_path": 0.013628962054220567,
+          "connected_without_original": 0.013618102922114975,
+          "detour_only": 0.00041720970126615846,
+          "joint_unnormalized": 0.013589308690043898,
+          "state_error_bound": 0.6451729390077577,
+          "measurement_seconds": 2.07,
+          "total_seconds": 46.525,
+          "cpu_seconds": 46.203,
+          "peak_MiB": 166.8
+        },
+        {
+          "step": 8,
+          "norm_sq": 0.9950284308606017,
+          "original": 9.510278128420994e-06,
+          "any_shortest": 0.003876180223559465,
+          "any_path": 0.004146745326436286,
+          "connected_without_original": 0.004137235048307865,
+          "detour_only": 0.00027056510287682106,
+          "joint_unnormalized": 0.004126129495342431,
+          "state_error_bound": 0.9121517817768299,
+          "measurement_seconds": 2.075,
+          "total_seconds": 54.215,
+          "cpu_seconds": 53.75,
+          "peak_MiB": 166.8
+        }
+      ]
+    },
+    "opt192": {
+      "settings": {
+        "cap": 192,
+        "steps": 8,
+        "order": "order-none",
+        "no_matter": false,
+        "frontier_vertices_with_terminals": 7,
+        "max_raw_partitions": 132,
+        "max_bdd_states": 90,
+        "geometric_shortest_paths": 126,
+        "shortest_bdd_states": 35,
+        "bdd_setup_seconds": 0.058
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 1.000000000000018,
+          "original": 0.843432118112205,
+          "any_shortest": 0.9121964521654775,
+          "any_path": 0.9138030878792385,
+          "connected_without_original": 0.07037096976703346,
+          "detour_only": 0.0016066357137609333,
+          "joint_unnormalized": 0.9138030878792549,
+          "state_error_bound": 0.0,
+          "measurement_seconds": 0.027,
+          "total_seconds": 0.097,
+          "cpu_seconds": 0.359,
+          "peak_MiB": 55.5
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.9999999820460841,
+          "original": 0.5062672513443055,
+          "any_shortest": 0.6956199934245964,
+          "any_path": 0.7008152308509783,
+          "connected_without_original": 0.19454797950667277,
+          "detour_only": 0.005195237426381972,
+          "joint_unnormalized": 0.7008152182686006,
+          "state_error_bound": 0.00047455809531540247,
+          "measurement_seconds": 8.103,
+          "total_seconds": 21.514,
+          "cpu_seconds": 21.453,
+          "peak_MiB": 433.6
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.99999815788654,
+          "original": 0.2169600438042162,
+          "any_shortest": 0.4542540926044803,
+          "any_path": 0.46251683491889023,
+          "connected_without_original": 0.245556791114674,
+          "detour_only": 0.0082627423144099,
+          "joint_unnormalized": 0.46251598291040313,
+          "state_error_bound": 0.00666897821349603,
+          "measurement_seconds": 8.839,
+          "total_seconds": 57.488,
+          "cpu_seconds": 56.891,
+          "peak_MiB": 438.0
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.9999857941245671,
+          "original": 0.061877356595904785,
+          "any_shortest": 0.24954523144228738,
+          "any_path": 0.25644464023772107,
+          "connected_without_original": 0.19456728364181625,
+          "detour_only": 0.006899408795433665,
+          "joint_unnormalized": 0.2564409972171064,
+          "state_error_bound": 0.02389797315504627,
+          "measurement_seconds": 8.384,
+          "total_seconds": 93.653,
+          "cpu_seconds": 92.469,
+          "peak_MiB": 438.0
+        },
+        {
+          "step": 5,
+          "norm_sq": 0.9999496332351847,
+          "original": 0.009006871383307453,
+          "any_shortest": 0.11100198074433423,
+          "any_path": 0.11463987224861501,
+          "connected_without_original": 0.10563300086530755,
+          "detour_only": 0.0036378915042807737,
+          "joint_unnormalized": 0.11463409820913101,
+          "state_error_bound": 0.05360905668613926,
+          "measurement_seconds": 8.945,
+          "total_seconds": 130.158,
+          "cpu_seconds": 128.594,
+          "peak_MiB": 438.0
+        },
+        {
+          "step": 6,
+          "norm_sq": 0.9998647383357435,
+          "original": 0.00042778116978051096,
+          "any_shortest": 0.04084142235547087,
+          "any_path": 0.04179239389280533,
+          "connected_without_original": 0.041364612723024816,
+          "detour_only": 0.0009509715373344609,
+          "joint_unnormalized": 0.041786740984054126,
+          "state_error_bound": 0.10141480510974488,
+          "measurement_seconds": 7.808,
+          "total_seconds": 164.777,
+          "cpu_seconds": 162.766,
+          "peak_MiB": 438.0
+        },
+        {
+          "step": 7,
+          "norm_sq": 0.9997094726136717,
+          "original": 1.1190155458505587e-05,
+          "any_shortest": 0.01322980909824289,
+          "any_path": 0.013649340835710826,
+          "connected_without_original": 0.013638150680252321,
+          "detour_only": 0.0004195317374679365,
+          "joint_unnormalized": 0.013645375328392724,
+          "state_error_bound": 0.168356647475578,
+          "measurement_seconds": 7.686,
+          "total_seconds": 197.528,
+          "cpu_seconds": 195.172,
+          "peak_MiB": 438.0
+        },
+        {
+          "step": 8,
+          "norm_sq": 0.9994327839448482,
+          "original": 9.597547171111792e-06,
+          "any_shortest": 0.00389729285793788,
+          "any_path": 0.004170680158957966,
+          "connected_without_original": 0.004161082611786855,
+          "detour_only": 0.0002733873010200864,
+          "joint_unnormalized": 0.0041683144822109025,
+          "state_error_bound": 0.2568679421873027,
+          "measurement_seconds": 8.059,
+          "total_seconds": 230.991,
+          "cpu_seconds": 228.219,
+          "peak_MiB": 438.0
+        }
+      ]
+    },
+    "no-matter-64": {
+      "settings": {
+        "cap": 64,
+        "steps": 8,
+        "order": "order-none",
+        "no_matter": true,
+        "frontier_vertices_with_terminals": 7,
+        "max_raw_partitions": 132,
+        "max_bdd_states": 90,
+        "geometric_shortest_paths": 126,
+        "shortest_bdd_states": 35,
+        "bdd_setup_seconds": 0.063
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 1.0000000000000009,
+          "original": 0.9229929432374132,
+          "any_shortest": 0.9981696536142638,
+          "any_path": 0.9999999999999954,
+          "connected_without_original": 0.07700705676258228,
+          "detour_only": 0.00183034638573165,
+          "joint_unnormalized": 0.9999999999999963,
+          "state_error_bound": 0.0,
+          "measurement_seconds": 0.03,
+          "total_seconds": 0.106,
+          "cpu_seconds": 0.438,
+          "peak_MiB": 55.2
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.9999999991274079,
+          "original": 0.7254264079887823,
+          "any_shortest": 0.991585318552713,
+          "any_path": 1.0000000000000042,
+          "connected_without_original": 0.2745735920112217,
+          "detour_only": 0.008414681447291086,
+          "joint_unnormalized": 0.999999999127412,
+          "state_error_bound": 8.853549539574494e-05,
+          "measurement_seconds": 0.536,
+          "total_seconds": 1.034,
+          "cpu_seconds": 1.359,
+          "peak_MiB": 96.2
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.9999999657992031,
+          "original": 0.4781156197975789,
+          "any_shortest": 0.9807820483748827,
+          "any_path": 1.0000000000000033,
+          "connected_without_original": 0.5218843802024244,
+          "detour_only": 0.019217951625120543,
+          "joint_unnormalized": 0.9999999657992064,
+          "state_error_bound": 0.0006861631330907307,
+          "measurement_seconds": 0.533,
+          "total_seconds": 2.958,
+          "cpu_seconds": 3.281,
+          "peak_MiB": 96.2
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.999999857951587,
+          "original": 0.25757882777167296,
+          "any_shortest": 0.9777725849325889,
+          "any_path": 1.0000000000000016,
+          "connected_without_original": 0.7424211722283286,
+          "detour_only": 0.022227415067412663,
+          "joint_unnormalized": 0.9999998579515885,
+          "state_error_bound": 0.0017913796978930791,
+          "measurement_seconds": 0.528,
+          "total_seconds": 4.92,
+          "cpu_seconds": 5.25,
+          "peak_MiB": 100.3
+        },
+        {
+          "step": 5,
+          "norm_sq": 0.9999994809545141,
+          "original": 0.10702560848376957,
+          "any_shortest": 0.9740330663130545,
+          "any_path": 1.0000000000000033,
+          "connected_without_original": 0.8929743915162336,
+          "detour_only": 0.025966933686948704,
+          "joint_unnormalized": 0.9999994809545173,
+          "state_error_bound": 0.0038660722694714017,
+          "measurement_seconds": 0.561,
+          "total_seconds": 6.877,
+          "cpu_seconds": 7.188,
+          "peak_MiB": 103.7
+        },
+        {
+          "step": 6,
+          "norm_sq": 0.9999980725529906,
+          "original": 0.03133352174432883,
+          "any_shortest": 0.9627303283706149,
+          "any_path": 1.0000000000000018,
+          "connected_without_original": 0.9686664782556729,
+          "detour_only": 0.037269671629386866,
+          "joint_unnormalized": 0.9999980725529923,
+          "state_error_bound": 0.007912161142641351,
+          "measurement_seconds": 0.574,
+          "total_seconds": 8.833,
+          "cpu_seconds": 9.141,
+          "peak_MiB": 103.7
+        },
+        {
+          "step": 7,
+          "norm_sq": 0.9999941397431755,
+          "original": 0.005186384110950472,
+          "any_shortest": 0.9547902857952504,
+          "any_path": 1.000000000000003,
+          "connected_without_original": 0.9948136158890525,
+          "detour_only": 0.04520971420475264,
+          "joint_unnormalized": 0.9999941397431785,
+          "state_error_bound": 0.014664693561461054,
+          "measurement_seconds": 0.566,
+          "total_seconds": 10.753,
+          "cpu_seconds": 11.062,
+          "peak_MiB": 103.7
+        },
+        {
+          "step": 8,
+          "norm_sq": 0.9999873756537788,
+          "original": 0.00034427446851967037,
+          "any_shortest": 0.9597023781535567,
+          "any_path": 1.00000000000001,
+          "connected_without_original": 0.9996557255314904,
+          "detour_only": 0.04029762184645321,
+          "joint_unnormalized": 0.9999873756537888,
+          "state_error_bound": 0.023520855306127967,
+          "measurement_seconds": 0.537,
+          "total_seconds": 12.662,
+          "cpu_seconds": 12.969,
+          "peak_MiB": 103.7
+        }
+      ]
+    },
+    "opt256-bounds": {
+      "settings": {
+        "cap": 256,
+        "steps": 8,
+        "order": "order-none",
+        "no_matter": false,
+        "frontier_vertices_with_terminals": 7,
+        "max_raw_partitions": 132,
+        "max_bdd_states": 90,
+        "geometric_shortest_paths": 126,
+        "shortest_bdd_states": 35,
+        "bdd_setup_seconds": 0.067
+      },
+      "results": [
+        {
+          "step": 1,
+          "norm_sq": 1.000000000000018,
+          "original": 0.843432118112205,
+          "any_shortest": 0.9121964521654775,
+          "any_path": 0.9138030878792385,
+          "connected_without_original": 0.07037096976703346,
+          "detour_only": 0.0016066357137609333,
+          "joint_unnormalized": 0.9138030878792549,
+          "state_error_bound": 0.0,
+          "measurement_seconds": 0.024,
+          "total_seconds": 0.118,
+          "cpu_seconds": 0.453,
+          "peak_MiB": 55.4,
+          "layer_residual_error_bound": 2e-09,
+          "original_interval": [
+            0.8434321144386776,
+            0.8434321217857627
+          ],
+          "any_shortest_interval": [
+            0.9121964483451347,
+            0.9121964559858531
+          ],
+          "any_path_interval": [
+            0.9138030840555329,
+            0.9138030917029769
+          ],
+          "connected_without_original_interval": [
+            0.07037096870593362,
+            0.0703709708281358
+          ],
+          "detour_only_interval": [
+            0.0016066355534295235,
+            0.0016066358740924082
+          ]
+        },
+        {
+          "step": 2,
+          "norm_sq": 0.999999996876911,
+          "original": 0.5062672684290453,
+          "any_shortest": 0.6956199938540185,
+          "any_path": 0.7008152351209564,
+          "connected_without_original": 0.19454796669191118,
+          "detour_only": 0.005195241266938002,
+          "joint_unnormalized": 0.7008152329322481,
+          "state_error_bound": 0.00018849308714723192,
+          "measurement_seconds": 15.642,
+          "total_seconds": 45.704,
+          "cpu_seconds": 45.438,
+          "peak_MiB": 453.2,
+          "layer_residual_error_bound": 5.762627488972987e-05,
+          "original_interval": [
+            0.5061852651434886,
+            0.5063492751939417
+          ],
+          "any_shortest_interval": [
+            0.6955238699543231,
+            0.6957161200503226
+          ],
+          "any_path_interval": [
+            0.700718752917568,
+            0.7009117195885034
+          ],
+          "connected_without_original_interval": [
+            0.19449713428082802,
+            0.1945988045293882
+          ],
+          "detour_only_interval": [
+            0.005186937395685573,
+            0.005203551747315145
+          ]
+        },
+        {
+          "step": 3,
+          "norm_sq": 0.999999471314795,
+          "original": 0.21695990523675726,
+          "any_shortest": 0.4542535234830018,
+          "any_path": 0.4625165835276314,
+          "connected_without_original": 0.24555667829087413,
+          "detour_only": 0.008263060044629589,
+          "joint_unnormalized": 0.46251633900195666,
+          "state_error_bound": 0.0034357137106905996,
+          "measurement_seconds": 13.729,
+          "total_seconds": 122.263,
+          "cpu_seconds": 120.812,
+          "peak_MiB": 461.8,
+          "layer_residual_error_bound": 0.0009774025337576894,
+          "original_interval": [
+            0.21605021831620466,
+            0.217871273381752
+          ],
+          "any_shortest_interval": [
+            0.45293673296913745,
+            0.45557174431405784
+          ],
+          "any_path_interval": [
+            0.46118785966163584,
+            0.4638467289737034
+          ],
+          "connected_without_original_interval": [
+            0.24458882627525863,
+            0.24652618129355006
+          ],
+          "detour_only_interval": [
+            0.008086316569534745,
+            0.008441705414035234
+          ]
+        },
+        {
+          "step": 4,
+          "norm_sq": 0.999995015310917,
+          "original": 0.061876727852062295,
+          "any_shortest": 0.2495441981901677,
+          "any_path": 0.25644357568924075,
+          "connected_without_original": 0.19456684783717845,
+          "detour_only": 0.006899377499073037,
+          "joint_unnormalized": 0.2564422973977486,
+          "state_error_bound": 0.013662293316051524,
+          "measurement_seconds": 14.512,
+          "total_seconds": 197.363,
+          "cpu_seconds": 194.656,
+          "peak_MiB": 461.8,
+          "layer_residual_error_bound": 0.0037502618718869354,
+          "original_interval": [
+            0.0600247307558564,
+            0.06375623700398404
+          ],
+          "any_shortest_interval": [
+            0.24581018653257253,
+            0.2533038509754974
+          ],
+          "any_path_interval": [
+            0.2526580867336149,
+            0.26025463699009765
+          ],
+          "connected_without_original_interval": [
+            0.19127148975182817,
+            0.19788839514025947
+          ],
+          "detour_only_interval": [
+            0.00629039693475869,
+            0.007536418209099442
+          ]
+        },
+        {
+          "step": 5,
+          "norm_sq": 0.9999794618625459,
+          "original": 0.00900655560663962,
+          "any_shortest": 0.11100491169141323,
+          "any_path": 0.11464251388440956,
+          "connected_without_original": 0.10563595827776993,
+          "detour_only": 0.003637602192996327,
+          "joint_unnormalized": 0.11464015934070132,
+          "state_error_bound": 0.032904596784929095,
+          "measurement_seconds": 16.137,
+          "total_seconds": 282.124,
+          "cpu_seconds": 278.078,
+          "peak_MiB": 461.8,
+          "layer_residual_error_bound": 0.008928745527350845,
+          "original_interval": [
+            0.007391383294645801,
+            0.01078080295626374
+          ],
+          "any_shortest_interval": [
+            0.10513276379627176,
+            0.11703194491167028
+          ],
+          "any_path_interval": [
+            0.10867359381123036,
+            0.12076616986355664
+          ],
+          "connected_without_original_interval": [
+            0.0999095851680371,
+            0.11151743724922476
+          ],
+          "detour_only_interval": [
+            0.0026402304394100642,
+            0.004794269520819279
+          ]
+        },
+        {
+          "step": 6,
+          "norm_sq": 0.9999396516302574,
+          "original": 0.0004277333336736615,
+          "any_shortest": 0.04084453150342402,
+          "any_path": 0.041795819630079924,
+          "connected_without_original": 0.04136808629640626,
+          "detour_only": 0.0009512881266558993,
+          "joint_unnormalized": 0.041793297320503194,
+          "state_error_bound": 0.06515541823722346,
+          "measurement_seconds": 17.474,
+          "total_seconds": 369.975,
+          "cpu_seconds": 364.641,
+          "peak_MiB": 461.8,
+          "layer_residual_error_bound": 0.01717623252344158,
+          "original_interval": [
+            1.2284032214349418e-05,
+            0.0014331769365128948
+          ],
+          "any_shortest_interval": [
+            0.0341946555456085,
+            0.04807952358685995
+          ],
+          "any_path_interval": [
+            0.03506550533910758,
+            0.04911113522929746
+          ],
+          "connected_without_original_interval": [
+            0.034673825548252706,
+            0.04864739997882378
+          ],
+          "detour_only_interval": [
+            0.00018675397788881285,
+            0.0023057533854464523
+          ]
+        },
+        {
+          "step": 7,
+          "norm_sq": 0.9998625849731457,
+          "original": 1.1237244775606316e-05,
+          "any_shortest": 0.01323249832258436,
+          "any_path": 0.013652350582241218,
+          "connected_without_original": 0.013641113337465613,
+          "detour_only": 0.00041985225965685734,
+          "joint_unnormalized": 0.013650474544119336,
+          "state_error_bound": 0.1116191612850847,
+          "measurement_seconds": 15.75,
+          "total_seconds": 454.4,
+          "cpu_seconds": 447.609,
+          "peak_MiB": 461.8,
+          "layer_residual_error_bound": 0.028937329978422133,
+          "original_interval": [
+            0,
+            0.0010425988712144938
+          ],
+          "any_shortest_interval": [
+            0.007411034056088259,
+            0.02072506403341594
+          ],
+          "any_path_interval": [
+            0.0077260435177349505,
+            0.021249643703063904
+          ],
+          "connected_without_original_interval": [
+            0.007717591207588201,
+            0.021235624611992025
+          ],
+          "detour_only_interval": [
+            0,
+            0.0024429511060821223
+          ]
+        },
+        {
+          "step": 8,
+          "norm_sq": 0.99971706601089,
+          "original": 9.619222287748029e-06,
+          "any_shortest": 0.003900214091268277,
+          "any_path": 0.004173767692911678,
+          "connected_without_original": 0.004164148470623929,
+          "detour_only": 0.0002735536016434001,
+          "joint_unnormalized": 0.004172586792168704,
+          "state_error_bound": 0.1747504736455079,
+          "measurement_seconds": 16.024,
+          "total_seconds": 537.658,
+          "cpu_seconds": 529.547,
+          "peak_MiB": 461.8,
+          "layer_residual_error_bound": 0.04508230774692147,
+          "original_interval": [
+            0,
+            0.0023216358018692393
+          ],
+          "any_shortest_interval": [
+            0.0003013887253655729,
+            0.011561661394484803
+          ],
+          "any_path_interval": [
+            0.0003807671405048269,
+            0.01202923538740885
+          ],
+          "connected_without_original_interval": [
+            0.0003778660255164938,
+            0.012012903501031557
+          ],
+          "detour_only_interval": [
+            0,
+            0.0037969533770682816
+          ]
+        }
+      ]
+    }
+  },
+  "controls": {
+    "h_M_0_any_path_max_abs_error": 9.992007221626409e-15,
+    "h_M_0_any_shortest_max_abs_error": 7.173562393658628e-06,
+    "h_M_0_original_max_abs_error": 1.3264684140576574e-06
+  },
+  "sample_checks": [
+    {
+      "cap": 192,
+      "basis": "vertical-2",
+      "seed": 26113004,
+      "step": 2,
+      "shots": 24000,
+      "order": "order-vertical-2",
+      "events": {
+        "any_connection": {
+          "count": 16960,
+          "fraction": 0.7066666666666667,
+          "interval": [
+            0.6986959541312414,
+            0.7145482323530961
+          ],
+          "cap192_transfer": 0.7008152308509783,
+          "inside_sampling_interval": true
+        },
+        "any_shortest": {
+          "count": 16840,
+          "fraction": 0.7016666666666667,
+          "interval": [
+            0.6936582014892587,
+            0.709588143324337
+          ],
+          "cap192_transfer": 0.6956199934245964,
+          "inside_sampling_interval": true
+        },
+        "original_absent_connected": {
+          "count": 4714,
+          "fraction": 0.19641666666666666,
+          "interval": [
+            0.18956304128907484,
+            0.2034013141106062
+          ],
+          "cap192_transfer": 0.19454797950667277,
+          "inside_sampling_interval": true
+        }
+      }
+    },
+    {
+      "cap": 192,
+      "basis": "vertical-2",
+      "seed": 26113004,
+      "step": 4,
+      "shots": 24000,
+      "order": "order-vertical-2",
+      "events": {
+        "any_connection": {
+          "count": 6094,
+          "fraction": 0.2539166666666667,
+          "interval": [
+            0.2463915235130805,
+            0.2615479770898358
+          ],
+          "cap192_transfer": 0.25644464023772107,
+          "inside_sampling_interval": true
+        },
+        "any_shortest": {
+          "count": 5915,
+          "fraction": 0.24645833333333333,
+          "interval": [
+            0.23900948933319593,
+            0.25401656649969484
+          ],
+          "cap192_transfer": 0.24954523144228738,
+          "inside_sampling_interval": true
+        },
+        "original_absent_connected": {
+          "count": 4620,
+          "fraction": 0.1925,
+          "interval": [
+            0.1856997168333079,
+            0.19943299985239396
+          ],
+          "cap192_transfer": 0.19456728364181625,
+          "inside_sampling_interval": true
+        }
+      }
+    },
+    {
+      "cap": 192,
+      "basis": "none",
+      "seed": 26113008,
+      "step": 2,
+      "shots": 48000,
+      "order": "order-none",
+      "events": {
+        "any_connection": {
+          "count": 33613,
+          "fraction": 0.7002708333333333,
+          "interval": [
+            0.6946137462836566,
+            0.70588477121867
+          ],
+          "cap192_transfer": 0.7008152308509783,
+          "inside_sampling_interval": true
+        },
+        "any_shortest": {
+          "count": 33364,
+          "fraction": 0.6950833333333334,
+          "interval": [
+            0.6893993915129253,
+            0.7007252441818732
+          ],
+          "cap192_transfer": 0.6956199934245964,
+          "inside_sampling_interval": true
+        },
+        "original_absent_connected": {
+          "count": 9285,
+          "fraction": 0.1934375,
+          "interval": [
+            0.1886103027089028,
+            0.19833077457975162
+          ],
+          "cap192_transfer": 0.19454797950667277,
+          "inside_sampling_interval": true
+        }
+      }
+    },
+    {
+      "cap": 384,
+      "basis": "none",
+      "seed": 26113003,
+      "step": 2,
+      "shots": 24000,
+      "order": "order-none",
+      "events": {
+        "any_connection": {
+          "count": 16855,
+          "fraction": 0.7022916666666666,
+          "interval": [
+            0.6942878582752174,
+            0.7102082167547402
+          ],
+          "cap192_transfer": 0.7008152308509783,
+          "inside_sampling_interval": true
+        },
+        "any_shortest": {
+          "count": 16736,
+          "fraction": 0.6973333333333334,
+          "interval": [
+            0.6892930662106804,
+            0.7052884823788219
+          ],
+          "cap192_transfer": 0.6956199934245964,
+          "inside_sampling_interval": true
+        },
+        "original_absent_connected": {
+          "count": 4709,
+          "fraction": 0.19620833333333335,
+          "interval": [
+            0.18935751835366896,
+            0.20319026051221403
+          ],
+          "cap192_transfer": 0.19454797950667277,
+          "inside_sampling_interval": true
+        }
+      }
+    },
+    {
+      "cap": 384,
+      "basis": "none",
+      "seed": 26113003,
+      "step": 4,
+      "shots": 24000,
+      "order": "order-none",
+      "events": {
+        "any_connection": {
+          "count": 6195,
+          "fraction": 0.258125,
+          "interval": [
+            0.2505581032916621,
+            0.2657962462461327
+          ],
+          "cap192_transfer": 0.25644464023772107,
+          "inside_sampling_interval": true
+        },
+        "any_shortest": {
+          "count": 6019,
+          "fraction": 0.2507916666666667,
+          "interval": [
+            0.24329813099374772,
+            0.25839271950646553
+          ],
+          "cap192_transfer": 0.24954523144228738,
+          "inside_sampling_interval": true
+        },
+        "original_absent_connected": {
+          "count": 4725,
+          "fraction": 0.196875,
+          "interval": [
+            0.19001520231725497,
+            0.2038656214592884
+          ],
+          "cap192_transfer": 0.19456728364181625,
+          "inside_sampling_interval": true
+        }
+      }
+    },
+    {
+      "cap": 96,
+      "basis": "vertical-2",
+      "seed": 26120117,
+      "step": 6,
+      "shots": 24000,
+      "order": "order-vertical-2",
+      "events": {
+        "any_connection": {
+          "count": 1040,
+          "fraction": 0.043333333333333335,
+          "interval": [
+            0.03987544164371592,
+            0.046989092894582245
+          ],
+          "cap192_transfer": 0.04179239389280533,
+          "inside_sampling_interval": true
+        },
+        "any_shortest": {
+          "count": 1017,
+          "fraction": 0.042375,
+          "interval": [
+            0.03895487260043306,
+            0.04599342756002003
+          ],
+          "cap192_transfer": 0.04084142235547087,
+          "inside_sampling_interval": true
+        },
+        "original_absent_connected": {
+          "count": 1028,
+          "fraction": 0.042833333333333334,
+          "interval": [
+            0.03939508486612519,
+            0.046469675133212845
+          ],
+          "cap192_transfer": 0.041364612723024816,
+          "inside_sampling_interval": true
+        }
+      }
+    },
+    {
+      "cap": 96,
+      "basis": "vertical-2",
+      "seed": 26120117,
+      "step": 8,
+      "shots": 24000,
+      "order": "order-vertical-2",
+      "events": {
+        "any_connection": {
+          "count": 92,
+          "fraction": 0.003833333333333333,
+          "interval": [
+            0.0028460028222798478,
+            0.005039482989995603
+          ],
+          "cap192_transfer": 0.004170680158957966,
+          "inside_sampling_interval": true
+        },
+        "any_shortest": {
+          "count": 87,
+          "fraction": 0.003625,
+          "interval": [
+            0.0026671592709069823,
+            0.004801902187788657
+          ],
+          "cap192_transfer": 0.00389729285793788,
+          "inside_sampling_interval": true
+        },
+        "original_absent_connected": {
+          "count": 92,
+          "fraction": 0.003833333333333333,
+          "interval": [
+            0.0028460028222798478,
+            0.005039482989995603
+          ],
+          "cap192_transfer": 0.004161082611786855,
+          "inside_sampling_interval": true
+        }
+      }
+    }
+  ]
+}

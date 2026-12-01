@@ -1,0 +1,15 @@
+{
+  "steps": 2,
+  "cap": 24,
+  "precision_bits": 384,
+  "input_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+  "trial_sha256": "60e84dbe83f433859ebfc353ec365eafc358d638a171ff6d36c382430e3afc96",
+  "method": "ball",
+  "decimal_scale": 1000000000000,
+  "lower_outward": 505881721128,
+  "upper_outward": 507847915962,
+  "center": "[0.50622897073146427157854362450822523394685946540505736213287303458469100974081905 +/- 2.94e-81]",
+  "forward_error_upper": 35660841645,
+  "bilinear_error_upper": 347249604,
+  "seconds": 59.1
+}

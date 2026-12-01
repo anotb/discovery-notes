@@ -1,0 +1,166 @@
+[
+  {
+    "step": 2,
+    "dt": 0.1,
+    "cap": 384,
+    "order": "order-none",
+    "basis": "none",
+    "matter_rotations": true,
+    "seed": 26113003,
+    "samples": 24000,
+    "binomial_intervals": "95% joint coverage within a row by Bonferroni, sampling only",
+    "events": {
+      "original_present": {
+        "count": 12146,
+        "fraction": 0.5060833333333333,
+        "interval": [
+          0.49738028910113447,
+          0.5147837543402307
+        ]
+      },
+      "original_absent_connected": {
+        "count": 4709,
+        "fraction": 0.19620833333333335,
+        "interval": [
+          0.18935751835366896,
+          0.20319026051221403
+        ]
+      },
+      "disconnected": {
+        "count": 7145,
+        "fraction": 0.29770833333333335,
+        "interval": [
+          0.2897917832452598,
+          0.3057121417247826
+        ]
+      },
+      "any_connection": {
+        "count": 16855,
+        "fraction": 0.7022916666666666,
+        "interval": [
+          0.6942878582752174,
+          0.7102082167547402
+        ]
+      },
+      "any_shortest": {
+        "count": 16736,
+        "fraction": 0.6973333333333334,
+        "interval": [
+          0.6892930662106804,
+          0.7052884823788219
+        ]
+      },
+      "original_absent_shortest_present": {
+        "count": 4590,
+        "fraction": 0.19125,
+        "interval": [
+          0.1844669684613697,
+          0.19816628911546388
+        ]
+      },
+      "detour_only": {
+        "count": 119,
+        "fraction": 0.004958333333333334,
+        "interval": [
+          0.003824159800543955,
+          0.006310186188196877
+        ]
+      }
+    },
+    "shortest_path_count_histogram": {
+      "0": 7264,
+      "1": 16636,
+      "2": 100
+    },
+    "mean_number_of_shortest_paths": 0.7015,
+    "mean_standard_error": 0.0030120601742538466,
+    "mps_original_projector": 0.5062672685294104,
+    "norm_sq": 0.9999999997960402,
+    "error_norm_bound": 4.5846427522433946e-05,
+    "event_error_allowance": 4.584642751261269e-05,
+    "max_bond_dimension": 384,
+    "elapsed_seconds": 88.81
+  },
+  {
+    "step": 4,
+    "dt": 0.1,
+    "cap": 384,
+    "order": "order-none",
+    "basis": "none",
+    "matter_rotations": true,
+    "seed": 26113003,
+    "samples": 24000,
+    "binomial_intervals": "95% joint coverage within a row by Bonferroni, sampling only",
+    "events": {
+      "original_present": {
+        "count": 1470,
+        "fraction": 0.06125,
+        "interval": [
+          0.05716004563370129,
+          0.0655298289555193
+        ]
+      },
+      "original_absent_connected": {
+        "count": 4725,
+        "fraction": 0.196875,
+        "interval": [
+          0.19001520231725497,
+          0.2038656214592884
+        ]
+      },
+      "disconnected": {
+        "count": 17805,
+        "fraction": 0.741875,
+        "interval": [
+          0.7342037537538674,
+          0.7494418967083378
+        ]
+      },
+      "any_connection": {
+        "count": 6195,
+        "fraction": 0.258125,
+        "interval": [
+          0.2505581032916621,
+          0.2657962462461327
+        ]
+      },
+      "any_shortest": {
+        "count": 6019,
+        "fraction": 0.2507916666666667,
+        "interval": [
+          0.24329813099374772,
+          0.25839271950646553
+        ]
+      },
+      "original_absent_shortest_present": {
+        "count": 4549,
+        "fraction": 0.18954166666666666,
+        "interval": [
+          0.18278239282889946,
+          0.1964349373436313
+        ]
+      },
+      "detour_only": {
+        "count": 176,
+        "fraction": 0.007333333333333333,
+        "interval": [
+          0.005936866246385501,
+          0.008945596196318949
+        ]
+      }
+    },
+    "shortest_path_count_histogram": {
+      "0": 17981,
+      "1": 5986,
+      "2": 33
+    },
+    "mean_number_of_shortest_paths": 0.25216666666666665,
+    "mean_standard_error": 0.00282353657705848,
+    "mps_original_projector": 0.06187652402990589,
+    "norm_sq": 0.9999989111645761,
+    "error_norm_bound": 0.006025584826877898,
+    "event_error_allowance": 0.006025559095548077,
+    "max_bond_dimension": 384,
+    "elapsed_seconds": 451.47
+  }
+]

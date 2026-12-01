@@ -1,0 +1,20 @@
+{
+  "step": 4,
+  "cap": 128,
+  "order": "column",
+  "state_error": 0.02001147880538403,
+  "quantum_connected": 0.256450602923266,
+  "quantum_range": [
+    0.23917220342755874,
+    0.27411912888764006
+  ],
+  "matched_product_connected": 0.03191911179144295,
+  "matched_product_range": [
+    0.02428504128054497,
+    0.0414961457226293
+  ],
+  "ratio_point": 8.034390323856588,
+  "ratio_lower": 5.763720925462477,
+  "ratio_upper": 11.287571049230214,
+  "note": "Truncation analysis in double precision. Floating-point rounding is not enclosed."
+}

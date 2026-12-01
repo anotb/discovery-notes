@@ -1,0 +1,79 @@
+{
+  "instance_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+  "h_M": 0,
+  "note": "Complete sector, double precision; endpoint connectivity follows from vertex parity.",
+  "steps": [
+    {
+      "step": 1,
+      "norm": 1.0000000000000027,
+      "p_original": 0.9229929432374195,
+      "p_any_shortest": 0.9981696536142706,
+      "p_only_longer": 0.001830346385731965,
+      "mean_shortest_count": 0.9985512491390776,
+      "p_connected": 1.0
+    },
+    {
+      "step": 2,
+      "norm": 1.0000000000000042,
+      "p_original": 0.7254264143807732,
+      "p_any_shortest": 0.9915853191104107,
+      "p_only_longer": 0.008414680889593608,
+      "mean_shortest_count": 0.9915979740062995,
+      "p_connected": 1.0
+    },
+    {
+      "step": 3,
+      "norm": 1.0000000000000067,
+      "p_original": 0.4781156451677606,
+      "p_any_shortest": 0.9807820547090804,
+      "p_only_longer": 0.019217945290926446,
+      "mean_shortest_count": 0.981076511042235,
+      "p_connected": 1.0
+    },
+    {
+      "step": 4,
+      "norm": 1.0000000000000087,
+      "p_original": 0.25757949660846874,
+      "p_any_shortest": 0.9777723215818324,
+      "p_only_longer": 0.022227678418176668,
+      "mean_shortest_count": 0.977773191542565,
+      "p_connected": 1.0
+    },
+    {
+      "step": 5,
+      "norm": 1.000000000000011,
+      "p_original": 0.1070266348973443,
+      "p_any_shortest": 0.9740332016105961,
+      "p_only_longer": 0.025966798389414923,
+      "mean_shortest_count": 0.9742150421245036,
+      "p_connected": 1.0
+    },
+    {
+      "step": 6,
+      "norm": 1.0000000000000133,
+      "p_original": 0.03133295266188717,
+      "p_any_shortest": 0.9627283673546372,
+      "p_only_longer": 0.03727163264537611,
+      "mean_shortest_count": 0.9627332529471531,
+      "p_connected": 1.0
+    },
+    {
+      "step": 7,
+      "norm": 1.0000000000000153,
+      "p_original": 0.005185223705210459,
+      "p_any_shortest": 0.9547901763741964,
+      "p_only_longer": 0.0452098236258189,
+      "mean_shortest_count": 0.9548830646026496,
+      "p_connected": 1.0
+    },
+    {
+      "step": 8,
+      "norm": 1.0000000000000178,
+      "p_original": 0.00034560093693372803,
+      "p_any_shortest": 0.9596952045911631,
+      "p_only_longer": 0.04030479540885449,
+      "mean_shortest_count": 0.9597011169684426,
+      "p_connected": 1.0
+    }
+  ]
+}

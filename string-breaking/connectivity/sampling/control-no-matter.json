@@ -1,0 +1,165 @@
+[
+  {
+    "step": 2,
+    "dt": 0.1,
+    "cap": 96,
+    "order": "order-vertical-2",
+    "basis": "vertical-2",
+    "matter_rotations": false,
+    "seed": 26113007,
+    "samples": 10000,
+    "binomial_intervals": "95% joint coverage within a row by Bonferroni, sampling only",
+    "events": {
+      "original_present": {
+        "count": 7241,
+        "fraction": 0.7241,
+        "interval": [
+          0.711912070340837,
+          0.7360554731113977
+        ]
+      },
+      "original_absent_connected": {
+        "count": 2759,
+        "fraction": 0.2759,
+        "interval": [
+          0.26394452688860226,
+          0.288087929659163
+        ]
+      },
+      "disconnected": {
+        "count": 0,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.0005633202358615956
+        ]
+      },
+      "any_connection": {
+        "count": 10000,
+        "fraction": 1.0,
+        "interval": [
+          0.9994366797641384,
+          1.0
+        ]
+      },
+      "any_shortest": {
+        "count": 9930,
+        "fraction": 0.993,
+        "interval": [
+          0.9904378220539236,
+          0.9950385627057673
+        ]
+      },
+      "original_absent_shortest_present": {
+        "count": 2689,
+        "fraction": 0.2689,
+        "interval": [
+          0.2570443943801958,
+          0.2809953342344454
+        ]
+      },
+      "detour_only": {
+        "count": 70,
+        "fraction": 0.007,
+        "interval": [
+          0.004961437294232696,
+          0.009562177946076346
+        ]
+      }
+    },
+    "shortest_path_count_histogram": {
+      "0": 70,
+      "1": 9929,
+      "2": 1
+    },
+    "mean_number_of_shortest_paths": 0.9931,
+    "mean_standard_error": 0.0008398270839602014,
+    "mps_original_projector": 0.7254264143807805,
+    "norm_sq": 0.9999999999999905,
+    "error_norm_bound": 3.8839765161980355e-15,
+    "event_error_allowance": 0.0,
+    "max_bond_dimension": 16,
+    "elapsed_seconds": 0.17
+  },
+  {
+    "step": 4,
+    "dt": 0.1,
+    "cap": 96,
+    "order": "order-vertical-2",
+    "basis": "vertical-2",
+    "matter_rotations": false,
+    "seed": 26113007,
+    "samples": 10000,
+    "binomial_intervals": "95% joint coverage within a row by Bonferroni, sampling only",
+    "events": {
+      "original_present": {
+        "count": 2573,
+        "fraction": 0.2573,
+        "interval": [
+          0.24561825738524193,
+          0.2692335250143609
+        ]
+      },
+      "original_absent_connected": {
+        "count": 7427,
+        "fraction": 0.7427,
+        "interval": [
+          0.7307664749856391,
+          0.7543817426147581
+        ]
+      },
+      "disconnected": {
+        "count": 0,
+        "fraction": 0.0,
+        "interval": [
+          0.0,
+          0.0005633202358615956
+        ]
+      },
+      "any_connection": {
+        "count": 10000,
+        "fraction": 1.0,
+        "interval": [
+          0.9994366797641384,
+          1.0
+        ]
+      },
+      "any_shortest": {
+        "count": 9772,
+        "fraction": 0.9772,
+        "interval": [
+          0.9728809739140373,
+          0.981018494705806
+        ]
+      },
+      "original_absent_shortest_present": {
+        "count": 7199,
+        "fraction": 0.7199,
+        "interval": [
+          0.7076582890946305,
+          0.7319136170063604
+        ]
+      },
+      "detour_only": {
+        "count": 228,
+        "fraction": 0.0228,
+        "interval": [
+          0.01898150529419391,
+          0.027119026085962703
+        ]
+      }
+    },
+    "shortest_path_count_histogram": {
+      "0": 228,
+      "1": 9772
+    },
+    "mean_number_of_shortest_paths": 0.9772,
+    "mean_standard_error": 0.0014927286504527167,
+    "mps_original_projector": 0.25757949659452584,
+    "norm_sq": 0.999999999999952,
+    "error_norm_bound": 5.703284256860009e-07,
+    "event_error_allowance": 5.703284256859841e-07,
+    "max_bond_dimension": 96,
+    "elapsed_seconds": 2.94
+  }
+]

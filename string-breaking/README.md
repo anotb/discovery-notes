@@ -2,6 +2,10 @@
 
 After four Trotter steps, the estimated probability that **all nine links of the original string are occupied is 0.06188, or about 6.19%**. The other 40 links can have any occupation. This is a classical approximation for QArena's noiseless reconstruction of Fig. 3a of the Quantinuum H2 experiment. The experimentally measured probability and the exact four-step value of the reconstruction are separate quantities. [Original paper](https://arxiv.org/abs/2604.07435v1) · [QArena circuit and gate conventions](https://qarena.ai/b/tnc)
 
+A subsequent roundoff-aware calculation certifies **0.061852631992 ≤ P₄ ≤ 0.062299466583** under the checker's stated arithmetic assumptions. At step six, **0.000402859846 ≤ P₆ ≤ 0.001990812752**. That establishes at least a 31-fold decrease between steps four and six. The eight-step estimate is about 0.0000096. [Certified four-step result](certified/) · [Certified six-step result](certified/late/) · [Five- through eight-step estimates](late/)
+
+The original route can disappear even while the charges remain connected. We also computed the probability of *any* continuous occupied path, including detours. At step four it is 25.64%; the same one-link occupation rates taken independently give 3.19%. At step eight the graph calculation makes a particularly sharp distinction between the first and second resonances. [Graph observable and controls](connectivity/frontier-method.md) · [Matched independent links](connectivity/matched-links/) · [Two-resonance comparison](resonances/)
+
 ## Reproduce
 
 The strongest run gave 0.06187652. A separate calculation using forward and backward truncation errors gives a range of 0.06185 to 0.06230. That range accounts for approximating the state with a finite bond dimension. The contractions use ordinary double precision, so the endpoints do not include a formal floating-point rounding proof. [Error analysis and replay](adjoint/)

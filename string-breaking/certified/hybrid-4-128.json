@@ -1,0 +1,15 @@
+{
+  "steps": 4,
+  "cap": 128,
+  "precision_bits": 192,
+  "input_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+  "trial_sha256": "fb6a99990f96037e9681c784eee5e5db8260d361e2f5fcf608cc38fc4286cedf",
+  "method": "hybrid",
+  "decimal_scale": 1000000000000,
+  "lower_outward": 61852631992,
+  "upper_outward": 62299466583,
+  "center": "[0.06187494 +/- 8.25e-9]",
+  "forward_error_upper": 20055434565,
+  "bilinear_error_upper": 22299760,
+  "seconds": 106.8
+}

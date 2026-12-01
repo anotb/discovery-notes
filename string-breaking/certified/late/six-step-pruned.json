@@ -1,0 +1,29 @@
+{
+  "steps": 6,
+  "cap": 128,
+  "ordering": "order-none",
+  "terms_per_layer": [
+    69,
+    79,
+    69,
+    79,
+    69,
+    79,
+    69,
+    73,
+    55,
+    43,
+    17
+  ],
+  "precision_bits": 192,
+  "input_sha256": "0527cb5090dd5420a6169f0fc7b34394f0aac0c7aac686534ba9847ad7538541",
+  "trial_sha256": "5f4c4b994493702353af0450ab8e33849a0b0beea9bad112e1557963a31e8448",
+  "method": "hybrid",
+  "decimal_scale": 1000000000000,
+  "lower_outward": 402859846,
+  "upper_outward": 1990812752,
+  "center": "[0.00042768 +/- 5.66e-9]",
+  "forward_error_upper": 39221440200,
+  "bilinear_error_upper": 24814499,
+  "seconds": 108.0
+}
