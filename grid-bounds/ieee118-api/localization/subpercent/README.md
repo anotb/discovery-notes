@@ -4,6 +4,8 @@ The global minimum generation cost on PGLib-OPF v23.07's 118-bus Active Power In
 
 This is a frozen copy of the first checkpoint in this search to fall below 1%. It contains nine successive splits and 13 final region witnesses. Its immediate predecessor had a global lower bound of $247,114.746072743/h, which left a relative width above 1%. The tree was frozen at 06:16:31 UTC on December 1, 2026. [Exact tree, regions and endpoint fractions](tree.json)
 
+An independent interval-arithmetic replay reconstructs the network, revisits all three initial reactive-power restrictions and checks every branch of the partition. It gives the slightly tighter endpoints **$247,179.779095/h** and **$249,615.004913/h**. [Independent proof and replay](independent/)
+
 ## Replay
 
 From this directory, run the following command with Python 3.10+ and python-flint. The checker uses the bundled network and verification code in the parent package. It reads the compressed witnesses directly, without rerunning an optimizer.
