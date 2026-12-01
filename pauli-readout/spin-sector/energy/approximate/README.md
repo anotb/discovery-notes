@@ -1,6 +1,8 @@
-# Ten settings put lithium hydride's energy within 1.384 millihartree
+# Ten settings for lithium hydride at 1.6 millihartree
 
 Eleven fixed local Pauli settings are necessary to recover the archived 12-qubit LiH energy exactly on every state with two electrons of each spin. Ten suffice if the readout can introduce a small bias. For the ten settings here, **the smallest achievable worst-case absolute error is exactly 1.38332068977519112 millihartree**, including mixed states anywhere in that sector. This is below the conventional 1.6 millihartree numerical target on this fixed Hamiltonian. The bound applies to the ideal outcome probabilities. Finite sampling adds statistical error. [Exact eleven-setting result](../optimal-lower/) · [Hamiltonian source](https://arxiv.org/abs/1701.08213) · [Numerical accuracy convention](https://pubs.rsc.org/en/content/articlehtml/2025/dd/d5dd00202h)
+
+**Ten is also the minimum number of settings at that tolerance.** For every selection of nine fixed local Pauli settings, some sector state incurs at least 1.61 millihartree of worst-case error. An integer certificate covers all 531,441 candidate product bases. [Nine-setting lower bound and replay](lower/)
 
 The recipe assigns a score to each of the 4,096 possible bit strings in each setting. Sum the ten setting means to estimate the energy, in hartree. For a recipe term `[k, flip, pattern, n]`, use the observed string from setting `k`. When the outcomes on its Z axes equal `pattern`, add `n/common_denominator` times the product of the outcome signs on the qubits selected by `flip`. Bit zero indexes the first character of a setting. [Ten settings and 1,409 rational score terms](scores-10.json.gz)
 

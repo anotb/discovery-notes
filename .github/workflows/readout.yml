@@ -34,6 +34,8 @@ jobs:
       - run: python ../six-orbital/full-rdm/verify.py
       - run: python ../six-orbital/full-rdm/independent/verify.py
       - run: python energy/approximate/verify.py
+      - run: python energy/approximate/lower/verify.py
+      - run: python energy/approximate/lower/ten_floor.py
       - run: python energy/variance-design/geometries/verify.py
       - run: python energy/variance-design/geometries/verify.py --extension
       - run: python energy/variance-design/geometries/shot-allocation/check.py
