@@ -1,0 +1,56 @@
+{
+  "schedule_sha256": "c9fb5e53cf90f2a56b96ad2783552a1d40d1ad6b923fbe061864f84794b097f1",
+  "supports_sha256": "d11d0cae224e70aad0c07aa77be2e8aa47c3ad785a5f7b2499d58ffbd980737a",
+  "rounds": 6,
+  "full_detectors": 540,
+  "memory_basis_detectors": 315,
+  "physical_locations": 6660,
+  "elementary_pauli_alternatives": 56340,
+  "denominator": 38443359375,
+  "basis_results": {
+    "baseline": {
+      "X": {
+        "minimum_sets": 9135,
+        "full_signatures": 20385,
+        "numerator": 196024905139410,
+        "sha256_support_rows": "0ad4dac34cc8fb7324dba7954384f8a6f4464d60093dbb55b7c257b4be2788f4",
+        "max_rate_disagreement_in_units_of_p_over_15": [
+          1.9892372868923758e-05,
+          2.1363170148447352e-06
+        ]
+      },
+      "Z": {
+        "minimum_sets": 7470,
+        "full_signatures": 20385,
+        "numerator": 63241634459340,
+        "sha256_support_rows": "f6fb9e37aec2cf7283ef934de8b6760a3003e1109448975d08ac5e61f61a8270",
+        "max_rate_disagreement_in_units_of_p_over_15": [
+          1.989237289024004e-05,
+          2.1363170219501626e-06
+        ]
+      }
+    },
+    "candidate": {
+      "X": {
+        "minimum_sets": 8946,
+        "full_signatures": 20360,
+        "numerator": 150760983559043,
+        "sha256_support_rows": "538f9edc909458faf95bfd236a1a131775136da719c1c05882bfe9bc32b43765",
+        "max_rate_disagreement_in_units_of_p_over_15": [
+          2.3786810018577853e-05,
+          2.545615458870998e-06
+        ]
+      },
+      "Z": {
+        "minimum_sets": 7640,
+        "full_signatures": 20360,
+        "numerator": 70932048918625,
+        "sha256_support_rows": "a95cbfc3f97780ff09e695e4663c816cd6c79e85172bf2b617009a7ea8d62d4b",
+        "max_rate_disagreement_in_units_of_p_over_15": [
+          2.3786810004367e-05,
+          2.545615458870998e-06
+        ]
+      }
+    }
+  }
+}
