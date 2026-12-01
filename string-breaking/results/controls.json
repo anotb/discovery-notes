@@ -1,0 +1,25 @@
+{
+  "dense_five_qubit_control": 0.38009721949129643,
+  "one_step_512_term_value": 0.8434321181121996,
+  "clean_default_replay": {
+    "none-192": {
+      "probabilities": [
+        0.843432118112205,
+        0.5062672513443055,
+        0.2169600438042162,
+        0.061877356595904785
+      ],
+      "elapsed_seconds": 62.02
+    },
+    "vertical-2-192": {
+      "probabilities": [
+        0.8434321181122003,
+        0.506267285682803,
+        0.21695896598806533,
+        0.06187621887087792
+      ],
+      "elapsed_seconds": 71.7
+    }
+  },
+  "sampled_peak_process_memory_bytes_cap384": 597778432
+}
