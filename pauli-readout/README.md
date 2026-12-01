@@ -21,6 +21,8 @@ For LiH, 112 selected terms have weight one and another 38 have weight one half.
 
 These comparisons count distinct circuit settings. Repetitions per setting, achievable energy uncertainty and experimental runtime are separate quantities. The original paper also explores more general measurements allowing multiple entangled pairs.
 
+For the 14-qubit water Hamiltonian, applying the same spatial-orbital order to both spin blocks reduces 356 settings to **322**. The lower bound covers all 5,040 shared spatial orders. The unrestricted water problem also permits interleaving the spins and remains open. [Water schedules and family proof](water-order/)
+
 On the neutral four-electron LiH ground state, the two orbital orders were also compared at a fixed budget of one million ideal shots. A policy trained on the Hartree–Fock state reduced energy variance by 2.60% after the swap. Uniform shots per setting with equal coefficient sharing instead raised variance by 7.80%. These are predictions from the exact statevector. [Shot allocation and reproducible variance calculation](variance/)
 
 ## Replay

@@ -28,6 +28,7 @@ jobs:
       - run: python orbital-order/verify.py
       - run: python orbital-order/global/verify.py
       - run: python orbital-order/global/independent/replay.py --self-test
+      - run: python water-order/verify.py
       - run: python one-gate/verify.py
       - run: python hydrogen/verify.py
       - run: python kandala/verify_drat.py
