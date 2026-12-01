@@ -1,0 +1,45 @@
+Yosys 0.23 (git sha1 7ce5011c24b)
+baseline19
+Info: 	         ICESTORM_LC:   375/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 68.09 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   375/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 66.78 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   375/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 64.20 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   375/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 70.68 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   375/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 72.04 MHz (PASS at 50.00 MHz)
+alternative21
+Info: 	         ICESTORM_LC:   376/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 73.10 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   376/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 75.06 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   376/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 72.55 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   376/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 74.05 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   376/ 7680     4%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 75.38 MHz (PASS at 50.00 MHz)
+baseline22
+Info: 	         ICESTORM_LC:   385/ 7680     5%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 89.33 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   385/ 7680     5%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 90.93 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   385/ 7680     5%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 90.35 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   385/ 7680     5%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 92.34 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   385/ 7680     5%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 91.80 MHz (PASS at 50.00 MHz)
+almanrao22
+Info: 	         ICESTORM_LC:   307/ 7680     3%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 77.13 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   307/ 7680     3%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 72.96 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   307/ 7680     3%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 77.26 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   307/ 7680     3%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 75.74 MHz (PASS at 50.00 MHz)
+Info: 	         ICESTORM_LC:   307/ 7680     3%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 77.76 MHz (PASS at 50.00 MHz)
