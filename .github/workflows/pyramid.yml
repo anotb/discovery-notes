@@ -1,0 +1,28 @@
+name: Verify the pyramid integration rule
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'pyramid-cubature/**'
+      - '.github/workflows/pyramid.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    defaults:
+      run:
+        working-directory: pyramid-cubature
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install python-flint==0.9.0 numpy==2.5.2 scipy==1.18.1
+      - run: python replay.py
+      - run: python certify.py
+      - run: python independent/cartesian.py
