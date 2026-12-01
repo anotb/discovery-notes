@@ -4,17 +4,25 @@ I use teams of research agents and a GPU at home to work on open problems in qua
 
 ## Some of the experiments
 
-**Can you spot the asteroid six days before its first listed observation?** R. S. McMillan and Spacewatch took these three exposures at Kitt Peak in 2008. We found a candidate for asteroid 2008 UB7 in all three. One agent followed the predicted track. Another tried nearly 15,000 wrong tracks through the same images. The first and last positions predicted the dot in the middle frame to within half an arcsecond. I sent the measurements to the Minor Planet Center for review. [The three images and astrometry](asteroid-2008-ub7/)
+- **Can you spot the asteroid six days before its first listed observation?** R. S. McMillan and Spacewatch took these three exposures at Kitt Peak in 2008. We found a candidate for asteroid 2008 UB7 in all three. One agent followed the predicted track. Another tried nearly 15,000 wrong tracks through the same images. The first and last positions predicted the dot in the middle frame to within half an arcsecond. I sent the measurements to the Minor Planet Center for review. [The three images and astrometry](asteroid-2008-ub7/)
 
-[![Three Spacewatch exposures blink in sequence. A faint dot moves between the cyan marks while the stars stay fixed.](asteroid-2008-ub7/ub7.gif)](asteroid-2008-ub7/)
+  [![Three Spacewatch exposures blink in sequence. A faint dot moves between the cyan marks while the stars stay fixed.](asteroid-2008-ub7/ub7.gif)](asteroid-2008-ub7/)
 
-*The cyan marks follow the predicted position of 2008 UB7 over 43 minutes. The lower panel subtracts the stationary sky. Images by R. S. McMillan and Spacewatch.*
+  *The cyan marks follow the predicted position of 2008 UB7 over 43 minutes. The lower panel subtracts the stationary sky. Images by R. S. McMillan and Spacewatch.*
 
 - **How many patients can get surgery in four weeks?** Uran Lajçi and Kadri Sylejmani scheduled 588 operations for m28, a simulated hospital in the Integrated Healthcare Timetabling Competition. We kept all 588 patients, moved ten dates and admitted one more person without booking any more operating-room days. Then we proved that 589 is the most anyone can fit. Three gaps in one surgeon’s calendar account for the limit. [Schedule and proof](hospital-scheduling/m28-589/)
 
 - **Where did the string go on Google’s quantum chip?** Cochran and colleagues released individual measurements from their string-breaking experiment. We traced the occupied links in each shot. At the strongest coupling and final measurement time, the original route survived in about one in sixty accepted shots. The ends were still connected by *some* route in about one in five. [Paths through the chip](google-flux/) · [The team’s Nature paper](https://doi.org/10.1038/s41586-025-08999-9)
 
+  [![Three measured patterns. The endpoints are joined along the original U-shaped path, joined along another path, or disconnected. The three groups represent 1.68%, 18.83% and 79.49% of accepted shots.](google-flux/measured-paths.png)](google-flux/)
+
+  *The dark dots are the two ends. Each panel shows the most common measured pattern in its group. The percentages give the whole group’s share, averaged across the 30 circuit compilations. Adapted from [Cochran and colleagues’ measurements](https://doi.org/10.5281/zenodo.15008487) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 - **When does a shell of 32 charges buckle?** David Wales and Sidika Ulker catalogued this arrangement on a sphere. Fowler and colleagues identified five ways its shortest links can flex. We included the forces between all 496 pairs and proved that, as the repulsion gets shorter in range, the shell loses stability in five directions at once. We found the transition for both screened Coulomb and power-law repulsion. [Critical values and proof](charged-shell/)
+
+  [![A shell of 32 charges deforms in one of five unstable directions. The dot on the energy curve drops as the shell moves either way from symmetry.](charged-shell/shell-mode.gif)](charged-shell/)
+
+  *One of the five buckling modes at screening strength κ = 50. The drawing exaggerates the motion sixfold. The curve shows the calculated energy at the angles on the axis.*
 
 - **Can a wind farm beat the published layout from every direction?** Thomas and colleagues compared eight ways to place 81 offshore turbines. We found a layout that beats their best for every wind direction under the study’s wind-speed assumptions. A different layout gave a bigger gain on the original benchmark, then lost on the longer of two Dutch buoy records. [All-direction result](wind-layout/continuous-directions/) · [Buoy experiment](wind-layout/observed-winds/) · [Discussion with the study’s lead author](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/issues/1#issuecomment-7317023363)
 
@@ -39,4 +47,6 @@ I use teams of research agents and a GPU at home to work on open problems in qua
 | Fast transforms | We built an eight-point Walsh–Hadamard transform with 21 adders in five layers. On the FPGA toolchain we tested, Alman and Rao’s published circuit used fewer cells and had a higher estimated clock speed. [Circuit and hardware comparison](walsh-hadamard/) |
 | Optical glass data | We traced ultraviolet reflectance readings above 100% to eight ISUZU filter-glass workbooks and proposed adding notes on the 32 affected wavelengths. [Source comparison and proposed correction](https://github.com/polyanskiy/refractiveindex.info-database/pull/88) |
 
-<sub>© 2026 Rahil Banthia</sub>
+Original work in this repository is available under the [Apache License 2.0](LICENSE), except where an experiment specifies other terms. Third-party code, data and images retain their source licenses.
+
+Rahil Banthia
