@@ -7,7 +7,7 @@ The same seven layers of gates can protect eight logical qubits at circuit dista
 | Published uniform schedule, distance 9 | 9,135 | 7,470 | 16,605 |
 | This schedule, distance 9 | 8,946 | 7,640 | 16,586 |
 
-At 03:20 UTC on December 1, 2026, three accepted QArena entries tied at 16,605. The new count was verified locally. An official ranking requires a QArena verdict. The open question of a distance-10 schedule remains. These counts describe distinct sets of merged detector-and-logical fault columns. A physical error probability would require a noise distribution and decoder. [Public leaderboard](https://qarena.ai/b/bbdcirc/leaderboard?i=bb90-d7)
+At 03:20 UTC on December 1, 2026, three accepted QArena entries tied at 16,605. We submitted this file as `anot` at 03:28 UTC. QArena assigned it submission #9. A clean GitHub runner reproduced both counts. The distance-10 question remains open. These counts describe distinct sets of merged detector-and-logical fault columns. A physical error probability would require a noise distribution and decoder. [Official submission and live verdict](https://qarena.ai/b/bbdcirc/s/9) · [GitHub replay](https://github.com/anotb/discovery-notes/actions/runs/46568315680) · [Leaderboard](https://qarena.ai/b/bbdcirc/leaderboard?i=bb90-d7)
 
 ## Construction
 

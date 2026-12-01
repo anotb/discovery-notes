@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      full_census:
+        description: Rebuild the one-cycle comparison for all 8,496 uniform schedules
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -48,3 +53,6 @@ jobs:
           python verify.py /tmp/tropidist > /tmp/six-cycle.json
           python -c "import json; assert json.load(open('/tmp/six-cycle.json')) == json.load(open('verification.json'))"
           cat /tmp/six-cycle.json
+      - name: Rebuild the census of 8,496 uniform schedules
+        if: inputs.full_census
+        run: python -u quantum-memory/noise_channels.py /tmp/tropidist --all
