@@ -30,3 +30,6 @@ jobs:
           python independent/verify.py
           python independent/thermal.py
           python independent/multiple_modes.py
+          python temperature/replay.py
+      - run: python -m pip install numpy h5py requests
+      - run: python temperature/replay.py --from-archive

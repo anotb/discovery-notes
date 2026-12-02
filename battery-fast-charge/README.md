@@ -45,6 +45,10 @@ Across 900 individual cross-protocol cell pairs, integrated heat gets 722 correc
 
 We also applied the fixed heat score to the 124 end-of-life records in Severson and colleagues’ Supplementary Table 9. Within each batch we compared the mean lifetimes of two-stage protocols whose nominal charging times differed by at most nine seconds. The heat score earned 14/22, 529.5/780 and 16.5/21 concordant pairs in the May 2017, June 2017 and April 2018 batches. Simply preferring the slower charge earned 11/22, 487/780 and 9/21. The last batch was the primary external check. These are separate cells from the nine-protocol experiment. Some earlier Severson cells trained Attia’s early-life predictor. Both sets of measurements concern A123 LFP/graphite cells; neither validates a peak-temperature guarantee for a physical cell. [Severson et al.](https://doi.org/10.1038/s41560-019-0356-8) · [Authors’ Table 9](https://github.com/petermattia/revisit-severson-et-al/blob/3a77c7d513126e921896315038d0f8f2645e440d/lifetime_charging_time/severson_et_al_SI_table9.csv) · [Results and matching sensitivities](validation.json)
 
+## Measured can temperatures
+
+We also extracted the actual can-temperature measurements from the authors’ validation archive. The two equal-integrated-heat schedules had sample mean peak rises ordered opposite to the ambient-start thermal model on both checked cycles, with substantial overlap among the five cells per schedule. The three minimum-heat schedules only received short tests, for which the authors collected no thermocouple data. [Measured temperature traces and limitations](temperature/)
+
 ## Replay
 
 Run from this directory. The two thermal checks use local inputs. The lifetime replay downloads four hash-pinned source files. It parses the numerical buffers from the legacy pickle without executing it.
