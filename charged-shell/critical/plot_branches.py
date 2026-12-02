@@ -182,7 +182,7 @@ def trace():
     return p, chosen, axis, horizontal, levels
 
 
-def draw(p, x, axis, horizontal, rows):
+def draw(p, x, axis, horizontal, rows, destination):
     import matplotlib
 
     matplotlib.use("Agg")
@@ -342,24 +342,39 @@ def draw(p, x, axis, horizontal, rows):
         fontsize=9,
         color=dark,
     )
-    fig.savefig(HERE / "mirror-branches.png", dpi=155, facecolor="white")
+    fig.savefig(destination, dpi=155, facecolor="white")
     plt.close(fig)
 
 
 if __name__ == "__main__":
-    p, x, axis, horizontal, rows = trace()
-    (HERE / "branches.json").write_text(
-        json.dumps(
-            dict(
-                axis=axis.tolist(),
-                horizontal=horizontal.tolist(),
-                kappa=42,
-                relaxed=x.tolist(),
-                levels=rows,
-            ),
-            indent=2,
-        )
-        + "\n",
-        encoding="utf-8",
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--refit",
+        action="store_true",
+        help="Numerically refit the seven visits and save a separate coordinate file and figure.",
     )
-    draw(p, x, axis, horizontal, rows)
+    args = parser.parse_args()
+    if args.refit:
+        p, x, axis, horizontal, rows = trace()
+        payload = dict(
+            axis=axis.tolist(),
+            horizontal=horizontal.tolist(),
+            kappa=42,
+            relaxed=x.tolist(),
+            levels=rows,
+        )
+        (HERE / "refit-branches.json").write_text(
+            json.dumps(payload, indent=2) + "\n", encoding="utf-8"
+        )
+        destination = HERE / "refit-mirror-branches.png"
+    else:
+        data = json.loads((HERE / "branches.json").read_text(encoding="utf-8"))
+        p = np.array(geometry(), dtype=float)
+        x, axis, horizontal = (
+            np.array(data[key]) for key in ("relaxed", "axis", "horizontal")
+        )
+        rows = data["levels"]
+        destination = HERE / "mirror-branches.png"
+    draw(p, x, axis, horizontal, rows, destination)

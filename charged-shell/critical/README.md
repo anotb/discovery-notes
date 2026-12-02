@@ -8,7 +8,7 @@ Fowler and colleagues found the five-dimensional odd flex of the 60 shortest con
 
 ![Two mirror-related relaxed shells at screening parameter 42 and a branching plot of the upper triplet’s azimuth against screening strength](mirror-branches.png)
 
-In a numerical relaxation at $\kappa=42$, the three upper icosahedral vertices each twist by 3.07° about the threefold axis. The opposite branch twists the other way. Their energy is 0.154106% below the unbuckled shell at the same screening. The two drawings follow each charge’s measured displacement along its great circle and enlarge it fourfold. The graph shows the unscaled angles from seven numerical relaxations. Each calculation checks all 61 nonrotational curvatures at the relaxed geometry. [Coordinates and measured energies](branches.json) · [Generate the figure with SciPy and Matplotlib](plot_branches.py)
+In a numerical relaxation at $\kappa=42$, the three upper icosahedral vertices each twist by 3.07° about the threefold axis. The opposite branch twists the other way. Their energy is 0.154106% below the unbuckled shell at the same screening. The two drawings follow each charge’s measured displacement along its great circle and enlarge it fourfold. The graph shows the unscaled angles from seven numerical relaxations. Each calculation checks all 61 nonrotational curvatures at the relaxed geometry. At the illustrated parameter a separate interval calculation proves that a chiral strict minimum lies within $2^{-31}$ in each local chart coordinate of the stored numerical configuration. The certified energy gain is between 0.1540% and 0.1542%. [Finite-amplitude certificate](finite_branch.py) · [Coordinates and measured energies](branches.json) · [Generate the figure with SciPy and Matplotlib](plot_branches.py)
 
 ## The energy on the soft modes
 
@@ -63,10 +63,15 @@ Run from this folder using NumPy and python-flint.
 ```sh
 python prove.py yukawa
 python prove.py riesz
+python finite_branch.py
 ```
 
 The checker evaluates derivatives, solves for hard displacements and reconstructs the reduced quartic with Arb intervals. Floating-point eigensystems propose dyadic coordinate changes. Interval congruences and strict diagonal dominance certify the signs. A second positivity test works directly with the 15 pair monomials $z_{ij}=x_ix_j$. Adding a multiple of $\sum_{i<j}(z_{ij}^2-z_{ii}z_{jj})$, identically zero on those monomials, gives a positive Gram matrix in each case. The Hessian root bracket and geometry come from the parent calculation. [Verifier](prove.py)
 
-A separate implementation uses explicit dual-polyhedron coordinates, a different coordinate chart and interpolation of directional energies. It independently verifies positivity and the preference for the threefold branches at both critical parameters. [Independent proof and replay](independent/)
+
+
+The finite-amplitude check uses the stored decimal coordinates as a seed. After normalizing the seed, it computes the gradient and encloses the full 61-dimensional Hessian in a tangent-chart box. A preconditioned Newton map contracts that box into itself, and the Hessian is positive throughout it. To distinguish the mirror, the verifier compares the sorted pairwise dot products at each possible image of an anchor. Three noncoplanar anchors allow six images of their ordered triple. All six preserve the sign of its determinant, which rules out every improper symmetry. The finite check establishes a local minimum at $\kappa=42$ independently of the asymptotic branch proof. To redraw the figure use `python plot_branches.py`. Its optional `--refit` reruns the numerical optimizations into separate files.
+
+An independent implementation used explicit dual-polyhedron coordinates, a different local chart and interpolation of directional energies. It verifies the fourth-order restoring energy and the threefold preference for both interactions. [Independent proof and replay](independent/)
 
 Rahil Banthia
