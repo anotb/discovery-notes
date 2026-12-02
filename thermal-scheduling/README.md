@@ -36,6 +36,12 @@ For the unknown rate, take a weighted average of the normalized temperatures at 
 
 For the upper bound, we chose one current per time step on a trial grid, then checked the resulting rational schedule for **every** cooling rate and time. Between switches the temperature moves monotonically toward its local equilibrium. The two checkers bound the response between sampled rates by different interpolation inequalities. The two-level calculation also ranges over every possible switch time and both current levels. [Upper construction](upper/) · [Independent upper check](audit/independent.py) · [One-switch proof](two_levels.py) · [Uniqueness and approximation results](theory.md)
 
+## When heat escapes on several timescales
+
+Infineon publishes a four-mode thermal impedance for a silicon-carbide power module. On its **10 ms** conduction pulse model, the 1,024-stage single-mode schedule produces **11.3778% to 11.3788%** more peak junction-temperature rise than the best current that knows the network. We used the four datasheet coefficients, fixed on-resistance, fixed charge and a cold start. No hardware pulse was applied. [Module calculation and coefficients](mixture/) · [Infineon datasheet, page 12](https://www.infineon.com/assets/row/public/documents/24/49/infineon-ff6mr12w2m1h-b70-datasheet-en.pdf#page=12)
+
+If the cooling response can be **any positive mixture** of exponential modes, every fixed waveform incurs at least **11.2091%** excess in some finite network. Four equal stages at **1.086, 1.042, 0.989 and 0.883** times the required mean keep the worst-case excess below **23.4222%** across that entire class. Constant current exceeds **24.4094%** on one finite network. This settles which of those two policies has the better worst case. The best possible value for arbitrary mixtures remains between the lower and upper bounds. [Four-stage guarantee](mixture/four-stages/) · [Lower bound](mixture/math.md) · [Independent spectral calculation](audit/mixture/universal_four.py)
+
 ## Replay
 
 From this directory, with Python 3, install `python-flint==0.9.0` and `mpmath==1.3.0`. The first two commands also run with the standard library alone.
@@ -48,6 +54,10 @@ python audit/dual.py
 python audit/independent.py
 python two_levels.py
 python constant.py
+python mixture/finite.py
+python mixture/mosfet_oracle.py
+python mixture/verify_mixture.py
+python audit/mixture/finite_dual.py mixture/witness.json
 ```
 
 With NumPy and Matplotlib installed, `python plot.py` rebuilds the figure.
