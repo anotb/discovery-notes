@@ -1,0 +1,2518 @@
+{
+  "stats": {
+    "neural_network_decoder_even_odd": {
+      "raw": {
+        "net": 12272,
+        "runs_positive": 80,
+        "blocks_positive": 664,
+        "resampled_fixed_runs": [
+          11558.975,
+          13002.024999999998
+        ],
+        "resampled_whole_runs": [
+          6666.0,
+          22177.0
+        ]
+      },
+      "calibrated": {
+        "net": 3056,
+        "runs_positive": 79,
+        "blocks_positive": 654,
+        "resampled_fixed_runs": [
+          2337.0,
+          3780.0
+        ],
+        "resampled_whole_runs": [
+          -7193.15,
+          8870.0
+        ]
+      },
+      "excluding_east_X_20": {
+        "net": 7664,
+        "runs_positive": 79,
+        "blocks_positive": 654,
+        "resampled_fixed_runs": [
+          6971.0,
+          8351.0
+        ],
+        "resampled_whole_runs": [
+          6265.975,
+          9125.0
+        ]
+      }
+    },
+    "neural_network_decoder": {
+      "raw": {
+        "net": 9927,
+        "runs_positive": 62,
+        "blocks_positive": 560,
+        "resampled_fixed_runs": [
+          9158.0,
+          10694.0
+        ],
+        "resampled_whole_runs": [
+          3740.0,
+          20872.074999999993
+        ]
+      },
+      "calibrated": {
+        "net": -199,
+        "runs_positive": 61,
+        "blocks_positive": 550,
+        "resampled_fixed_runs": [
+          -964.025,
+          584.0249999999978
+        ],
+        "resampled_whole_runs": [
+          -11325.05,
+          6106.0
+        ]
+      },
+      "excluding_east_X_20": {
+        "net": 4864,
+        "runs_positive": 61,
+        "blocks_positive": 550,
+        "resampled_fixed_runs": [
+          4146.0,
+          5574.0
+        ],
+        "resampled_whole_runs": [
+          3353.0,
+          6455.0
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "run": "dataset_3/d3_east/X/r03",
+      "neural_network_decoder_even_odd": [
+        4,
+        12,
+        1,
+        5,
+        6,
+        1,
+        2,
+        0,
+        3,
+        5
+      ],
+      "neural_network_decoder": [
+        0,
+        5,
+        -1,
+        -2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        -5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r05",
+      "neural_network_decoder_even_odd": [
+        27,
+        -5,
+        17,
+        3,
+        17,
+        8,
+        2,
+        5,
+        6,
+        2
+      ],
+      "neural_network_decoder": [
+        23,
+        -12,
+        -8,
+        -6,
+        15,
+        -9,
+        0,
+        -5,
+        -17,
+        0
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r07",
+      "neural_network_decoder_even_odd": [
+        5,
+        -2,
+        -17,
+        -14,
+        -3,
+        28,
+        27,
+        16,
+        31,
+        9
+      ],
+      "neural_network_decoder": [
+        -10,
+        -9,
+        -31,
+        -16,
+        -16,
+        5,
+        9,
+        17,
+        14,
+        -8
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r09",
+      "neural_network_decoder_even_odd": [
+        26,
+        32,
+        10,
+        21,
+        -1,
+        16,
+        14,
+        12,
+        -3,
+        29
+      ],
+      "neural_network_decoder": [
+        2,
+        20,
+        -3,
+        -9,
+        -1,
+        -10,
+        10,
+        4,
+        -4,
+        13
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r11",
+      "neural_network_decoder_even_odd": [
+        15,
+        2,
+        31,
+        50,
+        34,
+        15,
+        3,
+        34,
+        18,
+        -2
+      ],
+      "neural_network_decoder": [
+        -6,
+        -16,
+        10,
+        12,
+        15,
+        12,
+        -22,
+        13,
+        13,
+        8
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r13",
+      "neural_network_decoder_even_odd": [
+        -9,
+        42,
+        41,
+        22,
+        34,
+        18,
+        9,
+        38,
+        37,
+        27
+      ],
+      "neural_network_decoder": [
+        11,
+        36,
+        32,
+        -3,
+        -2,
+        14,
+        4,
+        20,
+        36,
+        3
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r15",
+      "neural_network_decoder_even_odd": [
+        2,
+        -1,
+        29,
+        10,
+        5,
+        27,
+        12,
+        12,
+        37,
+        23
+      ],
+      "neural_network_decoder": [
+        -7,
+        -21,
+        -18,
+        -10,
+        -9,
+        18,
+        11,
+        14,
+        8,
+        10
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r17",
+      "neural_network_decoder_even_odd": [
+        39,
+        14,
+        3,
+        62,
+        24,
+        8,
+        25,
+        37,
+        25,
+        28
+      ],
+      "neural_network_decoder": [
+        2,
+        -11,
+        -3,
+        26,
+        5,
+        17,
+        0,
+        25,
+        8,
+        22
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r19",
+      "neural_network_decoder_even_odd": [
+        10,
+        8,
+        -7,
+        33,
+        11,
+        8,
+        7,
+        26,
+        6,
+        38
+      ],
+      "neural_network_decoder": [
+        4,
+        -28,
+        -43,
+        9,
+        13,
+        -2,
+        13,
+        -22,
+        -22,
+        -8
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r20",
+      "neural_network_decoder_even_odd": [
+        463,
+        482,
+        456,
+        470,
+        431,
+        424,
+        459,
+        510,
+        404,
+        509
+      ],
+      "neural_network_decoder": [
+        510,
+        498,
+        568,
+        525,
+        502,
+        428,
+        548,
+        532,
+        417,
+        535
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r21",
+      "neural_network_decoder_even_odd": [
+        10,
+        53,
+        10,
+        21,
+        0,
+        23,
+        35,
+        63,
+        30,
+        48
+      ],
+      "neural_network_decoder": [
+        2,
+        28,
+        -1,
+        19,
+        19,
+        48,
+        8,
+        9,
+        4,
+        11
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r23",
+      "neural_network_decoder_even_odd": [
+        50,
+        14,
+        44,
+        27,
+        19,
+        -6,
+        13,
+        38,
+        9,
+        42
+      ],
+      "neural_network_decoder": [
+        9,
+        26,
+        12,
+        -15,
+        -14,
+        -1,
+        7,
+        12,
+        14,
+        5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r25",
+      "neural_network_decoder_even_odd": [
+        21,
+        5,
+        32,
+        36,
+        -1,
+        16,
+        39,
+        24,
+        17,
+        29
+      ],
+      "neural_network_decoder": [
+        -11,
+        -23,
+        -4,
+        14,
+        8,
+        1,
+        16,
+        -10,
+        -24,
+        1
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r27",
+      "neural_network_decoder_even_odd": [
+        5,
+        50,
+        -32,
+        26,
+        72,
+        21,
+        1,
+        12,
+        -12,
+        46
+      ],
+      "neural_network_decoder": [
+        -16,
+        50,
+        -37,
+        -12,
+        52,
+        4,
+        -8,
+        -25,
+        -19,
+        22
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r29",
+      "neural_network_decoder_even_odd": [
+        15,
+        24,
+        27,
+        33,
+        76,
+        18,
+        25,
+        53,
+        -9,
+        -29
+      ],
+      "neural_network_decoder": [
+        18,
+        21,
+        52,
+        15,
+        69,
+        12,
+        -1,
+        26,
+        0,
+        -35
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r03",
+      "neural_network_decoder_even_odd": [
+        0,
+        0,
+        2,
+        0,
+        -2,
+        0,
+        0,
+        -3,
+        -1,
+        -1
+      ],
+      "neural_network_decoder": [
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -3,
+        -1
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r05",
+      "neural_network_decoder_even_odd": [
+        -4,
+        3,
+        -13,
+        3,
+        0,
+        2,
+        -3,
+        2,
+        -4,
+        5
+      ],
+      "neural_network_decoder": [
+        -3,
+        5,
+        -11,
+        3,
+        1,
+        1,
+        5,
+        -1,
+        -5,
+        4
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r07",
+      "neural_network_decoder_even_odd": [
+        -1,
+        3,
+        -4,
+        3,
+        6,
+        5,
+        19,
+        -7,
+        5,
+        4
+      ],
+      "neural_network_decoder": [
+        -4,
+        -4,
+        -2,
+        3,
+        -3,
+        4,
+        3,
+        -9,
+        11,
+        4
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r09",
+      "neural_network_decoder_even_odd": [
+        -10,
+        12,
+        5,
+        0,
+        17,
+        9,
+        2,
+        2,
+        7,
+        14
+      ],
+      "neural_network_decoder": [
+        -7,
+        18,
+        -2,
+        -1,
+        12,
+        15,
+        -5,
+        7,
+        0,
+        6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r11",
+      "neural_network_decoder_even_odd": [
+        8,
+        2,
+        9,
+        2,
+        6,
+        6,
+        13,
+        -1,
+        20,
+        3
+      ],
+      "neural_network_decoder": [
+        12,
+        -1,
+        3,
+        3,
+        4,
+        5,
+        16,
+        5,
+        10,
+        -3
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r13",
+      "neural_network_decoder_even_odd": [
+        8,
+        5,
+        -7,
+        12,
+        3,
+        13,
+        11,
+        -7,
+        -3,
+        4
+      ],
+      "neural_network_decoder": [
+        -5,
+        -6,
+        -11,
+        5,
+        12,
+        -2,
+        -2,
+        -12,
+        -4,
+        16
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r15",
+      "neural_network_decoder_even_odd": [
+        -1,
+        8,
+        12,
+        -5,
+        12,
+        8,
+        1,
+        -7,
+        0,
+        3
+      ],
+      "neural_network_decoder": [
+        -7,
+        -3,
+        13,
+        -12,
+        25,
+        12,
+        -11,
+        -10,
+        5,
+        -14
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r17",
+      "neural_network_decoder_even_odd": [
+        -7,
+        7,
+        19,
+        6,
+        -6,
+        30,
+        0,
+        16,
+        12,
+        18
+      ],
+      "neural_network_decoder": [
+        -7,
+        8,
+        2,
+        1,
+        -14,
+        21,
+        1,
+        4,
+        8,
+        6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r19",
+      "neural_network_decoder_even_odd": [
+        -12,
+        14,
+        9,
+        25,
+        26,
+        7,
+        5,
+        7,
+        9,
+        9
+      ],
+      "neural_network_decoder": [
+        -2,
+        6,
+        2,
+        17,
+        17,
+        8,
+        0,
+        7,
+        -3,
+        -1
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r20",
+      "neural_network_decoder_even_odd": [
+        5,
+        9,
+        1,
+        4,
+        4,
+        18,
+        -4,
+        2,
+        -10,
+        11
+      ],
+      "neural_network_decoder": [
+        -8,
+        -4,
+        6,
+        -7,
+        14,
+        7,
+        2,
+        -2,
+        -17,
+        6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r21",
+      "neural_network_decoder_even_odd": [
+        -11,
+        -5,
+        8,
+        33,
+        -7,
+        -19,
+        -2,
+        3,
+        17,
+        -15
+      ],
+      "neural_network_decoder": [
+        -16,
+        4,
+        -8,
+        7,
+        -6,
+        2,
+        -13,
+        4,
+        1,
+        -2
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r23",
+      "neural_network_decoder_even_odd": [
+        1,
+        9,
+        13,
+        22,
+        7,
+        10,
+        5,
+        15,
+        -1,
+        18
+      ],
+      "neural_network_decoder": [
+        0,
+        -6,
+        22,
+        30,
+        3,
+        -8,
+        -4,
+        7,
+        3,
+        19
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r25",
+      "neural_network_decoder_even_odd": [
+        -13,
+        -10,
+        -15,
+        3,
+        18,
+        7,
+        5,
+        4,
+        6,
+        -10
+      ],
+      "neural_network_decoder": [
+        -8,
+        5,
+        -16,
+        -6,
+        21,
+        1,
+        3,
+        2,
+        17,
+        -5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r27",
+      "neural_network_decoder_even_odd": [
+        14,
+        34,
+        8,
+        1,
+        40,
+        3,
+        24,
+        3,
+        13,
+        16
+      ],
+      "neural_network_decoder": [
+        -7,
+        32,
+        -16,
+        6,
+        32,
+        -12,
+        16,
+        -3,
+        14,
+        10
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r29",
+      "neural_network_decoder_even_odd": [
+        -15,
+        23,
+        16,
+        4,
+        17,
+        13,
+        8,
+        7,
+        -8,
+        33
+      ],
+      "neural_network_decoder": [
+        -20,
+        -13,
+        -2,
+        -16,
+        2,
+        6,
+        15,
+        17,
+        5,
+        42
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r03",
+      "neural_network_decoder_even_odd": [
+        4,
+        2,
+        1,
+        -1,
+        0,
+        -2,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "neural_network_decoder": [
+        0,
+        3,
+        1,
+        -3,
+        0,
+        0,
+        -3,
+        2,
+        -2,
+        -1
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r05",
+      "neural_network_decoder_even_odd": [
+        -3,
+        1,
+        1,
+        9,
+        11,
+        4,
+        1,
+        -2,
+        -15,
+        13
+      ],
+      "neural_network_decoder": [
+        -9,
+        -10,
+        -13,
+        4,
+        2,
+        -8,
+        -4,
+        -12,
+        -13,
+        1
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r07",
+      "neural_network_decoder_even_odd": [
+        19,
+        15,
+        7,
+        -2,
+        15,
+        -1,
+        13,
+        8,
+        4,
+        9
+      ],
+      "neural_network_decoder": [
+        19,
+        9,
+        5,
+        2,
+        -2,
+        6,
+        13,
+        11,
+        0,
+        6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r09",
+      "neural_network_decoder_even_odd": [
+        -1,
+        7,
+        -11,
+        16,
+        -16,
+        12,
+        7,
+        10,
+        14,
+        10
+      ],
+      "neural_network_decoder": [
+        2,
+        26,
+        -2,
+        7,
+        -3,
+        5,
+        13,
+        6,
+        -2,
+        -7
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r11",
+      "neural_network_decoder_even_odd": [
+        6,
+        34,
+        23,
+        -3,
+        6,
+        19,
+        24,
+        9,
+        1,
+        19
+      ],
+      "neural_network_decoder": [
+        20,
+        25,
+        19,
+        -11,
+        12,
+        7,
+        7,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r13",
+      "neural_network_decoder_even_odd": [
+        29,
+        7,
+        16,
+        7,
+        -25,
+        -9,
+        8,
+        6,
+        8,
+        20
+      ],
+      "neural_network_decoder": [
+        13,
+        5,
+        4,
+        -9,
+        -22,
+        1,
+        11,
+        7,
+        25,
+        16
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r15",
+      "neural_network_decoder_even_odd": [
+        -1,
+        -4,
+        21,
+        -8,
+        20,
+        8,
+        14,
+        7,
+        15,
+        -9
+      ],
+      "neural_network_decoder": [
+        -9,
+        -23,
+        11,
+        2,
+        20,
+        16,
+        20,
+        17,
+        11,
+        -9
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r17",
+      "neural_network_decoder_even_odd": [
+        -3,
+        6,
+        5,
+        16,
+        3,
+        3,
+        6,
+        23,
+        12,
+        14
+      ],
+      "neural_network_decoder": [
+        -9,
+        7,
+        17,
+        6,
+        4,
+        -3,
+        25,
+        18,
+        8,
+        35
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r19",
+      "neural_network_decoder_even_odd": [
+        -2,
+        7,
+        -18,
+        -3,
+        29,
+        8,
+        7,
+        19,
+        -2,
+        6
+      ],
+      "neural_network_decoder": [
+        0,
+        13,
+        -21,
+        -2,
+        25,
+        9,
+        -4,
+        15,
+        6,
+        6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r20",
+      "neural_network_decoder_even_odd": [
+        7,
+        23,
+        21,
+        13,
+        18,
+        6,
+        -8,
+        14,
+        -10,
+        11
+      ],
+      "neural_network_decoder": [
+        21,
+        -1,
+        40,
+        11,
+        1,
+        9,
+        10,
+        -9,
+        -11,
+        -9
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r21",
+      "neural_network_decoder_even_odd": [
+        16,
+        26,
+        26,
+        -1,
+        5,
+        2,
+        -12,
+        -1,
+        36,
+        10
+      ],
+      "neural_network_decoder": [
+        -5,
+        6,
+        28,
+        8,
+        12,
+        2,
+        4,
+        22,
+        12,
+        4
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r23",
+      "neural_network_decoder_even_odd": [
+        -11,
+        8,
+        72,
+        89,
+        21,
+        18,
+        11,
+        13,
+        32,
+        44
+      ],
+      "neural_network_decoder": [
+        5,
+        32,
+        29,
+        48,
+        -5,
+        39,
+        36,
+        30,
+        24,
+        -5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r25",
+      "neural_network_decoder_even_odd": [
+        -16,
+        23,
+        65,
+        17,
+        38,
+        18,
+        23,
+        8,
+        24,
+        30
+      ],
+      "neural_network_decoder": [
+        -4,
+        21,
+        64,
+        13,
+        1,
+        16,
+        -45,
+        3,
+        36,
+        20
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r27",
+      "neural_network_decoder_even_odd": [
+        4,
+        58,
+        27,
+        9,
+        80,
+        12,
+        10,
+        -8,
+        3,
+        17
+      ],
+      "neural_network_decoder": [
+        -9,
+        14,
+        29,
+        11,
+        33,
+        15,
+        10,
+        14,
+        10,
+        21
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r29",
+      "neural_network_decoder_even_odd": [
+        39,
+        14,
+        38,
+        -3,
+        59,
+        26,
+        8,
+        10,
+        -1,
+        9
+      ],
+      "neural_network_decoder": [
+        33,
+        68,
+        60,
+        26,
+        49,
+        21,
+        25,
+        43,
+        8,
+        -5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r03",
+      "neural_network_decoder_even_odd": [
+        -2,
+        2,
+        3,
+        -4,
+        2,
+        1,
+        -1,
+        1,
+        -1,
+        -2
+      ],
+      "neural_network_decoder": [
+        0,
+        3,
+        1,
+        -5,
+        2,
+        -1,
+        1,
+        -2,
+        -2,
+        -2
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r05",
+      "neural_network_decoder_even_odd": [
+        6,
+        0,
+        -3,
+        1,
+        1,
+        -4,
+        6,
+        -6,
+        -1,
+        5
+      ],
+      "neural_network_decoder": [
+        4,
+        5,
+        14,
+        6,
+        2,
+        -2,
+        12,
+        -7,
+        6,
+        10
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r07",
+      "neural_network_decoder_even_odd": [
+        -3,
+        -2,
+        3,
+        1,
+        5,
+        -8,
+        -6,
+        5,
+        -2,
+        4
+      ],
+      "neural_network_decoder": [
+        6,
+        -6,
+        8,
+        15,
+        26,
+        1,
+        6,
+        5,
+        -3,
+        6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r09",
+      "neural_network_decoder_even_odd": [
+        1,
+        1,
+        5,
+        12,
+        3,
+        5,
+        9,
+        1,
+        -8,
+        1
+      ],
+      "neural_network_decoder": [
+        12,
+        13,
+        13,
+        17,
+        9,
+        13,
+        1,
+        7,
+        2,
+        6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r11",
+      "neural_network_decoder_even_odd": [
+        6,
+        5,
+        10,
+        5,
+        -4,
+        0,
+        -2,
+        0,
+        12,
+        12
+      ],
+      "neural_network_decoder": [
+        19,
+        11,
+        17,
+        9,
+        20,
+        22,
+        -3,
+        7,
+        7,
+        21
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r13",
+      "neural_network_decoder_even_odd": [
+        1,
+        4,
+        12,
+        -1,
+        17,
+        -1,
+        14,
+        4,
+        1,
+        17
+      ],
+      "neural_network_decoder": [
+        33,
+        24,
+        16,
+        5,
+        12,
+        13,
+        35,
+        10,
+        0,
+        16
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r15",
+      "neural_network_decoder_even_odd": [
+        -8,
+        -9,
+        1,
+        1,
+        -4,
+        14,
+        5,
+        14,
+        1,
+        7
+      ],
+      "neural_network_decoder": [
+        22,
+        9,
+        26,
+        13,
+        7,
+        36,
+        42,
+        57,
+        18,
+        9
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r17",
+      "neural_network_decoder_even_odd": [
+        17,
+        -9,
+        9,
+        9,
+        6,
+        16,
+        -5,
+        -3,
+        -3,
+        3
+      ],
+      "neural_network_decoder": [
+        36,
+        25,
+        9,
+        23,
+        19,
+        14,
+        46,
+        22,
+        19,
+        24
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r19",
+      "neural_network_decoder_even_odd": [
+        -2,
+        20,
+        2,
+        5,
+        9,
+        -9,
+        -1,
+        2,
+        -14,
+        0
+      ],
+      "neural_network_decoder": [
+        27,
+        8,
+        14,
+        10,
+        25,
+        10,
+        15,
+        3,
+        8,
+        -14
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r20",
+      "neural_network_decoder_even_odd": [
+        -2,
+        2,
+        15,
+        15,
+        6,
+        14,
+        7,
+        4,
+        23,
+        -9
+      ],
+      "neural_network_decoder": [
+        16,
+        30,
+        13,
+        39,
+        17,
+        14,
+        5,
+        26,
+        31,
+        16
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r21",
+      "neural_network_decoder_even_odd": [
+        12,
+        24,
+        9,
+        13,
+        -3,
+        6,
+        19,
+        7,
+        2,
+        -10
+      ],
+      "neural_network_decoder": [
+        1,
+        22,
+        31,
+        34,
+        26,
+        13,
+        25,
+        54,
+        -9,
+        18
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r23",
+      "neural_network_decoder_even_odd": [
+        2,
+        11,
+        12,
+        -14,
+        -3,
+        -13,
+        1,
+        -8,
+        11,
+        -10
+      ],
+      "neural_network_decoder": [
+        2,
+        26,
+        17,
+        38,
+        10,
+        14,
+        37,
+        15,
+        37,
+        39
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r25",
+      "neural_network_decoder_even_odd": [
+        4,
+        -6,
+        6,
+        27,
+        -5,
+        19,
+        7,
+        0,
+        -2,
+        -9
+      ],
+      "neural_network_decoder": [
+        35,
+        7,
+        27,
+        50,
+        4,
+        34,
+        -6,
+        11,
+        17,
+        5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r27",
+      "neural_network_decoder_even_odd": [
+        -5,
+        -19,
+        0,
+        -22,
+        -7,
+        -7,
+        4,
+        14,
+        14,
+        15
+      ],
+      "neural_network_decoder": [
+        27,
+        -3,
+        24,
+        6,
+        73,
+        7,
+        27,
+        17,
+        -11,
+        46
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r29",
+      "neural_network_decoder_even_odd": [
+        11,
+        14,
+        -7,
+        22,
+        5,
+        15,
+        34,
+        1,
+        6,
+        3
+      ],
+      "neural_network_decoder": [
+        30,
+        27,
+        -8,
+        45,
+        21,
+        24,
+        25,
+        21,
+        2,
+        19
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r03",
+      "neural_network_decoder_even_odd": [
+        6,
+        4,
+        8,
+        3,
+        11,
+        2,
+        4,
+        9,
+        -3,
+        6
+      ],
+      "neural_network_decoder": [
+        2,
+        1,
+        2,
+        3,
+        8,
+        1,
+        0,
+        7,
+        -2,
+        -5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r05",
+      "neural_network_decoder_even_odd": [
+        3,
+        16,
+        12,
+        0,
+        -1,
+        10,
+        15,
+        -4,
+        21,
+        11
+      ],
+      "neural_network_decoder": [
+        4,
+        18,
+        2,
+        0,
+        5,
+        1,
+        12,
+        -14,
+        8,
+        0
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r07",
+      "neural_network_decoder_even_odd": [
+        16,
+        17,
+        30,
+        19,
+        12,
+        11,
+        23,
+        -7,
+        -3,
+        13
+      ],
+      "neural_network_decoder": [
+        13,
+        3,
+        8,
+        6,
+        18,
+        19,
+        17,
+        -9,
+        -3,
+        15
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r09",
+      "neural_network_decoder_even_odd": [
+        -6,
+        -4,
+        -2,
+        1,
+        15,
+        -2,
+        2,
+        5,
+        12,
+        7
+      ],
+      "neural_network_decoder": [
+        -8,
+        1,
+        -7,
+        2,
+        16,
+        0,
+        4,
+        0,
+        16,
+        5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r11",
+      "neural_network_decoder_even_odd": [
+        20,
+        -4,
+        -1,
+        -13,
+        5,
+        -3,
+        -20,
+        -6,
+        8,
+        18
+      ],
+      "neural_network_decoder": [
+        -2,
+        -8,
+        -6,
+        -9,
+        -3,
+        -13,
+        -11,
+        -14,
+        -22,
+        -13
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r13",
+      "neural_network_decoder_even_odd": [
+        12,
+        24,
+        -6,
+        6,
+        2,
+        14,
+        -14,
+        21,
+        21,
+        8
+      ],
+      "neural_network_decoder": [
+        18,
+        3,
+        -17,
+        15,
+        4,
+        0,
+        -16,
+        -2,
+        -2,
+        -7
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r15",
+      "neural_network_decoder_even_odd": [
+        12,
+        -6,
+        6,
+        11,
+        8,
+        2,
+        2,
+        -1,
+        6,
+        25
+      ],
+      "neural_network_decoder": [
+        1,
+        -16,
+        -6,
+        20,
+        5,
+        -3,
+        -17,
+        5,
+        -5,
+        10
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r17",
+      "neural_network_decoder_even_odd": [
+        -3,
+        0,
+        -4,
+        6,
+        -1,
+        3,
+        25,
+        11,
+        16,
+        11
+      ],
+      "neural_network_decoder": [
+        -16,
+        -9,
+        -9,
+        1,
+        -8,
+        -14,
+        22,
+        -9,
+        17,
+        -2
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r19",
+      "neural_network_decoder_even_odd": [
+        21,
+        19,
+        3,
+        12,
+        2,
+        -6,
+        11,
+        46,
+        -13,
+        9
+      ],
+      "neural_network_decoder": [
+        -16,
+        19,
+        -8,
+        -26,
+        -14,
+        -8,
+        32,
+        49,
+        -14,
+        -15
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r20",
+      "neural_network_decoder_even_odd": [
+        7,
+        3,
+        18,
+        -2,
+        1,
+        3,
+        12,
+        2,
+        -7,
+        1
+      ],
+      "neural_network_decoder": [
+        -3,
+        -15,
+        2,
+        -2,
+        -7,
+        0,
+        -13,
+        -8,
+        -13,
+        -12
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r21",
+      "neural_network_decoder_even_odd": [
+        21,
+        15,
+        13,
+        16,
+        26,
+        8,
+        2,
+        31,
+        12,
+        21
+      ],
+      "neural_network_decoder": [
+        5,
+        13,
+        4,
+        -4,
+        -4,
+        12,
+        -19,
+        22,
+        -4,
+        9
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r23",
+      "neural_network_decoder_even_odd": [
+        11,
+        16,
+        31,
+        4,
+        37,
+        21,
+        5,
+        33,
+        8,
+        2
+      ],
+      "neural_network_decoder": [
+        -6,
+        9,
+        12,
+        -15,
+        29,
+        14,
+        12,
+        20,
+        1,
+        -5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r25",
+      "neural_network_decoder_even_odd": [
+        6,
+        3,
+        54,
+        11,
+        29,
+        18,
+        17,
+        38,
+        34,
+        16
+      ],
+      "neural_network_decoder": [
+        -1,
+        1,
+        41,
+        3,
+        3,
+        2,
+        -13,
+        45,
+        17,
+        -12
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r27",
+      "neural_network_decoder_even_odd": [
+        25,
+        14,
+        19,
+        45,
+        -6,
+        6,
+        1,
+        32,
+        23,
+        8
+      ],
+      "neural_network_decoder": [
+        29,
+        4,
+        -1,
+        17,
+        -25,
+        11,
+        -4,
+        40,
+        15,
+        0
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r29",
+      "neural_network_decoder_even_odd": [
+        -5,
+        17,
+        -1,
+        13,
+        22,
+        22,
+        19,
+        -7,
+        33,
+        24
+      ],
+      "neural_network_decoder": [
+        -18,
+        -2,
+        3,
+        5,
+        8,
+        39,
+        9,
+        -12,
+        35,
+        27
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r03",
+      "neural_network_decoder_even_odd": [
+        1,
+        0,
+        -6,
+        2,
+        -5,
+        -4,
+        -2,
+        4,
+        7,
+        -1
+      ],
+      "neural_network_decoder": [
+        1,
+        0,
+        -2,
+        -1,
+        -2,
+        -3,
+        -1,
+        -3,
+        3,
+        3
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r05",
+      "neural_network_decoder_even_odd": [
+        -2,
+        2,
+        -9,
+        -2,
+        -1,
+        4,
+        -1,
+        2,
+        1,
+        -2
+      ],
+      "neural_network_decoder": [
+        -3,
+        1,
+        -11,
+        -2,
+        -1,
+        -1,
+        -1,
+        2,
+        -1,
+        -7
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r07",
+      "neural_network_decoder_even_odd": [
+        5,
+        3,
+        12,
+        14,
+        3,
+        12,
+        5,
+        3,
+        -9,
+        3
+      ],
+      "neural_network_decoder": [
+        7,
+        -4,
+        8,
+        8,
+        -2,
+        4,
+        -1,
+        2,
+        -9,
+        -1
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r09",
+      "neural_network_decoder_even_odd": [
+        16,
+        -4,
+        0,
+        3,
+        3,
+        1,
+        8,
+        7,
+        6,
+        7
+      ],
+      "neural_network_decoder": [
+        5,
+        -4,
+        3,
+        2,
+        4,
+        -10,
+        9,
+        6,
+        3,
+        2
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r11",
+      "neural_network_decoder_even_odd": [
+        -1,
+        8,
+        6,
+        1,
+        2,
+        15,
+        11,
+        14,
+        -1,
+        -6
+      ],
+      "neural_network_decoder": [
+        -8,
+        2,
+        5,
+        11,
+        2,
+        14,
+        8,
+        11,
+        1,
+        -13
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r13",
+      "neural_network_decoder_even_odd": [
+        0,
+        15,
+        1,
+        12,
+        0,
+        1,
+        3,
+        5,
+        6,
+        5
+      ],
+      "neural_network_decoder": [
+        -3,
+        -1,
+        -10,
+        -3,
+        1,
+        -3,
+        2,
+        3,
+        11,
+        4
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r15",
+      "neural_network_decoder_even_odd": [
+        18,
+        5,
+        2,
+        -3,
+        0,
+        14,
+        -14,
+        -7,
+        14,
+        -1
+      ],
+      "neural_network_decoder": [
+        12,
+        5,
+        -3,
+        -9,
+        -3,
+        10,
+        -16,
+        -4,
+        4,
+        -6
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r17",
+      "neural_network_decoder_even_odd": [
+        12,
+        2,
+        8,
+        8,
+        8,
+        -6,
+        5,
+        3,
+        -11,
+        -5
+      ],
+      "neural_network_decoder": [
+        7,
+        1,
+        4,
+        3,
+        4,
+        -11,
+        -3,
+        -8,
+        -11,
+        -7
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r19",
+      "neural_network_decoder_even_odd": [
+        0,
+        11,
+        7,
+        2,
+        15,
+        3,
+        10,
+        0,
+        5,
+        -11
+      ],
+      "neural_network_decoder": [
+        -1,
+        10,
+        3,
+        2,
+        2,
+        -6,
+        7,
+        -12,
+        -4,
+        -12
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r20",
+      "neural_network_decoder_even_odd": [
+        3,
+        -1,
+        -12,
+        -6,
+        4,
+        -9,
+        17,
+        1,
+        10,
+        -7
+      ],
+      "neural_network_decoder": [
+        -1,
+        -5,
+        -20,
+        -2,
+        -10,
+        -1,
+        7,
+        6,
+        4,
+        -8
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r21",
+      "neural_network_decoder_even_odd": [
+        2,
+        15,
+        6,
+        -8,
+        6,
+        1,
+        21,
+        18,
+        12,
+        16
+      ],
+      "neural_network_decoder": [
+        22,
+        13,
+        -7,
+        -2,
+        -6,
+        -5,
+        11,
+        5,
+        4,
+        -5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r23",
+      "neural_network_decoder_even_odd": [
+        9,
+        9,
+        22,
+        -24,
+        2,
+        16,
+        15,
+        1,
+        4,
+        -2
+      ],
+      "neural_network_decoder": [
+        2,
+        0,
+        4,
+        -14,
+        -11,
+        5,
+        2,
+        5,
+        4,
+        5
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r25",
+      "neural_network_decoder_even_odd": [
+        13,
+        12,
+        4,
+        22,
+        7,
+        5,
+        14,
+        -7,
+        10,
+        15
+      ],
+      "neural_network_decoder": [
+        13,
+        6,
+        2,
+        5,
+        4,
+        2,
+        6,
+        -8,
+        4,
+        18
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r27",
+      "neural_network_decoder_even_odd": [
+        -9,
+        9,
+        -23,
+        16,
+        -15,
+        -3,
+        17,
+        29,
+        5,
+        5
+      ],
+      "neural_network_decoder": [
+        -7,
+        -9,
+        -19,
+        5,
+        -17,
+        -12,
+        8,
+        -3,
+        5,
+        2
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r29",
+      "neural_network_decoder_even_odd": [
+        -13,
+        -3,
+        2,
+        2,
+        17,
+        32,
+        -2,
+        6,
+        14,
+        -6
+      ],
+      "neural_network_decoder": [
+        -14,
+        -18,
+        4,
+        -14,
+        10,
+        15,
+        -19,
+        1,
+        -8,
+        -8
+      ]
+    }
+  ]
+}

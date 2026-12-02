@@ -1,3 +1,5 @@
 protocol.md -text
 frozen.json -text
 *.cbm binary
+rule.py -text
+predict.py -text

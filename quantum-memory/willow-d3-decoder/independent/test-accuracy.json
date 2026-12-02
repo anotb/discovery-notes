@@ -1,0 +1,2275 @@
+{
+  "total": {
+    "shots": 4500000,
+    "neural_network_decoder_even_odd": {
+      "rescues": 84022,
+      "regressions": 71750,
+      "before": 949634,
+      "after": 937362
+    },
+    "neural_network_decoder": {
+      "rescues": 85340,
+      "regressions": 75413,
+      "before": 943203,
+      "after": 933276
+    },
+    "max_error": [
+      2.6276245068679316e-11,
+      4.395710653110063e-10,
+      2.868805193401158e-10,
+      2.7523094914272406e-11
+    ]
+  },
+  "rows": [
+    {
+      "run": "dataset_3/d3_east/X/r03",
+      "posterior_max_error": [
+        3.573946694146457e-12,
+        1.9418758268052727e-10,
+        5.391306324986633e-11,
+        2.4279189769771392e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 85,
+        "regressions": 46,
+        "before": 6563,
+        "after": 6524,
+        "flips_sha256": "de3556f5c8a1c20564abcab3ad277ab742bfe3ea32e604ccac98720e99698d5c"
+      },
+      "neural_network_decoder": {
+        "rescues": 34,
+        "regressions": 32,
+        "before": 5266,
+        "after": 5264,
+        "flips_sha256": "018e3bd19631015278a2f029c2c81da02152ac546fc18cfc1aadd7a4790f24b4"
+      },
+      "calibrated_simplex": 16589,
+      "calibrated_full_posterior": 17394
+    },
+    {
+      "run": "dataset_3/d3_east/X/r05",
+      "posterior_max_error": [
+        4.894862293269853e-12,
+        7.350103858883017e-11,
+        6.829703469435344e-11,
+        7.450540184805732e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 529,
+        "regressions": 447,
+        "before": 5674,
+        "after": 5592,
+        "flips_sha256": "01baa94adf8d7fd9cfaef0ecb6a43b45797caabf37f61555006f48dd6db650d8"
+      },
+      "neural_network_decoder": {
+        "rescues": 375,
+        "regressions": 394,
+        "before": 5516,
+        "after": 5535,
+        "flips_sha256": "2f48db11b1379cae3c5fd7a981f87db6beb3b628d976f998aa631b1e0725f235"
+      },
+      "calibrated_simplex": 5861,
+      "calibrated_full_posterior": 5670
+    },
+    {
+      "run": "dataset_3/d3_east/X/r07",
+      "posterior_max_error": [
+        3.2765821306179888e-12,
+        1.0045186384088911e-10,
+        4.4963865963865146e-11,
+        4.73861228034167e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 700,
+        "regressions": 620,
+        "before": 7546,
+        "after": 7466,
+        "flips_sha256": "10723898f916e060e0c218feb1b844c7d264db9a02edfc3ecf7e647f054e7e42"
+      },
+      "neural_network_decoder": {
+        "rescues": 536,
+        "regressions": 581,
+        "before": 7328,
+        "after": 7373,
+        "flips_sha256": "2b8cf241d25c6389abece165cf54b9ed58caa85be38924115bd400a529cd1117"
+      },
+      "calibrated_simplex": 7698,
+      "calibrated_full_posterior": 7511
+    },
+    {
+      "run": "dataset_3/d3_east/X/r09",
+      "posterior_max_error": [
+        9.92329829418992e-12,
+        1.0045102943889717e-10,
+        7.685085900988042e-11,
+        5.603462138736859e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 944,
+        "regressions": 788,
+        "before": 9408,
+        "after": 9252,
+        "flips_sha256": "f1a848d5a748930c0df5296c4a9a9b582870b937733ec8d08d816469aa301014"
+      },
+      "neural_network_decoder": {
+        "rescues": 741,
+        "regressions": 719,
+        "before": 9252,
+        "after": 9230,
+        "flips_sha256": "80fd72070cf2397965fde44c5b3462c02fc053f8e698555b2f945f6e74ba36dd"
+      },
+      "calibrated_simplex": 9633,
+      "calibrated_full_posterior": 9324
+    },
+    {
+      "run": "dataset_3/d3_east/X/r11",
+      "posterior_max_error": [
+        5.215938791991448e-12,
+        1.406912919499348e-10,
+        9.039918813513736e-11,
+        5.5230819917539975e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1222,
+        "regressions": 1022,
+        "before": 11154,
+        "after": 10954,
+        "flips_sha256": "e7bb0754829baebc84a220a3a0482bc6e33a736b3eacda13f59fd72bb1130823"
+      },
+      "neural_network_decoder": {
+        "rescues": 986,
+        "regressions": 947,
+        "before": 10898,
+        "after": 10859,
+        "flips_sha256": "aae42e8900092c129c51e648100c0638a94ce0b7e0f688efcaab2046b40c58da"
+      },
+      "calibrated_simplex": 11269,
+      "calibrated_full_posterior": 10977
+    },
+    {
+      "run": "dataset_3/d3_east/X/r13",
+      "posterior_max_error": [
+        9.447782833849061e-12,
+        1.7388462891787526e-10,
+        6.550204822985961e-11,
+        6.517009154549669e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1564,
+        "regressions": 1305,
+        "before": 13619,
+        "after": 13360,
+        "flips_sha256": "1a32df29206d11101a65a4680dfa54474115a5c3c3e03885c349aa8f2f8f0d79"
+      },
+      "neural_network_decoder": {
+        "rescues": 1262,
+        "regressions": 1111,
+        "before": 13475,
+        "after": 13324,
+        "flips_sha256": "5c10ea6b7cd6eb4f8a320e18ded513b91d8b27ea297e1046719fb6fb77a9f95c"
+      },
+      "calibrated_simplex": 13582,
+      "calibrated_full_posterior": 13399
+    },
+    {
+      "run": "dataset_3/d3_east/X/r15",
+      "posterior_max_error": [
+        8.11289056767972e-12,
+        4.395710653110063e-10,
+        7.62491389472153e-11,
+        1.1078526984675818e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1612,
+        "regressions": 1456,
+        "before": 12659,
+        "after": 12503,
+        "flips_sha256": "42895f137ce1ed444626725bb80c7862149f3c788c60dd14f8267f65539d45d4"
+      },
+      "neural_network_decoder": {
+        "rescues": 1299,
+        "regressions": 1303,
+        "before": 12469,
+        "after": 12473,
+        "flips_sha256": "2bd05c0c4b93df6860cb92bcf22ee19feef5b72214d0504d58ff5d825d3407a4"
+      },
+      "calibrated_simplex": 12935,
+      "calibrated_full_posterior": 12691
+    },
+    {
+      "run": "dataset_3/d3_east/X/r17",
+      "posterior_max_error": [
+        7.439021620925246e-12,
+        1.8983051242038584e-10,
+        8.04113442498533e-11,
+        8.528289185960602e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1926,
+        "regressions": 1661,
+        "before": 15127,
+        "after": 14862,
+        "flips_sha256": "be2110185e77a5b172dc4426575d9b48af8f968153b4a00104c6a70864acb221"
+      },
+      "neural_network_decoder": {
+        "rescues": 1615,
+        "regressions": 1524,
+        "before": 14889,
+        "after": 14798,
+        "flips_sha256": "b6ce633b82be60e7a3a33ea9a12f22ce1bf70fefa6f881652c8ed5e7a54b6485"
+      },
+      "calibrated_simplex": 15202,
+      "calibrated_full_posterior": 14810
+    },
+    {
+      "run": "dataset_3/d3_east/X/r19",
+      "posterior_max_error": [
+        6.4067084970531596e-12,
+        1.1448286763027227e-10,
+        7.425610126787774e-11,
+        7.40787986508451e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1963,
+        "regressions": 1823,
+        "before": 14163,
+        "after": 14023,
+        "flips_sha256": "a5be40946000bd611354705322d8a6e232c7f8e33fc82f6587c098b8798cf162"
+      },
+      "neural_network_decoder": {
+        "rescues": 1593,
+        "regressions": 1679,
+        "before": 13920,
+        "after": 14006,
+        "flips_sha256": "ddfea2d0d0a1d608659e1dba476252a32606245e2e9d9f0e6df0ee5dab7452e5"
+      },
+      "calibrated_simplex": 14267,
+      "calibrated_full_posterior": 14157
+    },
+    {
+      "run": "dataset_3/d3_east/X/r20",
+      "posterior_max_error": [
+        9.516186449953778e-12,
+        1.3171258528288377e-10,
+        9.863196370751837e-11,
+        1.1124073884261065e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 14788,
+        "regressions": 10180,
+        "before": 34774,
+        "after": 30166,
+        "flips_sha256": "908d8018f82947868fbcbb029658978836d5bbb3c15fe23e7d48050e6a49d97c"
+      },
+      "neural_network_decoder": {
+        "rescues": 15024,
+        "regressions": 9961,
+        "before": 35025,
+        "after": 29962,
+        "flips_sha256": "4402ea5905ee804387dce45e161cd5a1d44d70750f9e14ae5cf76d0c4a93b39f"
+      },
+      "calibrated_simplex": 34545,
+      "calibrated_full_posterior": 34989
+    },
+    {
+      "run": "dataset_3/d3_east/X/r21",
+      "posterior_max_error": [
+        5.721700890859438e-12,
+        8.631806380776652e-11,
+        1.3728541914392878e-10,
+        8.961387187866876e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 2390,
+        "regressions": 2097,
+        "before": 16329,
+        "after": 16036,
+        "flips_sha256": "38bf111825e45c0eb0e1089694291d8875f774cae18d6aad16dfde783ac8916f"
+      },
+      "neural_network_decoder": {
+        "rescues": 2039,
+        "regressions": 1892,
+        "before": 16195,
+        "after": 16048,
+        "flips_sha256": "96f4f1bf9299ffb0eb89f2dffd2183d717b791e866f87bbe27270c80fe61323a"
+      },
+      "calibrated_simplex": 16377,
+      "calibrated_full_posterior": 16071
+    },
+    {
+      "run": "dataset_3/d3_east/X/r23",
+      "posterior_max_error": [
+        4.781897100514243e-12,
+        1.2071274535507825e-10,
+        1.1986583947631857e-10,
+        9.830691816148374e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 2894,
+        "regressions": 2644,
+        "before": 17210,
+        "after": 16960,
+        "flips_sha256": "f24a0ad005e913e9b84a20633e527b99a6f664b4599859523567810b6dabf58e"
+      },
+      "neural_network_decoder": {
+        "rescues": 2496,
+        "regressions": 2441,
+        "before": 16983,
+        "after": 16928,
+        "flips_sha256": "2f2274393777c55a67c8f343f10fc8e93806ee44cd0ddb56268d96045bb4ca5f"
+      },
+      "calibrated_simplex": 17374,
+      "calibrated_full_posterior": 16938
+    },
+    {
+      "run": "dataset_3/d3_east/X/r25",
+      "posterior_max_error": [
+        6.9591554741066375e-12,
+        1.7499851567848168e-10,
+        1.5021434096595954e-10,
+        6.550121556259114e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 2863,
+        "regressions": 2645,
+        "before": 17317,
+        "after": 17099,
+        "flips_sha256": "5dbeb4830f6f221cd66d38792f74fd5641dc52e8ba6924beea5dd86a2e4c6c36"
+      },
+      "neural_network_decoder": {
+        "rescues": 2391,
+        "regressions": 2423,
+        "before": 17025,
+        "after": 17057,
+        "flips_sha256": "3647b02c25792903fbf8ac3acc64882b805a7d7a2e42c7a54382b67062745105"
+      },
+      "calibrated_simplex": 17416,
+      "calibrated_full_posterior": 17083
+    },
+    {
+      "run": "dataset_3/d3_east/X/r27",
+      "posterior_max_error": [
+        5.7230054029133726e-12,
+        1.598233767552415e-10,
+        8.528305839305972e-11,
+        1.462234500149151e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 3504,
+        "regressions": 3315,
+        "before": 18663,
+        "after": 18474,
+        "flips_sha256": "5c74c5b654db931d8e8fe75b82fc450b7d2bbffa16c8db4ea8230adb6267cc33"
+      },
+      "neural_network_decoder": {
+        "rescues": 3125,
+        "regressions": 3114,
+        "before": 18466,
+        "after": 18455,
+        "flips_sha256": "8da8deea26c3b8cf7ed57a1c559cb7236f77e9978d248d2c6b2760f1fcaf7afc"
+      },
+      "calibrated_simplex": 18980,
+      "calibrated_full_posterior": 18413
+    },
+    {
+      "run": "dataset_3/d3_east/X/r29",
+      "posterior_max_error": [
+        5.791589430259592e-12,
+        1.2000789251231936e-10,
+        9.34095994997719e-11,
+        7.454148409635764e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 3766,
+        "regressions": 3533,
+        "before": 19339,
+        "after": 19106,
+        "flips_sha256": "6b07a193337ff874f0e651e59190b596d66d4c6266bb0dce357412ffb5184fa8"
+      },
+      "neural_network_decoder": {
+        "rescues": 3457,
+        "regressions": 3280,
+        "before": 19147,
+        "after": 18970,
+        "flips_sha256": "d3da6eeef7887ce30c125aa5b14f06c1a3423d4e5f030495d495f346f1dd94c3"
+      },
+      "calibrated_simplex": 19401,
+      "calibrated_full_posterior": 18974
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r03",
+      "posterior_max_error": [
+        2.388755859783487e-12,
+        6.208467073776092e-11,
+        6.951628161999679e-11,
+        1.6619761122882437e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 7,
+        "regressions": 12,
+        "before": 1939,
+        "after": 1944,
+        "flips_sha256": "c85267b9b8b03ec539c7840c83bf60643dd32f1e503ed5fe5ecdbd194420718a"
+      },
+      "neural_network_decoder": {
+        "rescues": 4,
+        "regressions": 10,
+        "before": 1933,
+        "after": 1939,
+        "flips_sha256": "0f909bcfd6ba7e999c00d980e13ed5a6f9e1fe4d151c975fa802d94f1f301f86"
+      },
+      "calibrated_simplex": 2068,
+      "calibrated_full_posterior": 1986
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r05",
+      "posterior_max_error": [
+        6.848244193946584e-12,
+        1.3574918966696714e-10,
+        1.198044441430568e-10,
+        4.677869203106866e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 187,
+        "regressions": 196,
+        "before": 3817,
+        "after": 3826,
+        "flips_sha256": "91b595ccfea02c5290d2f13b8980419f5bcce0c2f7d9f71de760d23b7b66f603"
+      },
+      "neural_network_decoder": {
+        "rescues": 175,
+        "regressions": 176,
+        "before": 3815,
+        "after": 3816,
+        "flips_sha256": "429bcd02f08b18752ef866d8be5f25d74f9958f6d2d076960bf285db5178225a"
+      },
+      "calibrated_simplex": 3949,
+      "calibrated_full_posterior": 3834
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r07",
+      "posterior_max_error": [
+        3.919198299229265e-12,
+        3.1015676138501647e-10,
+        2.868805193401158e-10,
+        2.660704989665419e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 257,
+        "regressions": 224,
+        "before": 4909,
+        "after": 4876,
+        "flips_sha256": "5257cdc9fd0ee15033838c4de4815aab07ae27bdb4fd36dd87e1246e38a1d20f"
+      },
+      "neural_network_decoder": {
+        "rescues": 222,
+        "regressions": 219,
+        "before": 4900,
+        "after": 4897,
+        "flips_sha256": "7d3c0fea48b7abdcb735fc5132f8813ec7faf872a5962b75aecc3199fb8937d4"
+      },
+      "calibrated_simplex": 5071,
+      "calibrated_full_posterior": 4958
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r09",
+      "posterior_max_error": [
+        5.776157330217302e-12,
+        1.4779913404261436e-10,
+        1.1549428080570578e-10,
+        4.189149027666872e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 297,
+        "regressions": 239,
+        "before": 6199,
+        "after": 6141,
+        "flips_sha256": "24b962a9a6406c6825e6c12bcd2378e6def0591b04df002babbfaee4913c8f43"
+      },
+      "neural_network_decoder": {
+        "rescues": 279,
+        "regressions": 236,
+        "before": 6211,
+        "after": 6168,
+        "flips_sha256": "776408fabf1066aff03790b4a1c5d477bb465718cfa9f12c063f837eb4e46daf"
+      },
+      "calibrated_simplex": 6260,
+      "calibrated_full_posterior": 6134
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r11",
+      "posterior_max_error": [
+        4.9079629249604295e-12,
+        1.3188178327183664e-10,
+        7.3278173459701e-11,
+        8.103462345587786e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 359,
+        "regressions": 291,
+        "before": 7072,
+        "after": 7004,
+        "flips_sha256": "be228802d0de3a104b85275c01b8e22c0cdb426bd8309c9e9ff29e188cfbb430"
+      },
+      "neural_network_decoder": {
+        "rescues": 371,
+        "regressions": 317,
+        "before": 7114,
+        "after": 7060,
+        "flips_sha256": "73518451864fd4d4d018f22cba932e73b9edbc7cc50035f198cce9dd103dd611"
+      },
+      "calibrated_simplex": 7225,
+      "calibrated_full_posterior": 7022
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r13",
+      "posterior_max_error": [
+        5.186739926443806e-12,
+        1.7810204699930665e-10,
+        9.281221624579672e-11,
+        6.470657343271569e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 361,
+        "regressions": 322,
+        "before": 8197,
+        "after": 8158,
+        "flips_sha256": "966557123a84b5a3dc4c3d96822a6a9e95591a1e8149e0e1c66bb720b4b97225"
+      },
+      "neural_network_decoder": {
+        "rescues": 321,
+        "regressions": 330,
+        "before": 8124,
+        "after": 8133,
+        "flips_sha256": "b833bc926453df386ccbbb878b74ee895fc786b61e79fed9a60d338bc626ede4"
+      },
+      "calibrated_simplex": 8433,
+      "calibrated_full_posterior": 8230
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r15",
+      "posterior_max_error": [
+        5.615841125461429e-12,
+        1.4965673145184155e-10,
+        2.2867491233924397e-10,
+        4.119593555174106e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 426,
+        "regressions": 395,
+        "before": 9089,
+        "after": 9058,
+        "flips_sha256": "6924890226d189faed41781f3e723c2ebc2eee3d403d943c2b41bf2cedd3f36c"
+      },
+      "neural_network_decoder": {
+        "rescues": 427,
+        "regressions": 429,
+        "before": 9035,
+        "after": 9037,
+        "flips_sha256": "2e85a52e4593fd97e996f3bad012ff72d088de41d4cf48e9c910843d6e2ab351"
+      },
+      "calibrated_simplex": 9345,
+      "calibrated_full_posterior": 9165
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r17",
+      "posterior_max_error": [
+        5.044076267779474e-12,
+        1.524190773594114e-10,
+        8.21025539221587e-11,
+        7.395140055876936e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 499,
+        "regressions": 404,
+        "before": 10202,
+        "after": 10107,
+        "flips_sha256": "10714b55006b2dd01541bed68752e9533b8843e7343bdfe5baf90f8098da7f7e"
+      },
+      "neural_network_decoder": {
+        "rescues": 454,
+        "regressions": 424,
+        "before": 10136,
+        "after": 10106,
+        "flips_sha256": "4666f3616a2a4ed2c9703f58b29ea8c6df0a586c8b912ace8e23c0781f74d7de"
+      },
+      "calibrated_simplex": 10458,
+      "calibrated_full_posterior": 10174
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r19",
+      "posterior_max_error": [
+        6.227796056634816e-12,
+        2.4689396360688676e-10,
+        1.0528666827269717e-10,
+        6.8735850344836535e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 519,
+        "regressions": 420,
+        "before": 10916,
+        "after": 10817,
+        "flips_sha256": "4b007ffe834eec0b37a3134411407190b7cfff04516841b9813139163ee6519f"
+      },
+      "neural_network_decoder": {
+        "rescues": 491,
+        "regressions": 440,
+        "before": 10781,
+        "after": 10730,
+        "flips_sha256": "f85a516302ec98baf12c9764316612015d0f1bdeb3fd54d94bed8665c4f62c90"
+      },
+      "calibrated_simplex": 11149,
+      "calibrated_full_posterior": 10870
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r20",
+      "posterior_max_error": [
+        5.493994148508818e-12,
+        2.0579415949129043e-10,
+        1.4647977275572543e-10,
+        6.6506244955633065e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 398,
+        "regressions": 358,
+        "before": 11966,
+        "after": 11926,
+        "flips_sha256": "537d332bf2a9a78dfbd2482b564c1179aef8be3898364afa075a9b8fecc4a7b4"
+      },
+      "neural_network_decoder": {
+        "rescues": 345,
+        "regressions": 348,
+        "before": 11912,
+        "after": 11915,
+        "flips_sha256": "02cd4b83325fc8663cd759aadf7513896de8daf833a7c4bea04377de85e3a4e6"
+      },
+      "calibrated_simplex": 12118,
+      "calibrated_full_posterior": 11919
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r21",
+      "posterior_max_error": [
+        5.659472890329198e-12,
+        1.7037508253173184e-10,
+        1.5205192660516786e-10,
+        5.579052844706389e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 637,
+        "regressions": 635,
+        "before": 11350,
+        "after": 11348,
+        "flips_sha256": "e3077c64a3063d8c01c056242188157cf321b6b8abf150bdf9663a9aee62a93a"
+      },
+      "neural_network_decoder": {
+        "rescues": 602,
+        "regressions": 629,
+        "before": 11291,
+        "after": 11318,
+        "flips_sha256": "491a83a27486e2a6ee94d5035ae8c4c67973171e74624560f4fc51a2cb030413"
+      },
+      "calibrated_simplex": 11671,
+      "calibrated_full_posterior": 11406
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r23",
+      "posterior_max_error": [
+        6.81119050049972e-12,
+        3.172151569197368e-10,
+        1.2594708609370286e-10,
+        8.85119755267283e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 791,
+        "regressions": 692,
+        "before": 12641,
+        "after": 12542,
+        "flips_sha256": "c9d16567caab0ca8bbba8432cea9b413ab069338cdc12ab90528803601e99ca3"
+      },
+      "neural_network_decoder": {
+        "rescues": 781,
+        "regressions": 715,
+        "before": 12612,
+        "after": 12546,
+        "flips_sha256": "bed1a782c2703952c492b1cc8105dada24939e6cfbc74d856f2d01af828bd281"
+      },
+      "calibrated_simplex": 12800,
+      "calibrated_full_posterior": 12531
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r25",
+      "posterior_max_error": [
+        5.271560965525168e-12,
+        1.5601384073526958e-10,
+        1.4427167793762408e-10,
+        5.756031176869236e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 809,
+        "regressions": 814,
+        "before": 13456,
+        "after": 13461,
+        "flips_sha256": "ff631b887555ce7f041a5841d5ee304a70663bc54b9bd7b450d45932e0797f2e"
+      },
+      "neural_network_decoder": {
+        "rescues": 830,
+        "regressions": 816,
+        "before": 13507,
+        "after": 13493,
+        "flips_sha256": "9125c277200d6ec84d3790e6a55efc4aa7cc50aa5393eb83e6a32d737aa526b7"
+      },
+      "calibrated_simplex": 13787,
+      "calibrated_full_posterior": 13567
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r27",
+      "posterior_max_error": [
+        6.065599411630984e-12,
+        2.00585728582503e-10,
+        1.8252621636349886e-10,
+        6.163014543147938e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 976,
+        "regressions": 820,
+        "before": 14308,
+        "after": 14152,
+        "flips_sha256": "6932811e3ee413de538c4bef47f4e2d17762199c4ee353a15dbf1a99a6f6fbbb"
+      },
+      "neural_network_decoder": {
+        "rescues": 897,
+        "regressions": 825,
+        "before": 14228,
+        "after": 14156,
+        "flips_sha256": "9b632ef9f17ee0ce76b26d416053092ee5e7a3569131c8a5642c4cbd1f2548fb"
+      },
+      "calibrated_simplex": 14502,
+      "calibrated_full_posterior": 14224
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r29",
+      "posterior_max_error": [
+        6.139810881933272e-12,
+        1.55151835823375e-10,
+        8.663234019046229e-11,
+        8.299361198282895e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1019,
+        "regressions": 921,
+        "before": 14954,
+        "after": 14856,
+        "flips_sha256": "ec5c5c26c7e879eb05cc913ce81982ff8ca5ed56541da739982cc059bcaa5f72"
+      },
+      "neural_network_decoder": {
+        "rescues": 1010,
+        "regressions": 974,
+        "before": 14897,
+        "after": 14861,
+        "flips_sha256": "771a1f213fc815916ddcc570941ef9f46c75c19663ca447f09faecac1c7039bf"
+      },
+      "calibrated_simplex": 15122,
+      "calibrated_full_posterior": 14901
+    },
+    {
+      "run": "dataset_3/d3_north/X/r03",
+      "posterior_max_error": [
+        1.0809686479262837e-11,
+        5.985439921474267e-11,
+        6.971592747540001e-11,
+        8.081313396246514e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 45,
+        "regressions": 42,
+        "before": 4481,
+        "after": 4478,
+        "flips_sha256": "378bcde7e8412663bf41ecaa017e9a3a097c177c5eff0473f7d7c4e148a69a9c"
+      },
+      "neural_network_decoder": {
+        "rescues": 19,
+        "regressions": 22,
+        "before": 4035,
+        "after": 4038,
+        "flips_sha256": "df92ef2f2ec81904a67727e06e776246d38500852f54722d9bb480996017b8e5"
+      },
+      "calibrated_simplex": 5658,
+      "calibrated_full_posterior": 5604
+    },
+    {
+      "run": "dataset_3/d3_north/X/r05",
+      "posterior_max_error": [
+        9.419465207827216e-12,
+        5.1712190085595466e-11,
+        9.700121348515944e-11,
+        8.515528560071317e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 329,
+        "regressions": 309,
+        "before": 3893,
+        "after": 3873,
+        "flips_sha256": "797e53a6563498c045373ec1726a93a44b0d129d585aaa36751514f62ba98da8"
+      },
+      "neural_network_decoder": {
+        "rescues": 284,
+        "regressions": 346,
+        "before": 3790,
+        "after": 3852,
+        "flips_sha256": "44e9154cba46352a97cec130349c9e66f033ccd5595dd3effefdc8138fa4bcf2"
+      },
+      "calibrated_simplex": 3991,
+      "calibrated_full_posterior": 3921
+    },
+    {
+      "run": "dataset_3/d3_north/X/r07",
+      "posterior_max_error": [
+        7.595812867577934e-12,
+        1.5649970208642117e-10,
+        7.763976961339125e-11,
+        8.580858246176604e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 419,
+        "regressions": 332,
+        "before": 5033,
+        "after": 4946,
+        "flips_sha256": "418df7f585068281dd3527506f98381aee95a65cecb8a1602c1c73135ed23a07"
+      },
+      "neural_network_decoder": {
+        "rescues": 441,
+        "regressions": 372,
+        "before": 4999,
+        "after": 4930,
+        "flips_sha256": "508f8d5870b3bf9e2bac44184a15a4bc81f02d4b206884ef001eb969f7a0295b"
+      },
+      "calibrated_simplex": 5104,
+      "calibrated_full_posterior": 5049
+    },
+    {
+      "run": "dataset_3/d3_north/X/r09",
+      "posterior_max_error": [
+        9.695633185202723e-12,
+        1.1469786231899093e-10,
+        1.082693656950795e-10,
+        1.0027978447624264e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 454,
+        "regressions": 406,
+        "before": 6501,
+        "after": 6453,
+        "flips_sha256": "dfbfc32ca530485b8be429df92a3e72898bbceb875c4f6494c809761e00af93c"
+      },
+      "neural_network_decoder": {
+        "rescues": 523,
+        "regressions": 478,
+        "before": 6431,
+        "after": 6386,
+        "flips_sha256": "3a4a6847d18290ec8d626293c3881b004920f4875a1ca6f915a9fd86eb3d07ad"
+      },
+      "calibrated_simplex": 6777,
+      "calibrated_full_posterior": 6589
+    },
+    {
+      "run": "dataset_3/d3_north/X/r11",
+      "posterior_max_error": [
+        1.446645581104633e-11,
+        1.1054346327199482e-10,
+        8.696399156349344e-11,
+        1.280436173756172e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 491,
+        "regressions": 353,
+        "before": 6848,
+        "after": 6710,
+        "flips_sha256": "674d3e11af2b9fe0a65f06deac7347d8691f555c8fe8a9393c9cf7367cdb89f2"
+      },
+      "neural_network_decoder": {
+        "rescues": 565,
+        "regressions": 450,
+        "before": 6862,
+        "after": 6747,
+        "flips_sha256": "8f464aed6a8839b90311bf4bad6737db15f48d33d7fa9fbc02aca6c804ee4b54"
+      },
+      "calibrated_simplex": 7016,
+      "calibrated_full_posterior": 6850
+    },
+    {
+      "run": "dataset_3/d3_north/X/r13",
+      "posterior_max_error": [
+        1.2982753760937271e-11,
+        1.0603497940797624e-10,
+        8.153877573136015e-11,
+        1.0506085584838232e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 654,
+        "regressions": 587,
+        "before": 9030,
+        "after": 8963,
+        "flips_sha256": "dd5ff8bbce2efba3310fb13b1d13a2b08c65c9b3d28592ec4af4046d512f0ca0"
+      },
+      "neural_network_decoder": {
+        "rescues": 757,
+        "regressions": 706,
+        "before": 8938,
+        "after": 8887,
+        "flips_sha256": "e96d3e2a2d8364dff9868bb726d639a3ccc327816e153c7bb6664994c6511ab7"
+      },
+      "calibrated_simplex": 9191,
+      "calibrated_full_posterior": 9004
+    },
+    {
+      "run": "dataset_3/d3_north/X/r15",
+      "posterior_max_error": [
+        1.6039065908746153e-11,
+        1.85918433426302e-10,
+        4.931189484524978e-11,
+        1.4678189219630156e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 725,
+        "regressions": 662,
+        "before": 9189,
+        "after": 9126,
+        "flips_sha256": "931064e9cfb1e4f110eabade72656a55efb7349f10e45d9baa6ad367e229a8e7"
+      },
+      "neural_network_decoder": {
+        "rescues": 825,
+        "regressions": 769,
+        "before": 9150,
+        "after": 9094,
+        "flips_sha256": "dd28f22e370493029d6f930d2219f96e63dbe5fd7d04368b8d52456ebb5d01bf"
+      },
+      "calibrated_simplex": 9401,
+      "calibrated_full_posterior": 9206
+    },
+    {
+      "run": "dataset_3/d3_north/X/r17",
+      "posterior_max_error": [
+        1.1028122859357836e-11,
+        1.7082388281686178e-10,
+        6.90907886458092e-11,
+        1.9844126342150048e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 866,
+        "regressions": 781,
+        "before": 11978,
+        "after": 11893,
+        "flips_sha256": "fe3ef2748d5d6e9b291ede5365e1550cd5cfd04aa56fb161332df4ae27067bcd"
+      },
+      "neural_network_decoder": {
+        "rescues": 1082,
+        "regressions": 974,
+        "before": 11939,
+        "after": 11831,
+        "flips_sha256": "349a27d092bfaef54746b35c2777c683e926a2636f9f9778ab03835a4be8a7e3"
+      },
+      "calibrated_simplex": 12149,
+      "calibrated_full_posterior": 11961
+    },
+    {
+      "run": "dataset_3/d3_north/X/r19",
+      "posterior_max_error": [
+        1.4569290218702236e-11,
+        8.09160516368479e-11,
+        8.091250239261605e-11,
+        1.8776563637246113e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 813,
+        "regressions": 762,
+        "before": 10898,
+        "after": 10847,
+        "flips_sha256": "07a5757944e93c9918dffc960494b029ddf8c77dac50ccc895c66217fc768121"
+      },
+      "neural_network_decoder": {
+        "rescues": 930,
+        "regressions": 883,
+        "before": 10795,
+        "after": 10748,
+        "flips_sha256": "2c8c70eecb55ee83bbdf7b9cbfb699b93367eda2e08c91dd36c3b3980e8aaf3f"
+      },
+      "calibrated_simplex": 11257,
+      "calibrated_full_posterior": 11013
+    },
+    {
+      "run": "dataset_3/d3_north/X/r20",
+      "posterior_max_error": [
+        1.7744500313554568e-11,
+        1.6668194081914667e-10,
+        6.245629013967857e-11,
+        1.3055750924806375e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 701,
+        "regressions": 606,
+        "before": 11718,
+        "after": 11623,
+        "flips_sha256": "b50041a9e61df92d51e1d81326088f56b8398ad91a21571f96ff89e68e8eaaa7"
+      },
+      "neural_network_decoder": {
+        "rescues": 842,
+        "regressions": 780,
+        "before": 11661,
+        "after": 11599,
+        "flips_sha256": "34081352c70f31cedd942b0e49f58b5b022fb780a073ada55315e02b42e08d7e"
+      },
+      "calibrated_simplex": 11886,
+      "calibrated_full_posterior": 11724
+    },
+    {
+      "run": "dataset_3/d3_north/X/r21",
+      "posterior_max_error": [
+        1.594069320987046e-11,
+        1.7377504990534476e-10,
+        7.418059222441542e-11,
+        1.899425061679949e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 795,
+        "regressions": 688,
+        "before": 11847,
+        "after": 11740,
+        "flips_sha256": "bb5b7f547dda0c1a3705eb2ed9baa85f8b543ebd481902fa5c668138d3a734a1"
+      },
+      "neural_network_decoder": {
+        "rescues": 1011,
+        "regressions": 918,
+        "before": 11802,
+        "after": 11709,
+        "flips_sha256": "e0ba72323a481012c8223aec2a488a827e9976d5af9e9100ea763dd9c16c1009"
+      },
+      "calibrated_simplex": 11997,
+      "calibrated_full_posterior": 11822
+    },
+    {
+      "run": "dataset_3/d3_north/X/r23",
+      "posterior_max_error": [
+        1.9543994894677397e-11,
+        1.4139073245544864e-10,
+        6.356737358714781e-11,
+        1.3605144788542134e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1373,
+        "regressions": 1076,
+        "before": 13840,
+        "after": 13543,
+        "flips_sha256": "80c6d31c0422ffc479e2a9e1151fccbf94437ae4c829ab0a83af432919be4dde"
+      },
+      "neural_network_decoder": {
+        "rescues": 1503,
+        "regressions": 1270,
+        "before": 13699,
+        "after": 13466,
+        "flips_sha256": "322421d0e938146538834e987a50ba846768edc6799678ba9311e8609a0311e3"
+      },
+      "calibrated_simplex": 13737,
+      "calibrated_full_posterior": 13531
+    },
+    {
+      "run": "dataset_3/d3_north/X/r25",
+      "posterior_max_error": [
+        2.403416354823662e-11,
+        1.322651432822397e-10,
+        7.974215732176049e-11,
+        1.4989842700430245e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1758,
+        "regressions": 1528,
+        "before": 15484,
+        "after": 15254,
+        "flips_sha256": "b0a4fdd86b7c47c6435006ccfc5f31d5a1e978820d279285b934d8ed3c805dbc"
+      },
+      "neural_network_decoder": {
+        "rescues": 1833,
+        "regressions": 1708,
+        "before": 15266,
+        "after": 15141,
+        "flips_sha256": "208d1c3eca6bfcb9cf770ec2c3dbf9684670ecf73afc7a280477a95d469e63cd"
+      },
+      "calibrated_simplex": 15510,
+      "calibrated_full_posterior": 15290
+    },
+    {
+      "run": "dataset_3/d3_north/X/r27",
+      "posterior_max_error": [
+        1.705200564083853e-11,
+        1.7507404206917876e-10,
+        9.139466961016751e-11,
+        1.6929013746391774e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1282,
+        "regressions": 1070,
+        "before": 14070,
+        "after": 13858,
+        "flips_sha256": "163c5611ee24990bddc4ee20140c36b5890b5de396132cab40339192563b6a99"
+      },
+      "neural_network_decoder": {
+        "rescues": 1502,
+        "regressions": 1354,
+        "before": 14010,
+        "after": 13862,
+        "flips_sha256": "187123ff4180cb3c7a8da7814910c7bb23080f83d29758057b2349fa44d3e28a"
+      },
+      "calibrated_simplex": 14494,
+      "calibrated_full_posterior": 14086
+    },
+    {
+      "run": "dataset_3/d3_north/X/r29",
+      "posterior_max_error": [
+        1.7552959086231112e-11,
+        1.2308293273477489e-10,
+        6.881442637940438e-11,
+        1.3480883076510963e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1358,
+        "regressions": 1159,
+        "before": 15348,
+        "after": 15149,
+        "flips_sha256": "fc41e4dcc3e913bca1dee1b3e7f6e870426bf163e7db99fcd8bf335591046e1a"
+      },
+      "neural_network_decoder": {
+        "rescues": 1759,
+        "regressions": 1431,
+        "before": 15474,
+        "after": 15146,
+        "flips_sha256": "f96a12b23dfe78fd6323a5bb1d06bae9ec4f5d61debe3c3c58b8a4318870f740"
+      },
+      "calibrated_simplex": 15405,
+      "calibrated_full_posterior": 15219
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r03",
+      "posterior_max_error": [
+        1.7556393838713547e-11,
+        1.0783014758874998e-10,
+        2.1934454252914293e-10,
+        4.604081005332716e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 24,
+        "regressions": 25,
+        "before": 2277,
+        "after": 2278,
+        "flips_sha256": "b64e615b7db4235b33c2e96b3db5bfad038e53c634544a07c973961e51944157"
+      },
+      "neural_network_decoder": {
+        "rescues": 26,
+        "regressions": 31,
+        "before": 2300,
+        "after": 2305,
+        "flips_sha256": "6cd97a0cff04dc05cc72b2c3e481d2a43b59d16fb7d77e4c9be4774767ca9d80"
+      },
+      "calibrated_simplex": 2612,
+      "calibrated_full_posterior": 2461
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r05",
+      "posterior_max_error": [
+        7.084555164738049e-12,
+        1.133397681263304e-10,
+        1.2664392451400275e-10,
+        5.754174914329724e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 133,
+        "regressions": 128,
+        "before": 3597,
+        "after": 3592,
+        "flips_sha256": "4f6c0aeb6600b292d6c89f6bba9a6ef77b29cd9b5cca3d1b13833dbd544574b8"
+      },
+      "neural_network_decoder": {
+        "rescues": 206,
+        "regressions": 156,
+        "before": 3660,
+        "after": 3610,
+        "flips_sha256": "8a7dc7b7dc2f22fec7d4cb441b2c96023a6fc2a0e0548d2a822576c6cc5aceab"
+      },
+      "calibrated_simplex": 3842,
+      "calibrated_full_posterior": 3737
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r07",
+      "posterior_max_error": [
+        7.2478689716604094e-12,
+        2.314546332371492e-10,
+        1.4813286708381668e-10,
+        1.2178875963275715e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 192,
+        "regressions": 195,
+        "before": 5231,
+        "after": 5234,
+        "flips_sha256": "87e7942531a06fe068f095b6ef6ddf17ab7ac129c6bea4a428f2f1d7865c21b7"
+      },
+      "neural_network_decoder": {
+        "rescues": 399,
+        "regressions": 335,
+        "before": 5334,
+        "after": 5270,
+        "flips_sha256": "3f60ddd9a93868157144849839b120fda394e62fa503157f11f8f16b71df8a9b"
+      },
+      "calibrated_simplex": 5584,
+      "calibrated_full_posterior": 5348
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r09",
+      "posterior_max_error": [
+        9.424183655681873e-12,
+        9.083322982661457e-11,
+        8.169871723584521e-11,
+        9.468426043213185e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 216,
+        "regressions": 186,
+        "before": 6086,
+        "after": 6056,
+        "flips_sha256": "6c62200d3bb005ee5505ad92fd4368f38719ac04c10867f7cfa5601cdb28bd32"
+      },
+      "neural_network_decoder": {
+        "rescues": 406,
+        "regressions": 313,
+        "before": 6182,
+        "after": 6089,
+        "flips_sha256": "28c35d84fbaa2aa773afa4ce35e31dd6e611e1d428e9578df681853b01fafe91"
+      },
+      "calibrated_simplex": 6387,
+      "calibrated_full_posterior": 6177
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r11",
+      "posterior_max_error": [
+        8.982037336124904e-12,
+        1.0157442248415194e-10,
+        1.0096551372740237e-10,
+        9.667100453469857e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 303,
+        "regressions": 259,
+        "before": 7667,
+        "after": 7623,
+        "flips_sha256": "f3f03d9fffa3770aefc9acddf0877816e2cc420417a47a685c6628cdc22b2077"
+      },
+      "neural_network_decoder": {
+        "rescues": 648,
+        "regressions": 518,
+        "before": 7806,
+        "after": 7676,
+        "flips_sha256": "5e8c6bef5b3f7707442d8a1252fb8fdd308150c7fe1526ba6644a80ead47fab4"
+      },
+      "calibrated_simplex": 8032,
+      "calibrated_full_posterior": 7797
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r13",
+      "posterior_max_error": [
+        6.15937856274229e-12,
+        9.023715108469332e-11,
+        1.4299986195176473e-10,
+        1.3901657602843898e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 334,
+        "regressions": 266,
+        "before": 9042,
+        "after": 8974,
+        "flips_sha256": "5e0d1cb55a3693cacbbcec9020eb5b3e8fa3273383a2042cefebdd35c09a7b58"
+      },
+      "neural_network_decoder": {
+        "rescues": 693,
+        "regressions": 529,
+        "before": 9195,
+        "after": 9031,
+        "flips_sha256": "6fe482f55dee887789b7d262d37ed8adcceac95a74629b0e7446f33666573119"
+      },
+      "calibrated_simplex": 9278,
+      "calibrated_full_posterior": 9138
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r15",
+      "posterior_max_error": [
+        1.1068278238379747e-11,
+        1.598864235452524e-10,
+        1.3651019203919645e-10,
+        9.558374924889534e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 422,
+        "regressions": 400,
+        "before": 9945,
+        "after": 9923,
+        "flips_sha256": "ca2aad5baffd5e49b9e1506498d97f33a856713001d3d4ff9a21adff907ac6ea"
+      },
+      "neural_network_decoder": {
+        "rescues": 1045,
+        "regressions": 806,
+        "before": 10238,
+        "after": 9999,
+        "flips_sha256": "892e7fd0d4c06c9716b2f54444b4fa6a55a7248f78e77e5e1b150f32c92c8422"
+      },
+      "calibrated_simplex": 10293,
+      "calibrated_full_posterior": 10043
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r17",
+      "posterior_max_error": [
+        1.2432686824492833e-11,
+        1.3632295292609342e-10,
+        1.4623699473581553e-10,
+        1.0275696959993752e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 406,
+        "regressions": 366,
+        "before": 10962,
+        "after": 10922,
+        "flips_sha256": "88477c8b9fb240d7a1f4922f8fcf268a4189c3728ab747b97e6235eb59775392"
+      },
+      "neural_network_decoder": {
+        "rescues": 905,
+        "regressions": 668,
+        "before": 11300,
+        "after": 11063,
+        "flips_sha256": "b4523da9878bb9b84f2daf028eb19413befd63919aa2adf1cc6cdc2f73a1cae9"
+      },
+      "calibrated_simplex": 11206,
+      "calibrated_full_posterior": 11151
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r19",
+      "posterior_max_error": [
+        1.1057599280661634e-11,
+        1.289125611814157e-10,
+        7.349548053481314e-11,
+        7.601391738276675e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 489,
+        "regressions": 477,
+        "before": 11632,
+        "after": 11620,
+        "flips_sha256": "3e06c4bcb08963af9e782a81de3450172e40fc1312ed99bc759cce512942e252"
+      },
+      "neural_network_decoder": {
+        "rescues": 1047,
+        "regressions": 941,
+        "before": 11697,
+        "after": 11591,
+        "flips_sha256": "bce857d6457a6debd377649661820c04df2f23d4eb3541bacfb5acc0b1a39c1d"
+      },
+      "calibrated_simplex": 11992,
+      "calibrated_full_posterior": 11737
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r20",
+      "posterior_max_error": [
+        1.0660958227326489e-11,
+        1.4042134122149719e-10,
+        1.3092624207011738e-10,
+        6.6069372195443066e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 443,
+        "regressions": 368,
+        "before": 12099,
+        "after": 12024,
+        "flips_sha256": "882a141677d5a1d4e7464b91525593a60c8bb3d61bed4f5813c3e735a9748ac4"
+      },
+      "neural_network_decoder": {
+        "rescues": 894,
+        "regressions": 687,
+        "before": 12358,
+        "after": 12151,
+        "flips_sha256": "8458d6e200299f70034cfe2c2d3427d65f1d4087ae86669761e4be5fcc44ff69"
+      },
+      "calibrated_simplex": 12414,
+      "calibrated_full_posterior": 12202
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r21",
+      "posterior_max_error": [
+        1.2512782476825635e-11,
+        1.2596021448096906e-10,
+        2.2023857737529795e-10,
+        2.0995427618686335e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 531,
+        "regressions": 452,
+        "before": 12097,
+        "after": 12018,
+        "flips_sha256": "812cd877d5c56f1609ec005d0768490c63b839fc3c7fecee4adee4c379a9d457"
+      },
+      "neural_network_decoder": {
+        "rescues": 1038,
+        "regressions": 823,
+        "before": 12350,
+        "after": 12135,
+        "flips_sha256": "13034c172ced44afb9f2070f75e6dade7e3b2ae243bedcd7c3a3801d20ce61ee"
+      },
+      "calibrated_simplex": 12361,
+      "calibrated_full_posterior": 12102
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r23",
+      "posterior_max_error": [
+        1.4273193738034706e-11,
+        9.402717493500745e-11,
+        9.708861492541132e-11,
+        6.197320434608855e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 610,
+        "regressions": 621,
+        "before": 13586,
+        "after": 13597,
+        "flips_sha256": "ef2ca3097dbd6ee2763cedd1bdf754598edf36d47f8501ed4fa026dd292987ce"
+      },
+      "neural_network_decoder": {
+        "rescues": 1211,
+        "regressions": 976,
+        "before": 13881,
+        "after": 13646,
+        "flips_sha256": "459ce1c3b023ba302cf3910666cf7cc6c9244a796aaa6ddc47e40352cb997dfd"
+      },
+      "calibrated_simplex": 13844,
+      "calibrated_full_posterior": 13627
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r25",
+      "posterior_max_error": [
+        1.0333289779396182e-11,
+        1.1597395266349508e-10,
+        1.0486606027981793e-10,
+        1.1112055720019498e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 656,
+        "regressions": 615,
+        "before": 13925,
+        "after": 13884,
+        "flips_sha256": "21edc6275a9055656c1fc3c2488b4345f0fb2d44954a29d79894d94c86402167"
+      },
+      "neural_network_decoder": {
+        "rescues": 1253,
+        "regressions": 1069,
+        "before": 14158,
+        "after": 13974,
+        "flips_sha256": "504b6021f1e588e3f3fcebe090a6a18dfe64bf46eb9caab2775f9317b0367dab"
+      },
+      "calibrated_simplex": 14200,
+      "calibrated_full_posterior": 14029
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r27",
+      "posterior_max_error": [
+        1.0540734951547392e-11,
+        9.487814700559483e-11,
+        1.224915724407083e-10,
+        1.1117579079567008e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 753,
+        "regressions": 766,
+        "before": 14872,
+        "after": 14885,
+        "flips_sha256": "59b5d1f0a73687e4b4f9d56819d40880a9da871be08ce39e668df91e0e0d1dc1"
+      },
+      "neural_network_decoder": {
+        "rescues": 1447,
+        "regressions": 1234,
+        "before": 15227,
+        "after": 15014,
+        "flips_sha256": "04e649fe1ff7f7789c60386d24f801666d7afa7e76b66d21e076f32d4566fc47"
+      },
+      "calibrated_simplex": 15253,
+      "calibrated_full_posterior": 15039
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r29",
+      "posterior_max_error": [
+        1.3120116104659019e-11,
+        9.252953958593935e-11,
+        1.3810334820174575e-10,
+        9.982958903975714e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 890,
+        "regressions": 786,
+        "before": 15222,
+        "after": 15118,
+        "flips_sha256": "aaef2b31d042c8132ae25e9b4c68b0c3e6cf8d7980c059efbf0859d7c67ee8ab"
+      },
+      "neural_network_decoder": {
+        "rescues": 1484,
+        "regressions": 1278,
+        "before": 15363,
+        "after": 15157,
+        "flips_sha256": "ec0f52fb6566c3ae63ea46fda061e41ab4aa041f0fd4ca346d5f7c1961ea970f"
+      },
+      "calibrated_simplex": 15390,
+      "calibrated_full_posterior": 15222
+    },
+    {
+      "run": "dataset_3/d3_west/X/r03",
+      "posterior_max_error": [
+        7.677525282190345e-12,
+        6.696873611211629e-11,
+        8.408572449436491e-11,
+        2.220151146259397e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 139,
+        "regressions": 89,
+        "before": 3889,
+        "after": 3839,
+        "flips_sha256": "f89f8c09712284024b59a300baa652db39119390f83c88a9d167f828b64403a0"
+      },
+      "neural_network_decoder": {
+        "rescues": 104,
+        "regressions": 87,
+        "before": 3647,
+        "after": 3630,
+        "flips_sha256": "cca980563491d5d41412dd619c686b3257ca28c11744c41ccaff3fce75c87c1d"
+      },
+      "calibrated_simplex": 3957,
+      "calibrated_full_posterior": 3918
+    },
+    {
+      "run": "dataset_3/d3_west/X/r05",
+      "posterior_max_error": [
+        1.0958289831108914e-11,
+        5.983291639921617e-11,
+        7.550021718927269e-11,
+        7.72035213536526e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 408,
+        "regressions": 325,
+        "before": 4187,
+        "after": 4104,
+        "flips_sha256": "792f8f424f852a640eaef2ec3e888fed2a205c62b7701e507b2210cebcaaa7e8"
+      },
+      "neural_network_decoder": {
+        "rescues": 356,
+        "regressions": 320,
+        "before": 4133,
+        "after": 4097,
+        "flips_sha256": "621c229d0b78389558dc002e01464b92fc20f4efa5292cd90c6379ee50006d01"
+      },
+      "calibrated_simplex": 4355,
+      "calibrated_full_posterior": 4171
+    },
+    {
+      "run": "dataset_3/d3_west/X/r07",
+      "posterior_max_error": [
+        2.5540181081140645e-11,
+        1.495367649151369e-10,
+        1.4263784597901008e-10,
+        9.76286412823768e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 483,
+        "regressions": 352,
+        "before": 5668,
+        "after": 5537,
+        "flips_sha256": "911b18ba7f4d67b74fbef756f6d25145612abecf6582407f5d1776ea1dbab7dd"
+      },
+      "neural_network_decoder": {
+        "rescues": 446,
+        "regressions": 359,
+        "before": 5564,
+        "after": 5477,
+        "flips_sha256": "15a4eb5c6083b5c9f0f0cdf5faa7cd06a06b700b86e2d13df3e124270c7b070a"
+      },
+      "calibrated_simplex": 5789,
+      "calibrated_full_posterior": 5606
+    },
+    {
+      "run": "dataset_3/d3_west/X/r09",
+      "posterior_max_error": [
+        1.3104732576874056e-11,
+        9.302389414322931e-11,
+        9.32895427574465e-11,
+        1.613437161651632e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 404,
+        "regressions": 376,
+        "before": 5655,
+        "after": 5627,
+        "flips_sha256": "68de0066154a4462f60287b552ca9e6d34aeb4cbeb4e8b07f611503c392f7a0c"
+      },
+      "neural_network_decoder": {
+        "rescues": 362,
+        "regressions": 333,
+        "before": 5623,
+        "after": 5594,
+        "flips_sha256": "61086a7b6e346148bf338f0cd8a943188f481de47b06a777864ac60ef4d21eff"
+      },
+      "calibrated_simplex": 6032,
+      "calibrated_full_posterior": 5753
+    },
+    {
+      "run": "dataset_3/d3_west/X/r11",
+      "posterior_max_error": [
+        1.5778156559065337e-11,
+        1.5362947025643336e-10,
+        9.014662627482295e-11,
+        9.941950041003622e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 608,
+        "regressions": 604,
+        "before": 9471,
+        "after": 9467,
+        "flips_sha256": "f5b59c8c5d974ae5b4a2991afed37d420cd9058272ef9dc88628eaf0edfe73d0"
+      },
+      "neural_network_decoder": {
+        "rescues": 471,
+        "regressions": 572,
+        "before": 9272,
+        "after": 9373,
+        "flips_sha256": "64f51f19ea782affbe48d18e73c88f4dfbc8f26dfe4725e3e195add754028a38"
+      },
+      "calibrated_simplex": 9899,
+      "calibrated_full_posterior": 9631
+    },
+    {
+      "run": "dataset_3/d3_west/X/r13",
+      "posterior_max_error": [
+        1.211347688823139e-11,
+        3.813848716005541e-10,
+        1.072924388223484e-10,
+        1.3283124600249607e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 706,
+        "regressions": 618,
+        "before": 9970,
+        "after": 9882,
+        "flips_sha256": "0a09d88a26d1bf15b1c604756a9f8a3cd2aea89969bb11aeb5cb81074f92e7f8"
+      },
+      "neural_network_decoder": {
+        "rescues": 599,
+        "regressions": 603,
+        "before": 9781,
+        "after": 9785,
+        "flips_sha256": "08e8e1819661f8a5efb218853f47c1375acfce6309539286432b5bbb525a4b63"
+      },
+      "calibrated_simplex": 10270,
+      "calibrated_full_posterior": 9979
+    },
+    {
+      "run": "dataset_3/d3_west/X/r15",
+      "posterior_max_error": [
+        1.842519192774006e-11,
+        1.8527845924154462e-10,
+        2.3620757433340245e-10,
+        9.648143395324382e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 800,
+        "regressions": 735,
+        "before": 10397,
+        "after": 10332,
+        "flips_sha256": "0a3bafa00e2499c750ee5b0b20657314c61c08855bbec223f540f8868f43f3e9"
+      },
+      "neural_network_decoder": {
+        "rescues": 659,
+        "regressions": 665,
+        "before": 10364,
+        "after": 10370,
+        "flips_sha256": "047f296f433339efc5a496bec7f5a45040f4bb776e42000a245c387420e16400"
+      },
+      "calibrated_simplex": 10603,
+      "calibrated_full_posterior": 10393
+    },
+    {
+      "run": "dataset_3/d3_west/X/r17",
+      "posterior_max_error": [
+        1.7671628049775734e-11,
+        1.9243473481367346e-10,
+        1.415641492918951e-10,
+        1.2491646605994333e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 724,
+        "regressions": 660,
+        "before": 10275,
+        "after": 10211,
+        "flips_sha256": "fc800f53fca16e06c7792ce861ab7e3555dd9f46dcf17b1b9ff0f95a2b36de9b"
+      },
+      "neural_network_decoder": {
+        "rescues": 651,
+        "regressions": 678,
+        "before": 10137,
+        "after": 10164,
+        "flips_sha256": "627caf0681a396c08a490661f1443d64f21de49f8c2ba22a520c817a530bc604"
+      },
+      "calibrated_simplex": 10646,
+      "calibrated_full_posterior": 10317
+    },
+    {
+      "run": "dataset_3/d3_west/X/r19",
+      "posterior_max_error": [
+        2.6276245068679316e-11,
+        1.3876966242776234e-10,
+        8.985384658544149e-11,
+        1.288681661382185e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1089,
+        "regressions": 985,
+        "before": 14084,
+        "after": 13980,
+        "flips_sha256": "07e816ac92fa29fa2b6fa348388f6d890b936ce92bd3128e19de4e1ca214979b"
+      },
+      "neural_network_decoder": {
+        "rescues": 916,
+        "regressions": 917,
+        "before": 13969,
+        "after": 13970,
+        "flips_sha256": "94448f4639e5fbca799cdef214702aebaaae5aedf4f48932910fa07cece92e3c"
+      },
+      "calibrated_simplex": 14569,
+      "calibrated_full_posterior": 14221
+    },
+    {
+      "run": "dataset_3/d3_west/X/r20",
+      "posterior_max_error": [
+        1.086557926965881e-11,
+        3.0801196142238307e-10,
+        8.837713894038757e-11,
+        1.6145307313308876e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 620,
+        "regressions": 582,
+        "before": 11803,
+        "after": 11765,
+        "flips_sha256": "1067b15ab82ccf6188bde17e5ba87b45e52a797b97f0a286554a26c5d017d992"
+      },
+      "neural_network_decoder": {
+        "rescues": 479,
+        "regressions": 550,
+        "before": 11655,
+        "after": 11726,
+        "flips_sha256": "6d44bce56412fa545a72be7394fba4a7fe82d937655f0be011281e12f2c8ce98"
+      },
+      "calibrated_simplex": 12216,
+      "calibrated_full_posterior": 11888
+    },
+    {
+      "run": "dataset_3/d3_west/X/r21",
+      "posterior_max_error": [
+        1.5055678925790517e-11,
+        2.5549629079080205e-10,
+        9.021933200514809e-11,
+        2.7523094914272406e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 982,
+        "regressions": 817,
+        "before": 13564,
+        "after": 13399,
+        "flips_sha256": "4e5719cdde4b748c1669b5062fd0784e6312213de2b503e390631189f01385d0"
+      },
+      "neural_network_decoder": {
+        "rescues": 867,
+        "regressions": 833,
+        "before": 13370,
+        "after": 13336,
+        "flips_sha256": "17842357ca93b3e81c206726b13d6857d9979040b94064afbb127ed7f9cb0b76"
+      },
+      "calibrated_simplex": 13944,
+      "calibrated_full_posterior": 13423
+    },
+    {
+      "run": "dataset_3/d3_west/X/r23",
+      "posterior_max_error": [
+        9.912032999936926e-12,
+        1.3415135668992662e-10,
+        1.2525946946340127e-10,
+        8.165232379120368e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1039,
+        "regressions": 871,
+        "before": 15628,
+        "after": 15460,
+        "flips_sha256": "bc6652e4ca16c6177717b73e398c73a970e276b3f81e8afcb413a120f93da22b"
+      },
+      "neural_network_decoder": {
+        "rescues": 920,
+        "regressions": 849,
+        "before": 15412,
+        "after": 15341,
+        "flips_sha256": "ab9391460418247cac62de12b1d358a5ef00c3ba3d1d2a56988e46377a454622"
+      },
+      "calibrated_simplex": 15783,
+      "calibrated_full_posterior": 15522
+    },
+    {
+      "run": "dataset_3/d3_west/X/r25",
+      "posterior_max_error": [
+        1.136432614678995e-11,
+        2.0234419695341899e-10,
+        1.0495526669984656e-10,
+        1.1086569162710447e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1188,
+        "regressions": 962,
+        "before": 15894,
+        "after": 15668,
+        "flips_sha256": "86e2d0aaaf92f949f793005d42668f6cc2cf629f531d8618f3b6e33bb757e9df"
+      },
+      "neural_network_decoder": {
+        "rescues": 1042,
+        "regressions": 956,
+        "before": 15592,
+        "after": 15506,
+        "flips_sha256": "2755b2cc8fb861035772f2978b98bd282534eccae19b19d4edd4f80f21cb51fc"
+      },
+      "calibrated_simplex": 15862,
+      "calibrated_full_posterior": 15601
+    },
+    {
+      "run": "dataset_3/d3_west/X/r27",
+      "posterior_max_error": [
+        1.7551807229843064e-11,
+        1.920572728630887e-10,
+        8.474204671315988e-11,
+        1.3671952459048953e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1290,
+        "regressions": 1123,
+        "before": 15136,
+        "after": 14969,
+        "flips_sha256": "3d0ea5cb79c46a66a8977938681be93286173f3ec7cc384b8d851fc10bd65608"
+      },
+      "neural_network_decoder": {
+        "rescues": 1173,
+        "regressions": 1087,
+        "before": 14942,
+        "after": 14856,
+        "flips_sha256": "7d610f7d21a3c6b8f41816f8b73367854301c2cfc2a5f2c07f0886c5f28d1126"
+      },
+      "calibrated_simplex": 15585,
+      "calibrated_full_posterior": 15058
+    },
+    {
+      "run": "dataset_3/d3_west/X/r29",
+      "posterior_max_error": [
+        1.164644769513501e-11,
+        1.239536945307762e-10,
+        1.0488565571620256e-10,
+        1.0517420268030264e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 1279,
+        "regressions": 1142,
+        "before": 16361,
+        "after": 16224,
+        "flips_sha256": "97f962237798694ef6c92f224a8531993424a8cc882d9211935df8ac84b6a2ac"
+      },
+      "neural_network_decoder": {
+        "rescues": 1198,
+        "regressions": 1104,
+        "before": 16295,
+        "after": 16201,
+        "flips_sha256": "b96868f9bf0cc6063672a0760e9652e52223045f1634cd59a4a327c20b8b7ddf"
+      },
+      "calibrated_simplex": 16711,
+      "calibrated_full_posterior": 16232
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r03",
+      "posterior_max_error": [
+        9.906353515276578e-12,
+        8.348578772743309e-11,
+        7.490047471137018e-11,
+        7.63075713727801e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 35,
+        "regressions": 39,
+        "before": 1781,
+        "after": 1785,
+        "flips_sha256": "a2ee93b7fce78e5dfdb74f0bd64369979863a41b8ba4f2808fa48012e3f8353c"
+      },
+      "neural_network_decoder": {
+        "rescues": 32,
+        "regressions": 37,
+        "before": 1747,
+        "after": 1752,
+        "flips_sha256": "62ce7b0b67ab9621e24ba4e39ca4e507cf75ab9ba0f24cf32d747b2787075853"
+      },
+      "calibrated_simplex": 1862,
+      "calibrated_full_posterior": 1812
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r05",
+      "posterior_max_error": [
+        1.6285490317402562e-11,
+        1.3109316410186977e-10,
+        7.039013816267925e-11,
+        7.2326823349899705e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 116,
+        "regressions": 124,
+        "before": 3113,
+        "after": 3121,
+        "flips_sha256": "dcef41dec18a38a27222cebed385fa809c12a9a01544513dfc869134c00f7c41"
+      },
+      "neural_network_decoder": {
+        "rescues": 89,
+        "regressions": 113,
+        "before": 3050,
+        "after": 3074,
+        "flips_sha256": "82c03f357025c24310511d1f91f7512a6dbef529b6379fe460282985f93cf61c"
+      },
+      "calibrated_simplex": 3319,
+      "calibrated_full_posterior": 3215
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r07",
+      "posterior_max_error": [
+        1.347233435922135e-11,
+        2.2440091451692012e-10,
+        1.8237600318826708e-10,
+        9.994394201129353e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 191,
+        "regressions": 140,
+        "before": 4573,
+        "after": 4522,
+        "flips_sha256": "a4271bcf23901fa644164af44a05b5e73fb38cc21251d7deb3bcd0116bacee44"
+      },
+      "neural_network_decoder": {
+        "rescues": 142,
+        "regressions": 130,
+        "before": 4506,
+        "after": 4494,
+        "flips_sha256": "2276ec4685ebb0a9ca177ddf9ce816280434e69ed01af900466a0c9152193e6e"
+      },
+      "calibrated_simplex": 4685,
+      "calibrated_full_posterior": 4572
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r09",
+      "posterior_max_error": [
+        9.338071982334384e-12,
+        1.3069306747937048e-10,
+        1.8095297482645378e-10,
+        8.816211649609329e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 215,
+        "regressions": 168,
+        "before": 5378,
+        "after": 5331,
+        "flips_sha256": "e7816fa1187964bed02f7132402a2db538fa1d42bc7e94c1118a04b89269ff68"
+      },
+      "neural_network_decoder": {
+        "rescues": 167,
+        "regressions": 147,
+        "before": 5295,
+        "after": 5275,
+        "flips_sha256": "c0d8cebf95661ed72c80127f7b557a1a1727bc8d62d907d40d7b7f009ee097a8"
+      },
+      "calibrated_simplex": 5467,
+      "calibrated_full_posterior": 5360
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r11",
+      "posterior_max_error": [
+        1.3186729486136528e-11,
+        1.305719976585351e-10,
+        1.6642398570354544e-10,
+        1.6036616479198074e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 266,
+        "regressions": 217,
+        "before": 6759,
+        "after": 6710,
+        "flips_sha256": "ebf8beebfd456c2f3461b4a66dbb6274d7ca10c3404d6fa48a633fc35c7188a3"
+      },
+      "neural_network_decoder": {
+        "rescues": 227,
+        "regressions": 194,
+        "before": 6691,
+        "after": 6658,
+        "flips_sha256": "7e32413fc111fbc8dca2192ac67acdabee0d2e72fc27187a2f2a4f7fbfbaeafe"
+      },
+      "calibrated_simplex": 6961,
+      "calibrated_full_posterior": 6771
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r13",
+      "posterior_max_error": [
+        1.9619944557902613e-11,
+        1.6189116713860585e-10,
+        1.7333117580120572e-10,
+        1.0726530774718412e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 293,
+        "regressions": 245,
+        "before": 7464,
+        "after": 7416,
+        "flips_sha256": "9f4b97c27373489f8332de213367dbf23bf9c969debf565f3161d06b618b7d10"
+      },
+      "neural_network_decoder": {
+        "rescues": 225,
+        "regressions": 224,
+        "before": 7376,
+        "after": 7375,
+        "flips_sha256": "65a7f3b717fbefff8af67010caad7c4edb0c11a2a89f58b12d0cc1ac4e592eca"
+      },
+      "calibrated_simplex": 7712,
+      "calibrated_full_posterior": 7517
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r15",
+      "posterior_max_error": [
+        9.609091300433192e-12,
+        1.9362872416550658e-10,
+        1.6485973697299983e-10,
+        1.546052175172008e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 315,
+        "regressions": 287,
+        "before": 8221,
+        "after": 8193,
+        "flips_sha256": "ead196864b6d18092e2fc8899c72715e7af4a287dbf40fb3c323d0ec81457bff"
+      },
+      "neural_network_decoder": {
+        "rescues": 226,
+        "regressions": 236,
+        "before": 8115,
+        "after": 8125,
+        "flips_sha256": "61af6a695bdac815d012139bd2a7e04852928078cc0a36ee374bf42d44f50105"
+      },
+      "calibrated_simplex": 8496,
+      "calibrated_full_posterior": 8245
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r17",
+      "posterior_max_error": [
+        1.3732959214252105e-11,
+        1.6890333576213834e-10,
+        1.5002982189926684e-10,
+        6.947997732709155e-12
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 345,
+        "regressions": 321,
+        "before": 9276,
+        "after": 9252,
+        "flips_sha256": "915d481073374a4840d7737f5928eb2d497c7eccae0e63c14c2723ef826530c8"
+      },
+      "neural_network_decoder": {
+        "rescues": 263,
+        "regressions": 284,
+        "before": 9158,
+        "after": 9179,
+        "flips_sha256": "b9aeb480dccd5b43e7f35040950fdc9187b29b334cd7c6460598a1e5950a4791"
+      },
+      "calibrated_simplex": 9508,
+      "calibrated_full_posterior": 9264
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r19",
+      "posterior_max_error": [
+        1.2124259929358061e-11,
+        1.9077084356666774e-10,
+        1.7603097451912575e-10,
+        1.2305057146833054e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 357,
+        "regressions": 315,
+        "before": 9907,
+        "after": 9865,
+        "flips_sha256": "59cd5d974d00dccf95e62a570f275897aaa849a9d66808bb06b7e921b69a17ac"
+      },
+      "neural_network_decoder": {
+        "rescues": 273,
+        "regressions": 284,
+        "before": 9815,
+        "after": 9826,
+        "flips_sha256": "88cbd808ebe0949edeb9bc27ae0669ee99d1f1b37c7d1c901d2eb0efb37e14ae"
+      },
+      "calibrated_simplex": 10112,
+      "calibrated_full_posterior": 9897
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r20",
+      "posterior_max_error": [
+        2.0225765506864946e-11,
+        2.6884507120517043e-10,
+        1.3313405933246258e-10,
+        1.3289438993702163e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 350,
+        "regressions": 350,
+        "before": 10223,
+        "after": 10223,
+        "flips_sha256": "20238289c9d3f54794f74ee525ea51b880c12e3def91a025eb025edfbe1cdc88"
+      },
+      "neural_network_decoder": {
+        "rescues": 263,
+        "regressions": 293,
+        "before": 10124,
+        "after": 10154,
+        "flips_sha256": "02baec78bc8733007df88c6f73ffe9b6d549ba85d51d1bca3e6da6b47eb13ef4"
+      },
+      "calibrated_simplex": 10565,
+      "calibrated_full_posterior": 10261
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r21",
+      "posterior_max_error": [
+        1.8618079300480872e-11,
+        1.1983608549925862e-10,
+        1.2928758064134627e-10,
+        1.2075300828695568e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 524,
+        "regressions": 435,
+        "before": 11053,
+        "after": 10964,
+        "flips_sha256": "3f6d0b963cc5059349b2edc8280274da58bed821922fe927a3bdb462b79683e8"
+      },
+      "neural_network_decoder": {
+        "rescues": 413,
+        "regressions": 383,
+        "before": 10892,
+        "after": 10862,
+        "flips_sha256": "02daaedb42acfac8a42267c5d1934e1a6c555b3808b8f32e3ac3e9d0e494ce3f"
+      },
+      "calibrated_simplex": 11270,
+      "calibrated_full_posterior": 11010
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r23",
+      "posterior_max_error": [
+        1.7169543564676815e-11,
+        1.2494880130553554e-10,
+        1.2272544092084559e-10,
+        1.0275114092905824e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 586,
+        "regressions": 534,
+        "before": 11939,
+        "after": 11887,
+        "flips_sha256": "d3bde96ef5cfff869307bb4116fbf66cf23f9f02d276bf29adb754f60257f03f"
+      },
+      "neural_network_decoder": {
+        "rescues": 491,
+        "regressions": 489,
+        "before": 11830,
+        "after": 11828,
+        "flips_sha256": "18cd7815647a113afa893f894d9ec7320c30863f5a3fb0ef7dded4ae4bb1d852"
+      },
+      "calibrated_simplex": 12235,
+      "calibrated_full_posterior": 11910
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r25",
+      "posterior_max_error": [
+        1.4901579969972545e-11,
+        1.9551271712714424e-10,
+        1.6316481499245583e-10,
+        1.0110050166836637e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 620,
+        "regressions": 525,
+        "before": 12395,
+        "after": 12300,
+        "flips_sha256": "9978f628199228f3e1d7d20e901914ed3141a894600b4f7e31da2ff3341bf9bc"
+      },
+      "neural_network_decoder": {
+        "rescues": 515,
+        "regressions": 463,
+        "before": 12332,
+        "after": 12280,
+        "flips_sha256": "caa13d1d6641e618461d553df727f95c9d6d2a7eecee69a6d37212551e5796a5"
+      },
+      "calibrated_simplex": 12655,
+      "calibrated_full_posterior": 12322
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r27",
+      "posterior_max_error": [
+        1.8145901448107793e-11,
+        1.9010387708462417e-10,
+        1.7042314781612333e-10,
+        1.1798700905174542e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 615,
+        "regressions": 584,
+        "before": 13067,
+        "after": 13036,
+        "flips_sha256": "3b17e31846e75e3ff0de0caae9e3c33c91fce172a6b68c4a5b04af36e120f9e4"
+      },
+      "neural_network_decoder": {
+        "rescues": 486,
+        "regressions": 533,
+        "before": 12927,
+        "after": 12974,
+        "flips_sha256": "45ebdaa6af66fef6633cb9fecc3ca05db79470ba92ed18b43e16461449e2646c"
+      },
+      "calibrated_simplex": 13370,
+      "calibrated_full_posterior": 13102
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r29",
+      "posterior_max_error": [
+        2.0113515020181438e-11,
+        1.7591583745257822e-10,
+        1.1778627032055233e-10,
+        1.3155241652962335e-11
+      ],
+      "neural_network_decoder_even_odd": {
+        "rescues": 678,
+        "regressions": 629,
+        "before": 13545,
+        "after": 13496,
+        "flips_sha256": "9819d704a28fa3146424b7feb0d338c49c870349cf67a5662111a8f584c6b980"
+      },
+      "neural_network_decoder": {
+        "rescues": 525,
+        "regressions": 576,
+        "before": 13339,
+        "after": 13390,
+        "flips_sha256": "e2ccefd761456c1713db1465c44fe08c1f4fe8c9e427caa9c7ab754568600ee8"
+      },
+      "calibrated_simplex": 13852,
+      "calibrated_full_posterior": 13545
+    }
+  ]
+}

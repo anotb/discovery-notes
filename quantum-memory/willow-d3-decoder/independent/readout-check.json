@@ -1,0 +1,455 @@
+{
+  "runs": {
+    "d3_east/X/r03": {
+      "physical_readouts": "780c37a183b99dabf31eb9958b52ac00cc7394626397bd48db289b70f7cbe905",
+      "outcomes": "cc4d8c3e41c69aae9b65ba5c6c14f09c17289018843189d6de16cc4e15ffb55a",
+      "raw_one_fraction": 0.21606
+    },
+    "d3_east/X/r05": {
+      "physical_readouts": "5c2cfa706b2a29a0e0b61081edb49af29e30ab522c0e8b461f29eaef83b73c71",
+      "outcomes": "63dc87a9cdf236739d49e032ec4f54b7b115368777eafa93b67e0934521a170f",
+      "raw_one_fraction": 0.28218
+    },
+    "d3_east/X/r07": {
+      "physical_readouts": "c0af37d448d8b8848fbb7ac9c5bac13c181ca63c8b878b8f0821fa2557f77f38",
+      "outcomes": "a09741af799e9bf5b10ecb5eb0754f6ddbc85a7f2bba4c5743ffcc7e50f4b6c2",
+      "raw_one_fraction": 0.35404
+    },
+    "d3_east/X/r09": {
+      "physical_readouts": "fb8a99810e5bd2f874367cebf2d7d38ed8e965ce6ad10826f5d1faa5523ec448",
+      "outcomes": "71f4a5706f9747e75520aa60fde60787350108aa2aa009ccb6eb6f4c7492e5a3",
+      "raw_one_fraction": 0.37128
+    },
+    "d3_east/X/r11": {
+      "physical_readouts": "13d55fe95f0386f34f15fcde10a79a9702ca472aee4f637471d7881e2bae4be5",
+      "outcomes": "a03d2b126de7fff5e2b14da8db1ac957fc98bb9ec96e296b84129a2fffcb5a76",
+      "raw_one_fraction": 0.42416
+    },
+    "d3_east/X/r13": {
+      "physical_readouts": "3cea16036724ddac6fdadcf3270bfea49446253c2961016dc2b086319f0d4112",
+      "outcomes": "ab6001b8f41ac6f2caa02303b935583e8fb9769a4d56918d4ba231c9fc74031f",
+      "raw_one_fraction": 0.46278
+    },
+    "d3_east/X/r15": {
+      "physical_readouts": "63e54b6a3f4ae91ead7c29ea645a4b1a159fc513df51e6f95d9b7b93aa876b94",
+      "outcomes": "3fbac9fc736561af93a81f40f4a8573ba7dcc8fbe8350498f1316c44e2078096",
+      "raw_one_fraction": 0.45106
+    },
+    "d3_east/X/r17": {
+      "physical_readouts": "de700d6285e713d76a8e2d44f468cba78074ab97fc06fcca68b059d0ec28ce3f",
+      "outcomes": "a1efd89d81429977538dd2b015c22979b2cc3ff83dc5fdda69530df71add6601",
+      "raw_one_fraction": 0.46918
+    },
+    "d3_east/X/r19": {
+      "physical_readouts": "d4861433eb55a34ab580f2b85e5cb271747d6541f36ad5ad74156b071afcb19e",
+      "outcomes": "c756375aba968d41c789de22fb8724e04357441357d4705dff7ec7f94bcee29b",
+      "raw_one_fraction": 0.46754
+    },
+    "d3_east/X/r20": {
+      "physical_readouts": "80ac5d90835f4fed02f00ce0ee1a45131b460176415b98b412cf04cd94966e38",
+      "outcomes": "5a33a72d067afd29adf163b83a355e8e9c5a9a198acede3010c6dc984d3f350c",
+      "raw_one_fraction": 0.5194
+    },
+    "d3_east/X/r21": {
+      "physical_readouts": "a4efaff4c8523d0b2ef2f9913c42b73cacad5e9ee035ebecafbb3df0e8cb3188",
+      "outcomes": "c4350c9b1a5fca114b46cf7819df1f8ff6f98a5fb5df05b46387911d4b128d21",
+      "raw_one_fraction": 0.48332
+    },
+    "d3_east/X/r23": {
+      "physical_readouts": "5120eb5d90e9764a981e90e1b3eae56ba49edabe57a22cd3b0616bfcfeb45f9a",
+      "outcomes": "277b8247ef9f746ff160193c80764b99a5d47c48a6b4ed8405405a87f6c018b3",
+      "raw_one_fraction": 0.48828
+    },
+    "d3_east/X/r25": {
+      "physical_readouts": "de02d4de6fb80b781afb4c6048c52da64db7e56e0e7160a8f555ea7dcc4c897a",
+      "outcomes": "ef0263b09ffde2526b32668d9c1306a7083ff4cb023739f30e8e26ceae46dab3",
+      "raw_one_fraction": 0.48604
+    },
+    "d3_east/X/r27": {
+      "physical_readouts": "e1d46bbd27bcc1ee9b5f8fb0461f9dea12cc93e97ec6c526046598665cb4bef3",
+      "outcomes": "a8aaf0174f5a8fe46f298176aa9c190168d761cf25ebff97568f52cee9f88ce2",
+      "raw_one_fraction": 0.49344
+    },
+    "d3_east/X/r29": {
+      "physical_readouts": "54ee7d96121499686668e5f15aaac0fe1e5a877c26e1de32026b6a44ff8c7596",
+      "outcomes": "7d26d2dbacc9226c646943fbea213839548a9645b73da3d0465a2ee835d46aec",
+      "raw_one_fraction": 0.49494
+    },
+    "d3_east/Z/r03": {
+      "physical_readouts": "bc448cebadc4842b590c0ce37cbf07f97f4e79d381614c7f6c37517fa4e9f276",
+      "outcomes": "7c2220d9af926460da3e5ff1ab4dc3b8913b120c02aec43752ade4506a10d068",
+      "raw_one_fraction": 0.1877
+    },
+    "d3_east/Z/r05": {
+      "physical_readouts": "91fd0ef13d78637c713200fb10cb1bc8c496f7f806ef664d343d79e32f1c88a6",
+      "outcomes": "f323b291c129fcb56d938c01ef4c86ed778f3114c0bf1e07ca947d1612b535e6",
+      "raw_one_fraction": 0.27364
+    },
+    "d3_east/Z/r07": {
+      "physical_readouts": "ab6b5aef8c268884e58a65a40ddc981ef49836e16fd9d5c40844e73a449ed33c",
+      "outcomes": "46ba0857afbfc9cb6af3eef9fa87a5ae86c4411a57a2137c70517bb483d4f7ae",
+      "raw_one_fraction": 0.3366
+    },
+    "d3_east/Z/r09": {
+      "physical_readouts": "13b2fca38a5d8328d4fd783080066c1c0deb17d649e120d0af4594809c53ea10",
+      "outcomes": "4b25f8c998f0f73d87a5fec774c4d8f586475d8a8785908d97d17d48d72f2140",
+      "raw_one_fraction": 0.37672
+    },
+    "d3_east/Z/r11": {
+      "physical_readouts": "2558373dfc5766964e417ac584490fdbfbb7447f79c9269bb5fd36be52ef89f1",
+      "outcomes": "e38ac84b8fdd569240b34c3502bdd653925f0b088a28704410207731a4913ef8",
+      "raw_one_fraction": 0.40294
+    },
+    "d3_east/Z/r13": {
+      "physical_readouts": "46207e0176340110df2345957fab5577f2c376021bf9b5cc6607baeec1d6dbd7",
+      "outcomes": "788dfad28353a76ed9c7979d94038382ea9c64351299a58d7fea8fa8951f8cdc",
+      "raw_one_fraction": 0.43192
+    },
+    "d3_east/Z/r15": {
+      "physical_readouts": "6eb8f488516ec929f84033b000d8c553665da3bfb68ee6da4954341fe8351c30",
+      "outcomes": "a8ad977cb1e6f664763dc60b9526c3bb5bd9cc42adec47736abc3936f0814269",
+      "raw_one_fraction": 0.44584
+    },
+    "d3_east/Z/r17": {
+      "physical_readouts": "4c4bddf1180a913fff9605a35e7578a647b8bb24f331ec17ade5f5b9fba24fec",
+      "outcomes": "78acbde9129b151f0bc17a5b42456bbec5202705fb887918d792c17ce41ae40c",
+      "raw_one_fraction": 0.46236
+    },
+    "d3_east/Z/r19": {
+      "physical_readouts": "4dac5a86e61c4cbc1320b46dffb9c5a0f8e7f12fb08440592f37bab920b0aa41",
+      "outcomes": "09a69ac4527ef3ffa6a067276e2fa7ec0c5c5facb91998e7d304405843cb102a",
+      "raw_one_fraction": 0.4734
+    },
+    "d3_east/Z/r20": {
+      "physical_readouts": "758902c114c1a4d2e4b0245454b12ad110b1696dd36c749faaf57a362ee3c61e",
+      "outcomes": "ebda4b8033905b0ccaec1696a6a096021ede9de954d2356fe81c57d9f97b9042",
+      "raw_one_fraction": 0.47972
+    },
+    "d3_east/Z/r21": {
+      "physical_readouts": "effa24e5202022fd938abb853a4efc2115bcc4751f2721c587f99fe1b7c66577",
+      "outcomes": "5f08907862aafcbd1b8cd2374034ee7f332376015a745a690d0bd1df692f0791",
+      "raw_one_fraction": 0.4744
+    },
+    "d3_east/Z/r23": {
+      "physical_readouts": "0c33980ee9787469b54ec7e36ecf5219faaf6b3fa938bda313cba42c2b68ddfe",
+      "outcomes": "dfac56d0a18d6e459b5c797a2766a7946ec346a339d3b3b90cab47a2c3f1db94",
+      "raw_one_fraction": 0.48424
+    },
+    "d3_east/Z/r25": {
+      "physical_readouts": "2e0c6e117c87ef97e8ac30c54eb8808c66eae60af3f4e6e87c45988cc6e17029",
+      "outcomes": "f6bf42e2e37060985efe12539ea2632157dd2bdf7c570bcb528a7e57f2d78ced",
+      "raw_one_fraction": 0.48822
+    },
+    "d3_east/Z/r27": {
+      "physical_readouts": "6c8fc5925a94ec3b63318e5186082b6bc738eaf116ec4e3373c56dd54b500888",
+      "outcomes": "0611f9ddadf0d35fb56548755bf6561947ef4f2d6ad2a5165b231fe4ecc7c6ed",
+      "raw_one_fraction": 0.4936
+    },
+    "d3_east/Z/r29": {
+      "physical_readouts": "de1d841b33238dcf55512aa06a71590c2632c7244bfd3faa24818b685dafb340",
+      "outcomes": "973135725863ff7828fcbf319a5d31f0a57b939a07697aeddf87405d1c7dd794",
+      "raw_one_fraction": 0.49318
+    },
+    "d3_north/X/r03": {
+      "physical_readouts": "5f1fb7fb97352e7f2b511b25287d90e6bcd2fa11ea753c90add17ec9182df226",
+      "outcomes": "64bf22a2e8a4db70da5f1799db1fa61486a67f28a5c2c0a96914dcfed14c0aac",
+      "raw_one_fraction": 0.16808
+    },
+    "d3_north/X/r05": {
+      "physical_readouts": "0a60fde3964c4ce9eb377ac42f4520b04af5dec8b92b88373d23a15e07491a41",
+      "outcomes": "7aa82c30b4f993440a34451d8074d60a299893ff414f222a06f0c9e28582f7cd",
+      "raw_one_fraction": 0.26188
+    },
+    "d3_north/X/r07": {
+      "physical_readouts": "b57cff39914778b163f4aceebbf2663810f4cd44e3bdb86bb35becfbb8f018ab",
+      "outcomes": "1336ca3cc00fa6e7fa3d31f70c999fa596f67e4a31a947ce2a3463b74c23e3b9",
+      "raw_one_fraction": 0.29998
+    },
+    "d3_north/X/r09": {
+      "physical_readouts": "ccf04d96ce02185bf9a9ca35eeed7f63b53c855d339a06fe82909a11687c59f2",
+      "outcomes": "57eeca62a1bbe197fa2e5427d2bcef34512973804a9252353dbf1624b5069a60",
+      "raw_one_fraction": 0.36578
+    },
+    "d3_north/X/r11": {
+      "physical_readouts": "af05eed14899ee1dd6b45c2bda9ff7573accb1ea364921029e4f7bf2b1fa7168",
+      "outcomes": "3a417991be57ad6c8fa8240529d32dc6077dfc060f43e8ad5b03fed383711431",
+      "raw_one_fraction": 0.35488
+    },
+    "d3_north/X/r13": {
+      "physical_readouts": "d9c51a5f0759e3e99c9f62220c3f9499fe2434df39d5acbe6df9795e804ef5dc",
+      "outcomes": "b1163dd02ae6d567f8fd7b66c7a4f4044688c921b472c834f002a18e7ad64fe6",
+      "raw_one_fraction": 0.41042
+    },
+    "d3_north/X/r15": {
+      "physical_readouts": "9bf2ea87454a15c7b73a603aad8088f809abf7ce64d089e6a829263295769d97",
+      "outcomes": "966c09ff1d5db1e659230c2c3cd5d495c36444c0b161914e396b1fefd4b53e3c",
+      "raw_one_fraction": 0.40616
+    },
+    "d3_north/X/r17": {
+      "physical_readouts": "fa0e92d1b425187082cf021dc4d32979d3a348157a3bb3649c856541568512b5",
+      "outcomes": "4da59b134cc35adf79c881a75d9c10846c95d08ceca7a628d8abdd19a529b7e3",
+      "raw_one_fraction": 0.44276
+    },
+    "d3_north/X/r19": {
+      "physical_readouts": "4d196a499b515dd30d6d16458b4cfaec3073e27473c2b83a7fc3b0a1b07b795d",
+      "outcomes": "d89695e1dc07edca194163d797c1ee0b77529d07a5a792d76fb6237661b56c16",
+      "raw_one_fraction": 0.43736
+    },
+    "d3_north/X/r20": {
+      "physical_readouts": "03740e09a91a49bb1fc377019d2c5fd48a6c3e6c632167971a4fa0ed149d2496",
+      "outcomes": "decc45f19c25eeb361ff6d3e9926c5cf622f2606c2aa51eb07b4dfecede1d1d1",
+      "raw_one_fraction": 0.44868
+    },
+    "d3_north/X/r21": {
+      "physical_readouts": "b89d30137ebcaad1151a93bcdf6a136c50ae39a8786714bbfd89be2f44510e59",
+      "outcomes": "34b494da6038acc835becfbc795ba0297bfabd81544c1f5bca755ec648a9c5a9",
+      "raw_one_fraction": 0.45092
+    },
+    "d3_north/X/r23": {
+      "physical_readouts": "4586e4bd34617e2e43d67f2246ed8574e46bd4f2c00a5d50b2d452d8323c4c62",
+      "outcomes": "552bfd7ea6f69bc2ec30af81fda5a66e507d25e029d8c8c1891877ae47569f05",
+      "raw_one_fraction": 0.46024
+    },
+    "d3_north/X/r25": {
+      "physical_readouts": "bd7bbbc201597e29122b696974c007502828edab94c31a54ec5e68afcd0c52aa",
+      "outcomes": "150f9183ba982f1c012d31f7fb3a0e6e8794a912b42d0b6ef42bb06dc35a2762",
+      "raw_one_fraction": 0.47428
+    },
+    "d3_north/X/r27": {
+      "physical_readouts": "6055ab542cb06b0f9a816e210f9bf92b097a220478e94a56cc9fa1681dd13ec5",
+      "outcomes": "ab27e82cf5fe4608dd05d476e991536abcec880fec747471a8c799a104a4269a",
+      "raw_one_fraction": 0.47454
+    },
+    "d3_north/X/r29": {
+      "physical_readouts": "37698857445720e14efb78288de88fb07a3e19ccd2d56ec83a70b89bb160e5aa",
+      "outcomes": "fcd1f9e7144210016a9f71bbae2e0bd84fb72bf18d3770476d0f93521aa5a502",
+      "raw_one_fraction": 0.47928
+    },
+    "d3_north/Z/r03": {
+      "physical_readouts": "1d46de15496befdf8031ce4c23ab126592677344921d8a6225c7ad0fccd79d9a",
+      "outcomes": "d6a22a17e05748e3d21a1697712c0a0d0bc5c20dff9e7bf30d24e3867837b0f9",
+      "raw_one_fraction": 0.15054
+    },
+    "d3_north/Z/r05": {
+      "physical_readouts": "4c681dac64a54b50ff48be77b507d7520139dcb0c9d3e9d83a96b71bc0b0e80e",
+      "outcomes": "08052467f8ce5d55b6772a8bab75a31e7a831b0a76d889489ce6b6577ff33835",
+      "raw_one_fraction": 0.2285
+    },
+    "d3_north/Z/r07": {
+      "physical_readouts": "a1bee27c0b8081c5838c09badf6da677f326aed3e7a31ce62c99fb74178aa163",
+      "outcomes": "1886a9847f781bcd68a2c34901849d581243e910823411dec92d31260da0a76b",
+      "raw_one_fraction": 0.31248
+    },
+    "d3_north/Z/r09": {
+      "physical_readouts": "a45978728137191148deaa30f8013ab7a4402d2f4df77f10e1cdbaef8e84999f",
+      "outcomes": "71736c917cf60cd2c4e77900c03f424ebfea75c9ef6f16bdc6b99040dfb13f1f",
+      "raw_one_fraction": 0.32988
+    },
+    "d3_north/Z/r11": {
+      "physical_readouts": "0ab8b1630150353bc0b02f8931618f5f259c0141ac0f184c110cbe40753c6113",
+      "outcomes": "d0d385517f92d2755ebc0f7326d040c72af80b0a60843609a6364f17404b449f",
+      "raw_one_fraction": 0.37366
+    },
+    "d3_north/Z/r13": {
+      "physical_readouts": "995b1770d839c4da7dede124102f45b3ae25896cf96d2b5af3b413c3607cd6fe",
+      "outcomes": "74375c15b96cb098b1c0063e468be457ea963c4edb2b6829e7e35c3407e64642",
+      "raw_one_fraction": 0.39186
+    },
+    "d3_north/Z/r15": {
+      "physical_readouts": "ccc4958d2269aeb01d3a419d3a157e815ee018d3a26a0d7d82fd99d5402df0dc",
+      "outcomes": "813e9536ffcad1b43b3d5bcfeeb29da0f0fb0855f4ca5336b9d6a9935965bd57",
+      "raw_one_fraction": 0.41898
+    },
+    "d3_north/Z/r17": {
+      "physical_readouts": "c20c33c2eae5388302791c7fc056739b1d38868306ecedb7e7df5be590f22c6c",
+      "outcomes": "3105e44b8432cda2f04b8a871e911f70ce9d731bc6cc89a766ddae2c6cbd47ab",
+      "raw_one_fraction": 0.42872
+    },
+    "d3_north/Z/r19": {
+      "physical_readouts": "f5e8d54434bd35e7e8fc6ff25c2f9a59cba89ac767a449628d372224d43aac0d",
+      "outcomes": "c9be4f3b2a304079fd960c2e61e32bd3a04ffc3a8dce3e30a32dd329577b1708",
+      "raw_one_fraction": 0.45504
+    },
+    "d3_north/Z/r20": {
+      "physical_readouts": "e69ccadecbf60b6d01b1299e28e04a0fa1dc2a19adf768fc1dc2efdb9fe800b5",
+      "outcomes": "fca4069f8888f1afb6143f3398d4ca01a3a706834cc8455ed6d95047eab90711",
+      "raw_one_fraction": 0.45354
+    },
+    "d3_north/Z/r21": {
+      "physical_readouts": "22384868dcc1ec2c7c32201e287acaf19b6d28a06060244367a2049992cf84dd",
+      "outcomes": "6872ba68c228f984848e999055d1c0c3942a532e994d3eb2212805cc67af06c4",
+      "raw_one_fraction": 0.45656
+    },
+    "d3_north/Z/r23": {
+      "physical_readouts": "6e9eec1f5d05ef95ba61e6f6e2156cf3dcf102bbc45c92691d497307196d8913",
+      "outcomes": "43f4f09857a6f154dd98b1772cda4da8473b7a0f42c99c4c2a2d93375dc6a3c5",
+      "raw_one_fraction": 0.47018
+    },
+    "d3_north/Z/r25": {
+      "physical_readouts": "f18105dd3fb05509b944391b0e66667e56ebddfff1e5d7524a9deadbc8252eda",
+      "outcomes": "16d46a57c50e327495fb0a7450c4fa0c906b2430ae13d1e4506be95401230801",
+      "raw_one_fraction": 0.47118
+    },
+    "d3_north/Z/r27": {
+      "physical_readouts": "5720649517a5673c6a6717dab9e1fbc52a427ca31b300a0811f7325227888efb",
+      "outcomes": "055006afa7cf66780aca8aad1283e1047b1d33e4f0d14d98c198ca47eb199273",
+      "raw_one_fraction": 0.48448
+    },
+    "d3_north/Z/r29": {
+      "physical_readouts": "de59223d34412ef35dbe513842828f9dce9b6a2b12482b0bdf525372976a6b66",
+      "outcomes": "871046d669154559745ae450c7927c0ac2c3c08f1084d4fc92e98e22595810b4",
+      "raw_one_fraction": 0.48884
+    },
+    "d3_west/X/r03": {
+      "physical_readouts": "2dad528c49a177ae4e3ce72ee17af11b208e39a937668cd87e8e47fc21c41a85",
+      "outcomes": "54732558837701a7d0505703687c29550270c83f5e01a9d018cd05504ebb5b2e",
+      "raw_one_fraction": 0.22826
+    },
+    "d3_west/X/r05": {
+      "physical_readouts": "e0b72ef6328c09d48edb86e63b358a54e725c76be5bd2ead0e3cb06923d9e2f3",
+      "outcomes": "49f224c3ea26e80adf0c5c1e3ac6e539ccc572441a637d88cb3a1eb9ea7d70ac",
+      "raw_one_fraction": 0.27246
+    },
+    "d3_west/X/r07": {
+      "physical_readouts": "851af21a4b2c5dbfa8dc41874670df39d7587e3257d014eca5a9f331965f98b5",
+      "outcomes": "2da2eb500a3701314fe88ce4ec6065ffd6e8c69e2c0747dbe129677cc8a18d85",
+      "raw_one_fraction": 0.31056
+    },
+    "d3_west/X/r09": {
+      "physical_readouts": "9480c14d7ea93fc8e05564ee69736a63cc9c2b01b9403e5536e7630ee541db4f",
+      "outcomes": "fe96a5c52a30e9289ad615a14f662b124e9a103b0de98100ac84273eb1aa694f",
+      "raw_one_fraction": 0.3432
+    },
+    "d3_west/X/r11": {
+      "physical_readouts": "67a28f0c10e23c44dd5785badfccbf7e82ad77a0257c212d0e095534c74d936f",
+      "outcomes": "680fb9f195bc448d8a9b81d65bb79aabbee250d9a24a947f8662ad4b9545a377",
+      "raw_one_fraction": 0.3859
+    },
+    "d3_west/X/r13": {
+      "physical_readouts": "832c25e0b372b1e7178065660b734cab31d70b81bdb7381e1c47992ac4deba10",
+      "outcomes": "33952782cd1e148e2174383f0371da9c42c778e319fc89dd08df8cf69c166052",
+      "raw_one_fraction": 0.41834
+    },
+    "d3_west/X/r15": {
+      "physical_readouts": "9860dca10bbe0c277f95adfa3bc330a7eef4ac0203f1d4e9d6e992ca7799da1d",
+      "outcomes": "42fd8b65ff744479c5aa52b2ae7ecdd1242d524161a6a872c3a33489158c8995",
+      "raw_one_fraction": 0.44354
+    },
+    "d3_west/X/r17": {
+      "physical_readouts": "cbf85713ca02052c5114b7ffa0b2c97aa41893f72166d7fcd522ab8465ef940e",
+      "outcomes": "d560922eb5aa51cd3762f5acbe74cffaaa37810b15e263b50862a3ad4cc97453",
+      "raw_one_fraction": 0.4329
+    },
+    "d3_west/X/r19": {
+      "physical_readouts": "9d5e10e8c7a561fc012c8d179ca9a8a736bbb7d8864666488d1dcf5b3baa21c6",
+      "outcomes": "dac4364dd6791442e1eecb4d8ffdcb532cd37714395fa9f6adf0ff1c39fa7f8f",
+      "raw_one_fraction": 0.46702
+    },
+    "d3_west/X/r20": {
+      "physical_readouts": "3d31a45654bcd5d39f6254cf318c731eff29db6fef1b2fc61d0b29b8dc1441b3",
+      "outcomes": "034a3f95319a3a381678de1b79d7e3ecf8e73ad22edf96769f9de8d2ba94e8d2",
+      "raw_one_fraction": 0.46694
+    },
+    "d3_west/X/r21": {
+      "physical_readouts": "a52a9c1ae1633a3db9f54ff614f17a0fd6bc54c88a122b467890ab48cab4e34c",
+      "outcomes": "c70140c58edf50fb7b8ec8c6fcace6423c56aa34d41c4a7d5a43646841a61e49",
+      "raw_one_fraction": 0.4734
+    },
+    "d3_west/X/r23": {
+      "physical_readouts": "b7b2720d1a56d3e362beccd7cd4b0dbfc90a20c310dec6717438830775192091",
+      "outcomes": "1a64e58d41e7fe9b76e0e9739e54f6e62567fdcbfc72fa3d7a1e9dc87c8ec6aa",
+      "raw_one_fraction": 0.47538
+    },
+    "d3_west/X/r25": {
+      "physical_readouts": "5f6fba0a8afbe4b34aece99b0cca3690994367b85c3d9152b17999d3986251b1",
+      "outcomes": "6eef9aade989fb47fe1af2de1d5e56630e83b467cc79f0d1e862f6576c471c6b",
+      "raw_one_fraction": 0.47814
+    },
+    "d3_west/X/r27": {
+      "physical_readouts": "75b4c1fdac538649b3eb911810c5abc25576e6dc72e487dca963f833f0cf0128",
+      "outcomes": "45804438821a009615ed4e4ba27be703184655c577cab27b434736de7a25ba8b",
+      "raw_one_fraction": 0.47818
+    },
+    "d3_west/X/r29": {
+      "physical_readouts": "9212c47d38a15d94bd7394849760926b70e5ef952e2bf663344225c7796517c8",
+      "outcomes": "1880917ba75af73cc7a824baacd48e8e71997d18be99a95bc8c7ff6ec270e1f9",
+      "raw_one_fraction": 0.48732
+    },
+    "d3_west/Z/r03": {
+      "physical_readouts": "34048a31d371fdd5035735c6a9cb1d347684f52a58334184c975d477eba42a1f",
+      "outcomes": "e543df2f9c90ffcf44a174fcc1ded138ec914cde45642f964a38e1bb7c2969a4",
+      "raw_one_fraction": 0.17752
+    },
+    "d3_west/Z/r05": {
+      "physical_readouts": "cd5957f988cc24cc4806d6f492f981a0a83cae42476e7f1d3d11da38c8ba7c70",
+      "outcomes": "c5d23fce5c0863374708a0febb9fbde60ef3a87c1cf0b4e22ceee6a0b4ac4a62",
+      "raw_one_fraction": 0.2684
+    },
+    "d3_west/Z/r07": {
+      "physical_readouts": "349f8f55a95366c2e489bc6fb50291d0954749bab81fce39ad509c2bc1dc610d",
+      "outcomes": "7028b62f58fac01c3354afa79a132c76733a55e754ef7d8b2fe9c7f2c6a9bc0c",
+      "raw_one_fraction": 0.33202
+    },
+    "d3_west/Z/r09": {
+      "physical_readouts": "5f507fedc5ac0c2067df468bfbbd786573fb78020ed06bcfb50c8490ce0c72ae",
+      "outcomes": "bd67bec7a5ce12f48473172225865804ab77377e97e65b5a1114672d550900a2",
+      "raw_one_fraction": 0.36546
+    },
+    "d3_west/Z/r11": {
+      "physical_readouts": "a66c8fbb4cc63c3ac821965a8723fec05ef2e1f2a4727ed9a0e5b7acebe1152b",
+      "outcomes": "5bbe1cd6e8d9bd302bf06c7ec63e78c663d7bc0cc912b0e94ee5b4358dd1eacb",
+      "raw_one_fraction": 0.40508
+    },
+    "d3_west/Z/r13": {
+      "physical_readouts": "2fcf19c730b5e183df2e377f24f4af4b73ee2742f41b657af327753115bb63e5",
+      "outcomes": "99cbf40939137c07fd15e6f19a456e0e2f9918a0c705ce205ad17e04f688ef5f",
+      "raw_one_fraction": 0.43328
+    },
+    "d3_west/Z/r15": {
+      "physical_readouts": "910527e74aef5e866dbf991cb539b499d67ac0c9eb51d7fbb1017d0528017938",
+      "outcomes": "14b74da3e74f2b4dff4f37e737c465a2bb183d553d1c41e7bc4f18ec263ebbab",
+      "raw_one_fraction": 0.4412
+    },
+    "d3_west/Z/r17": {
+      "physical_readouts": "ee878b0d6035da399a338876638cbc77ba6102a985a506091ab938e43d4899e9",
+      "outcomes": "4d4a109f946d3efc999ea6915a2e8b11826f8343563f32c37f113e448bc90d24",
+      "raw_one_fraction": 0.45612
+    },
+    "d3_west/Z/r19": {
+      "physical_readouts": "3327464a204e3fc359b7dc098f03b2a18353fc570373f9929f6720f5cb5f665c",
+      "outcomes": "64073029dfb3e46d2acc3c57c2b3d4f50212ae04892f35f13c533889ddd738d2",
+      "raw_one_fraction": 0.46572
+    },
+    "d3_west/Z/r20": {
+      "physical_readouts": "1814ec7b970cb146e6cd04fde0d6fd81370ac6dd84474c5b30edf2cc96635470",
+      "outcomes": "289e15a88d8ff306c89cc01ef2a9540bac18d81f303c114cb0cbf909bbb756ab",
+      "raw_one_fraction": 0.4744
+    },
+    "d3_west/Z/r21": {
+      "physical_readouts": "0f982a8b121f7609015416793b2aa45e6486a43f7555feed6cb3b2ab297177a2",
+      "outcomes": "fbf042af4dc8dcce6a6873f0216f32f14bc6a7468b98c3240cb7f712d2a24698",
+      "raw_one_fraction": 0.4801
+    },
+    "d3_west/Z/r23": {
+      "physical_readouts": "5e35382170a13f1b5cdbace6267287466b00766849c309f56cb9d7fa9efb2e9c",
+      "outcomes": "f40463ca5480e6034f22150232c183a2a5c574bf49a7440b15b288b4522271de",
+      "raw_one_fraction": 0.48422
+    },
+    "d3_west/Z/r25": {
+      "physical_readouts": "0da3fc7e5668b01730cfe34f524bbe1838d2207b38daef4b2e5f8f6d075e4f29",
+      "outcomes": "c4574fe1e89d4692631c054f9cabfe097b5bdba2ad5effab42f08bbea2dca8dd",
+      "raw_one_fraction": 0.48604
+    },
+    "d3_west/Z/r27": {
+      "physical_readouts": "e07462285bc09ed1d4a404de3424c68023b8685bda52439f98ac6cd1e34323ce",
+      "outcomes": "6b8403bfd290ff1fffc9c3544c2eadee6c7847be2feca76f4e6312cf69016352",
+      "raw_one_fraction": 0.48868
+    },
+    "d3_west/Z/r29": {
+      "physical_readouts": "b1406077a3be184d1a79c094ba607c569b0d65cc8c427896d2fae04e13c93119",
+      "outcomes": "faf6de0c3382970b520cb387ba5fcce896cd79779777cad1b430e33b751b9f74",
+      "raw_one_fraction": 0.49084
+    }
+  },
+  "reconstructed_shots": 4500000
+}

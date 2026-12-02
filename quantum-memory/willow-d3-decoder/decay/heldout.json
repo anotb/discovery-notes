@@ -1,0 +1,1831 @@
+{
+  "rows": [
+    {
+      "run": "dataset_3/d3_east/X/r03",
+      "neural_network_decoder_even_odd": [
+        6563,
+        85,
+        46,
+        6524
+      ],
+      "simplex_frequency": 16589,
+      "posterior_frequency": 17394,
+      "neural_network_decoder": [
+        5266,
+        34,
+        32,
+        5264
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r05",
+      "neural_network_decoder_even_odd": [
+        5674,
+        529,
+        447,
+        5592
+      ],
+      "simplex_frequency": 5861,
+      "posterior_frequency": 5670,
+      "neural_network_decoder": [
+        5516,
+        375,
+        394,
+        5535
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r07",
+      "neural_network_decoder_even_odd": [
+        7546,
+        700,
+        620,
+        7466
+      ],
+      "simplex_frequency": 7698,
+      "posterior_frequency": 7511,
+      "neural_network_decoder": [
+        7328,
+        536,
+        581,
+        7373
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r09",
+      "neural_network_decoder_even_odd": [
+        9408,
+        944,
+        788,
+        9252
+      ],
+      "simplex_frequency": 9633,
+      "posterior_frequency": 9324,
+      "neural_network_decoder": [
+        9252,
+        741,
+        719,
+        9230
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r11",
+      "neural_network_decoder_even_odd": [
+        11154,
+        1222,
+        1022,
+        10954
+      ],
+      "simplex_frequency": 11269,
+      "posterior_frequency": 10977,
+      "neural_network_decoder": [
+        10898,
+        986,
+        947,
+        10859
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r13",
+      "neural_network_decoder_even_odd": [
+        13619,
+        1564,
+        1305,
+        13360
+      ],
+      "simplex_frequency": 13582,
+      "posterior_frequency": 13399,
+      "neural_network_decoder": [
+        13475,
+        1262,
+        1111,
+        13324
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r15",
+      "neural_network_decoder_even_odd": [
+        12659,
+        1612,
+        1456,
+        12503
+      ],
+      "simplex_frequency": 12935,
+      "posterior_frequency": 12691,
+      "neural_network_decoder": [
+        12469,
+        1299,
+        1303,
+        12473
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r17",
+      "neural_network_decoder_even_odd": [
+        15127,
+        1926,
+        1661,
+        14862
+      ],
+      "simplex_frequency": 15202,
+      "posterior_frequency": 14810,
+      "neural_network_decoder": [
+        14889,
+        1615,
+        1524,
+        14798
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r19",
+      "neural_network_decoder_even_odd": [
+        14163,
+        1963,
+        1823,
+        14023
+      ],
+      "simplex_frequency": 14267,
+      "posterior_frequency": 14157,
+      "neural_network_decoder": [
+        13920,
+        1593,
+        1679,
+        14006
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r20",
+      "neural_network_decoder_even_odd": [
+        34774,
+        14788,
+        10180,
+        30166
+      ],
+      "simplex_frequency": 34545,
+      "posterior_frequency": 34989,
+      "neural_network_decoder": [
+        35025,
+        15024,
+        9961,
+        29962
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r21",
+      "neural_network_decoder_even_odd": [
+        16329,
+        2390,
+        2097,
+        16036
+      ],
+      "simplex_frequency": 16377,
+      "posterior_frequency": 16071,
+      "neural_network_decoder": [
+        16195,
+        2039,
+        1892,
+        16048
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r23",
+      "neural_network_decoder_even_odd": [
+        17210,
+        2894,
+        2644,
+        16960
+      ],
+      "simplex_frequency": 17374,
+      "posterior_frequency": 16938,
+      "neural_network_decoder": [
+        16983,
+        2496,
+        2441,
+        16928
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r25",
+      "neural_network_decoder_even_odd": [
+        17317,
+        2863,
+        2645,
+        17099
+      ],
+      "simplex_frequency": 17416,
+      "posterior_frequency": 17083,
+      "neural_network_decoder": [
+        17025,
+        2391,
+        2423,
+        17057
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r27",
+      "neural_network_decoder_even_odd": [
+        18663,
+        3504,
+        3315,
+        18474
+      ],
+      "simplex_frequency": 18980,
+      "posterior_frequency": 18413,
+      "neural_network_decoder": [
+        18466,
+        3125,
+        3114,
+        18455
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/X/r29",
+      "neural_network_decoder_even_odd": [
+        19339,
+        3766,
+        3533,
+        19106
+      ],
+      "simplex_frequency": 19401,
+      "posterior_frequency": 18974,
+      "neural_network_decoder": [
+        19147,
+        3457,
+        3280,
+        18970
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r03",
+      "neural_network_decoder_even_odd": [
+        1939,
+        7,
+        12,
+        1944
+      ],
+      "simplex_frequency": 2068,
+      "posterior_frequency": 1986,
+      "neural_network_decoder": [
+        1933,
+        4,
+        10,
+        1939
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r05",
+      "neural_network_decoder_even_odd": [
+        3817,
+        187,
+        196,
+        3826
+      ],
+      "simplex_frequency": 3949,
+      "posterior_frequency": 3834,
+      "neural_network_decoder": [
+        3815,
+        175,
+        176,
+        3816
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r07",
+      "neural_network_decoder_even_odd": [
+        4909,
+        257,
+        224,
+        4876
+      ],
+      "simplex_frequency": 5071,
+      "posterior_frequency": 4958,
+      "neural_network_decoder": [
+        4900,
+        222,
+        219,
+        4897
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r09",
+      "neural_network_decoder_even_odd": [
+        6199,
+        297,
+        239,
+        6141
+      ],
+      "simplex_frequency": 6260,
+      "posterior_frequency": 6134,
+      "neural_network_decoder": [
+        6211,
+        279,
+        236,
+        6168
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r11",
+      "neural_network_decoder_even_odd": [
+        7072,
+        359,
+        291,
+        7004
+      ],
+      "simplex_frequency": 7225,
+      "posterior_frequency": 7022,
+      "neural_network_decoder": [
+        7114,
+        371,
+        317,
+        7060
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r13",
+      "neural_network_decoder_even_odd": [
+        8197,
+        361,
+        322,
+        8158
+      ],
+      "simplex_frequency": 8433,
+      "posterior_frequency": 8230,
+      "neural_network_decoder": [
+        8124,
+        321,
+        330,
+        8133
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r15",
+      "neural_network_decoder_even_odd": [
+        9089,
+        426,
+        395,
+        9058
+      ],
+      "simplex_frequency": 9345,
+      "posterior_frequency": 9165,
+      "neural_network_decoder": [
+        9035,
+        427,
+        429,
+        9037
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r17",
+      "neural_network_decoder_even_odd": [
+        10202,
+        499,
+        404,
+        10107
+      ],
+      "simplex_frequency": 10458,
+      "posterior_frequency": 10174,
+      "neural_network_decoder": [
+        10136,
+        454,
+        424,
+        10106
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r19",
+      "neural_network_decoder_even_odd": [
+        10916,
+        519,
+        420,
+        10817
+      ],
+      "simplex_frequency": 11149,
+      "posterior_frequency": 10870,
+      "neural_network_decoder": [
+        10781,
+        491,
+        440,
+        10730
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r20",
+      "neural_network_decoder_even_odd": [
+        11966,
+        398,
+        358,
+        11926
+      ],
+      "simplex_frequency": 12118,
+      "posterior_frequency": 11919,
+      "neural_network_decoder": [
+        11912,
+        345,
+        348,
+        11915
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r21",
+      "neural_network_decoder_even_odd": [
+        11350,
+        637,
+        635,
+        11348
+      ],
+      "simplex_frequency": 11671,
+      "posterior_frequency": 11406,
+      "neural_network_decoder": [
+        11291,
+        602,
+        629,
+        11318
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r23",
+      "neural_network_decoder_even_odd": [
+        12641,
+        791,
+        692,
+        12542
+      ],
+      "simplex_frequency": 12800,
+      "posterior_frequency": 12531,
+      "neural_network_decoder": [
+        12612,
+        781,
+        715,
+        12546
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r25",
+      "neural_network_decoder_even_odd": [
+        13456,
+        809,
+        814,
+        13461
+      ],
+      "simplex_frequency": 13787,
+      "posterior_frequency": 13567,
+      "neural_network_decoder": [
+        13507,
+        830,
+        816,
+        13493
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r27",
+      "neural_network_decoder_even_odd": [
+        14308,
+        976,
+        820,
+        14152
+      ],
+      "simplex_frequency": 14502,
+      "posterior_frequency": 14224,
+      "neural_network_decoder": [
+        14228,
+        897,
+        825,
+        14156
+      ]
+    },
+    {
+      "run": "dataset_3/d3_east/Z/r29",
+      "neural_network_decoder_even_odd": [
+        14954,
+        1019,
+        921,
+        14856
+      ],
+      "simplex_frequency": 15122,
+      "posterior_frequency": 14901,
+      "neural_network_decoder": [
+        14897,
+        1010,
+        974,
+        14861
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r03",
+      "neural_network_decoder_even_odd": [
+        4481,
+        45,
+        42,
+        4478
+      ],
+      "simplex_frequency": 5658,
+      "posterior_frequency": 5604,
+      "neural_network_decoder": [
+        4035,
+        19,
+        22,
+        4038
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r05",
+      "neural_network_decoder_even_odd": [
+        3893,
+        329,
+        309,
+        3873
+      ],
+      "simplex_frequency": 3991,
+      "posterior_frequency": 3921,
+      "neural_network_decoder": [
+        3790,
+        284,
+        346,
+        3852
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r07",
+      "neural_network_decoder_even_odd": [
+        5033,
+        419,
+        332,
+        4946
+      ],
+      "simplex_frequency": 5104,
+      "posterior_frequency": 5049,
+      "neural_network_decoder": [
+        4999,
+        441,
+        372,
+        4930
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r09",
+      "neural_network_decoder_even_odd": [
+        6501,
+        454,
+        406,
+        6453
+      ],
+      "simplex_frequency": 6777,
+      "posterior_frequency": 6589,
+      "neural_network_decoder": [
+        6431,
+        523,
+        478,
+        6386
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r11",
+      "neural_network_decoder_even_odd": [
+        6848,
+        491,
+        353,
+        6710
+      ],
+      "simplex_frequency": 7016,
+      "posterior_frequency": 6850,
+      "neural_network_decoder": [
+        6862,
+        565,
+        450,
+        6747
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r13",
+      "neural_network_decoder_even_odd": [
+        9030,
+        654,
+        587,
+        8963
+      ],
+      "simplex_frequency": 9191,
+      "posterior_frequency": 9004,
+      "neural_network_decoder": [
+        8938,
+        757,
+        706,
+        8887
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r15",
+      "neural_network_decoder_even_odd": [
+        9189,
+        725,
+        662,
+        9126
+      ],
+      "simplex_frequency": 9401,
+      "posterior_frequency": 9206,
+      "neural_network_decoder": [
+        9150,
+        825,
+        769,
+        9094
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r17",
+      "neural_network_decoder_even_odd": [
+        11978,
+        866,
+        781,
+        11893
+      ],
+      "simplex_frequency": 12149,
+      "posterior_frequency": 11961,
+      "neural_network_decoder": [
+        11939,
+        1082,
+        974,
+        11831
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r19",
+      "neural_network_decoder_even_odd": [
+        10898,
+        813,
+        762,
+        10847
+      ],
+      "simplex_frequency": 11257,
+      "posterior_frequency": 11013,
+      "neural_network_decoder": [
+        10795,
+        930,
+        883,
+        10748
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r20",
+      "neural_network_decoder_even_odd": [
+        11718,
+        701,
+        606,
+        11623
+      ],
+      "simplex_frequency": 11886,
+      "posterior_frequency": 11724,
+      "neural_network_decoder": [
+        11661,
+        842,
+        780,
+        11599
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r21",
+      "neural_network_decoder_even_odd": [
+        11847,
+        795,
+        688,
+        11740
+      ],
+      "simplex_frequency": 11997,
+      "posterior_frequency": 11822,
+      "neural_network_decoder": [
+        11802,
+        1011,
+        918,
+        11709
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r23",
+      "neural_network_decoder_even_odd": [
+        13840,
+        1373,
+        1076,
+        13543
+      ],
+      "simplex_frequency": 13737,
+      "posterior_frequency": 13531,
+      "neural_network_decoder": [
+        13699,
+        1503,
+        1270,
+        13466
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r25",
+      "neural_network_decoder_even_odd": [
+        15484,
+        1758,
+        1528,
+        15254
+      ],
+      "simplex_frequency": 15510,
+      "posterior_frequency": 15290,
+      "neural_network_decoder": [
+        15266,
+        1833,
+        1708,
+        15141
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r27",
+      "neural_network_decoder_even_odd": [
+        14070,
+        1282,
+        1070,
+        13858
+      ],
+      "simplex_frequency": 14494,
+      "posterior_frequency": 14086,
+      "neural_network_decoder": [
+        14010,
+        1502,
+        1354,
+        13862
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/X/r29",
+      "neural_network_decoder_even_odd": [
+        15348,
+        1358,
+        1159,
+        15149
+      ],
+      "simplex_frequency": 15405,
+      "posterior_frequency": 15219,
+      "neural_network_decoder": [
+        15474,
+        1759,
+        1431,
+        15146
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r03",
+      "neural_network_decoder_even_odd": [
+        2277,
+        24,
+        25,
+        2278
+      ],
+      "simplex_frequency": 2612,
+      "posterior_frequency": 2461,
+      "neural_network_decoder": [
+        2300,
+        26,
+        31,
+        2305
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r05",
+      "neural_network_decoder_even_odd": [
+        3597,
+        133,
+        128,
+        3592
+      ],
+      "simplex_frequency": 3842,
+      "posterior_frequency": 3737,
+      "neural_network_decoder": [
+        3660,
+        206,
+        156,
+        3610
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r07",
+      "neural_network_decoder_even_odd": [
+        5231,
+        192,
+        195,
+        5234
+      ],
+      "simplex_frequency": 5584,
+      "posterior_frequency": 5348,
+      "neural_network_decoder": [
+        5334,
+        399,
+        335,
+        5270
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r09",
+      "neural_network_decoder_even_odd": [
+        6086,
+        216,
+        186,
+        6056
+      ],
+      "simplex_frequency": 6387,
+      "posterior_frequency": 6177,
+      "neural_network_decoder": [
+        6182,
+        406,
+        313,
+        6089
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r11",
+      "neural_network_decoder_even_odd": [
+        7667,
+        303,
+        259,
+        7623
+      ],
+      "simplex_frequency": 8032,
+      "posterior_frequency": 7797,
+      "neural_network_decoder": [
+        7806,
+        648,
+        518,
+        7676
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r13",
+      "neural_network_decoder_even_odd": [
+        9042,
+        334,
+        266,
+        8974
+      ],
+      "simplex_frequency": 9278,
+      "posterior_frequency": 9138,
+      "neural_network_decoder": [
+        9195,
+        693,
+        529,
+        9031
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r15",
+      "neural_network_decoder_even_odd": [
+        9945,
+        422,
+        400,
+        9923
+      ],
+      "simplex_frequency": 10293,
+      "posterior_frequency": 10043,
+      "neural_network_decoder": [
+        10238,
+        1045,
+        806,
+        9999
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r17",
+      "neural_network_decoder_even_odd": [
+        10962,
+        406,
+        366,
+        10922
+      ],
+      "simplex_frequency": 11206,
+      "posterior_frequency": 11151,
+      "neural_network_decoder": [
+        11300,
+        905,
+        668,
+        11063
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r19",
+      "neural_network_decoder_even_odd": [
+        11632,
+        489,
+        477,
+        11620
+      ],
+      "simplex_frequency": 11992,
+      "posterior_frequency": 11737,
+      "neural_network_decoder": [
+        11697,
+        1047,
+        941,
+        11591
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r20",
+      "neural_network_decoder_even_odd": [
+        12099,
+        443,
+        368,
+        12024
+      ],
+      "simplex_frequency": 12414,
+      "posterior_frequency": 12202,
+      "neural_network_decoder": [
+        12358,
+        894,
+        687,
+        12151
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r21",
+      "neural_network_decoder_even_odd": [
+        12097,
+        531,
+        452,
+        12018
+      ],
+      "simplex_frequency": 12361,
+      "posterior_frequency": 12102,
+      "neural_network_decoder": [
+        12350,
+        1038,
+        823,
+        12135
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r23",
+      "neural_network_decoder_even_odd": [
+        13586,
+        610,
+        621,
+        13597
+      ],
+      "simplex_frequency": 13844,
+      "posterior_frequency": 13627,
+      "neural_network_decoder": [
+        13881,
+        1211,
+        976,
+        13646
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r25",
+      "neural_network_decoder_even_odd": [
+        13925,
+        656,
+        615,
+        13884
+      ],
+      "simplex_frequency": 14200,
+      "posterior_frequency": 14029,
+      "neural_network_decoder": [
+        14158,
+        1253,
+        1069,
+        13974
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r27",
+      "neural_network_decoder_even_odd": [
+        14872,
+        753,
+        766,
+        14885
+      ],
+      "simplex_frequency": 15253,
+      "posterior_frequency": 15039,
+      "neural_network_decoder": [
+        15227,
+        1447,
+        1234,
+        15014
+      ]
+    },
+    {
+      "run": "dataset_3/d3_north/Z/r29",
+      "neural_network_decoder_even_odd": [
+        15222,
+        890,
+        786,
+        15118
+      ],
+      "simplex_frequency": 15390,
+      "posterior_frequency": 15222,
+      "neural_network_decoder": [
+        15363,
+        1484,
+        1278,
+        15157
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r03",
+      "neural_network_decoder_even_odd": [
+        3889,
+        139,
+        89,
+        3839
+      ],
+      "simplex_frequency": 3957,
+      "posterior_frequency": 3918,
+      "neural_network_decoder": [
+        3647,
+        104,
+        87,
+        3630
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r05",
+      "neural_network_decoder_even_odd": [
+        4187,
+        408,
+        325,
+        4104
+      ],
+      "simplex_frequency": 4355,
+      "posterior_frequency": 4171,
+      "neural_network_decoder": [
+        4133,
+        356,
+        320,
+        4097
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r07",
+      "neural_network_decoder_even_odd": [
+        5668,
+        483,
+        352,
+        5537
+      ],
+      "simplex_frequency": 5789,
+      "posterior_frequency": 5606,
+      "neural_network_decoder": [
+        5564,
+        446,
+        359,
+        5477
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r09",
+      "neural_network_decoder_even_odd": [
+        5655,
+        404,
+        376,
+        5627
+      ],
+      "simplex_frequency": 6032,
+      "posterior_frequency": 5753,
+      "neural_network_decoder": [
+        5623,
+        362,
+        333,
+        5594
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r11",
+      "neural_network_decoder_even_odd": [
+        9471,
+        608,
+        604,
+        9467
+      ],
+      "simplex_frequency": 9899,
+      "posterior_frequency": 9631,
+      "neural_network_decoder": [
+        9272,
+        471,
+        572,
+        9373
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r13",
+      "neural_network_decoder_even_odd": [
+        9970,
+        706,
+        618,
+        9882
+      ],
+      "simplex_frequency": 10270,
+      "posterior_frequency": 9979,
+      "neural_network_decoder": [
+        9781,
+        599,
+        603,
+        9785
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r15",
+      "neural_network_decoder_even_odd": [
+        10397,
+        800,
+        735,
+        10332
+      ],
+      "simplex_frequency": 10603,
+      "posterior_frequency": 10393,
+      "neural_network_decoder": [
+        10364,
+        659,
+        665,
+        10370
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r17",
+      "neural_network_decoder_even_odd": [
+        10275,
+        724,
+        660,
+        10211
+      ],
+      "simplex_frequency": 10646,
+      "posterior_frequency": 10317,
+      "neural_network_decoder": [
+        10137,
+        651,
+        678,
+        10164
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r19",
+      "neural_network_decoder_even_odd": [
+        14084,
+        1089,
+        985,
+        13980
+      ],
+      "simplex_frequency": 14569,
+      "posterior_frequency": 14221,
+      "neural_network_decoder": [
+        13969,
+        916,
+        917,
+        13970
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r20",
+      "neural_network_decoder_even_odd": [
+        11803,
+        620,
+        582,
+        11765
+      ],
+      "simplex_frequency": 12216,
+      "posterior_frequency": 11888,
+      "neural_network_decoder": [
+        11655,
+        479,
+        550,
+        11726
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r21",
+      "neural_network_decoder_even_odd": [
+        13564,
+        982,
+        817,
+        13399
+      ],
+      "simplex_frequency": 13944,
+      "posterior_frequency": 13423,
+      "neural_network_decoder": [
+        13370,
+        867,
+        833,
+        13336
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r23",
+      "neural_network_decoder_even_odd": [
+        15628,
+        1039,
+        871,
+        15460
+      ],
+      "simplex_frequency": 15783,
+      "posterior_frequency": 15522,
+      "neural_network_decoder": [
+        15412,
+        920,
+        849,
+        15341
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r25",
+      "neural_network_decoder_even_odd": [
+        15894,
+        1188,
+        962,
+        15668
+      ],
+      "simplex_frequency": 15862,
+      "posterior_frequency": 15601,
+      "neural_network_decoder": [
+        15592,
+        1042,
+        956,
+        15506
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r27",
+      "neural_network_decoder_even_odd": [
+        15136,
+        1290,
+        1123,
+        14969
+      ],
+      "simplex_frequency": 15585,
+      "posterior_frequency": 15058,
+      "neural_network_decoder": [
+        14942,
+        1173,
+        1087,
+        14856
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/X/r29",
+      "neural_network_decoder_even_odd": [
+        16361,
+        1279,
+        1142,
+        16224
+      ],
+      "simplex_frequency": 16711,
+      "posterior_frequency": 16232,
+      "neural_network_decoder": [
+        16295,
+        1198,
+        1104,
+        16201
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r03",
+      "neural_network_decoder_even_odd": [
+        1781,
+        35,
+        39,
+        1785
+      ],
+      "simplex_frequency": 1862,
+      "posterior_frequency": 1812,
+      "neural_network_decoder": [
+        1747,
+        32,
+        37,
+        1752
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r05",
+      "neural_network_decoder_even_odd": [
+        3113,
+        116,
+        124,
+        3121
+      ],
+      "simplex_frequency": 3319,
+      "posterior_frequency": 3215,
+      "neural_network_decoder": [
+        3050,
+        89,
+        113,
+        3074
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r07",
+      "neural_network_decoder_even_odd": [
+        4573,
+        191,
+        140,
+        4522
+      ],
+      "simplex_frequency": 4685,
+      "posterior_frequency": 4572,
+      "neural_network_decoder": [
+        4506,
+        142,
+        130,
+        4494
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r09",
+      "neural_network_decoder_even_odd": [
+        5378,
+        215,
+        168,
+        5331
+      ],
+      "simplex_frequency": 5467,
+      "posterior_frequency": 5360,
+      "neural_network_decoder": [
+        5295,
+        167,
+        147,
+        5275
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r11",
+      "neural_network_decoder_even_odd": [
+        6759,
+        266,
+        217,
+        6710
+      ],
+      "simplex_frequency": 6961,
+      "posterior_frequency": 6771,
+      "neural_network_decoder": [
+        6691,
+        227,
+        194,
+        6658
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r13",
+      "neural_network_decoder_even_odd": [
+        7464,
+        293,
+        245,
+        7416
+      ],
+      "simplex_frequency": 7712,
+      "posterior_frequency": 7517,
+      "neural_network_decoder": [
+        7376,
+        225,
+        224,
+        7375
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r15",
+      "neural_network_decoder_even_odd": [
+        8221,
+        315,
+        287,
+        8193
+      ],
+      "simplex_frequency": 8496,
+      "posterior_frequency": 8245,
+      "neural_network_decoder": [
+        8115,
+        226,
+        236,
+        8125
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r17",
+      "neural_network_decoder_even_odd": [
+        9276,
+        345,
+        321,
+        9252
+      ],
+      "simplex_frequency": 9508,
+      "posterior_frequency": 9264,
+      "neural_network_decoder": [
+        9158,
+        263,
+        284,
+        9179
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r19",
+      "neural_network_decoder_even_odd": [
+        9907,
+        357,
+        315,
+        9865
+      ],
+      "simplex_frequency": 10112,
+      "posterior_frequency": 9897,
+      "neural_network_decoder": [
+        9815,
+        273,
+        284,
+        9826
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r20",
+      "neural_network_decoder_even_odd": [
+        10223,
+        350,
+        350,
+        10223
+      ],
+      "simplex_frequency": 10565,
+      "posterior_frequency": 10261,
+      "neural_network_decoder": [
+        10124,
+        263,
+        293,
+        10154
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r21",
+      "neural_network_decoder_even_odd": [
+        11053,
+        524,
+        435,
+        10964
+      ],
+      "simplex_frequency": 11270,
+      "posterior_frequency": 11010,
+      "neural_network_decoder": [
+        10892,
+        413,
+        383,
+        10862
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r23",
+      "neural_network_decoder_even_odd": [
+        11939,
+        586,
+        534,
+        11887
+      ],
+      "simplex_frequency": 12235,
+      "posterior_frequency": 11910,
+      "neural_network_decoder": [
+        11830,
+        491,
+        489,
+        11828
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r25",
+      "neural_network_decoder_even_odd": [
+        12395,
+        620,
+        525,
+        12300
+      ],
+      "simplex_frequency": 12655,
+      "posterior_frequency": 12322,
+      "neural_network_decoder": [
+        12332,
+        515,
+        463,
+        12280
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r27",
+      "neural_network_decoder_even_odd": [
+        13067,
+        615,
+        584,
+        13036
+      ],
+      "simplex_frequency": 13370,
+      "posterior_frequency": 13102,
+      "neural_network_decoder": [
+        12927,
+        486,
+        533,
+        12974
+      ]
+    },
+    {
+      "run": "dataset_3/d3_west/Z/r29",
+      "neural_network_decoder_even_odd": [
+        13545,
+        678,
+        629,
+        13496
+      ],
+      "simplex_frequency": 13852,
+      "posterior_frequency": 13545,
+      "neural_network_decoder": [
+        13339,
+        525,
+        576,
+        13390
+      ]
+    }
+  ],
+  "all": {
+    "shots": 4500000,
+    "simplex": 979638,
+    "posterior": 960517,
+    "neural_network_decoder_even_odd": {
+      "baseline": 949634,
+      "rescues": 84022,
+      "regressions": 71750,
+      "errors": 937362,
+      "net": 12272,
+      "p": 1.9285430210446225e-212,
+      "positive_runs": 80,
+      "negative_runs": 9,
+      "leave_one": [
+        7664,
+        12285
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 943203,
+      "rescues": 85340,
+      "regressions": 75413,
+      "errors": 933276,
+      "net": 9927,
+      "p": 2.1545010603467664e-135,
+      "positive_runs": 62,
+      "negative_runs": 28,
+      "leave_one": [
+        4864,
+        10028
+      ]
+    }
+  },
+  "X/r03": {
+    "shots": 150000,
+    "simplex": 26204,
+    "posterior": 26916,
+    "neural_network_decoder_even_odd": {
+      "baseline": 14933,
+      "rescues": 269,
+      "regressions": 177,
+      "errors": 14841,
+      "net": 92,
+      "p": 1.536875439527495e-05,
+      "positive_runs": 3,
+      "negative_runs": 0,
+      "leave_one": [
+        42,
+        89
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 12948,
+      "rescues": 157,
+      "regressions": 141,
+      "errors": 12932,
+      "net": 16,
+      "p": 0.3849204254472447,
+      "positive_runs": 2,
+      "negative_runs": 1,
+      "leave_one": [
+        -1,
+        19
+      ]
+    }
+  },
+  "others": {
+    "shots": 4350000,
+    "simplex": 953434,
+    "posterior": 933601,
+    "neural_network_decoder_even_odd": {
+      "baseline": 934701,
+      "rescues": 83753,
+      "regressions": 71573,
+      "errors": 922521,
+      "net": 12180,
+      "p": 6.830725081216496e-210,
+      "positive_runs": 77,
+      "negative_runs": 9,
+      "leave_one": [
+        7572,
+        12193
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 930255,
+      "rescues": 85183,
+      "regressions": 75272,
+      "errors": 920344,
+      "net": 9911,
+      "p": 3.281360939781381e-135,
+      "positive_runs": 60,
+      "negative_runs": 27,
+      "leave_one": [
+        4848,
+        10012
+      ]
+    }
+  },
+  "paper_durations": {
+    "shots": 3900000,
+    "simplex": 853148,
+    "posterior": 834359,
+    "neural_network_decoder_even_odd": {
+      "baseline": 836121,
+      "rescues": 66387,
+      "regressions": 59053,
+      "errors": 828787,
+      "net": 7334,
+      "p": 2.794887779590963e-95,
+      "positive_runs": 72,
+      "negative_runs": 6,
+      "leave_one": [
+        7037,
+        7347
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 831540,
+      "rescues": 67274,
+      "regressions": 62575,
+      "errors": 826841,
+      "net": 4699,
+      "p": 7.351372967226374e-39,
+      "positive_runs": 57,
+      "negative_runs": 21,
+      "leave_one": [
+        4371,
+        4800
+      ]
+    }
+  },
+  "d3_east": {
+    "shots": 1500000,
+    "simplex": 375087,
+    "posterior": 369322,
+    "neural_network_decoder_even_odd": {
+      "baseline": 360560,
+      "rescues": 48292,
+      "regressions": 40325,
+      "errors": 352593,
+      "net": 7967,
+      "p": 5.8646137700683186e-158,
+      "positive_runs": 27,
+      "negative_runs": 3,
+      "leave_one": [
+        3359,
+        7976
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 356350,
+      "rescues": 44182,
+      "regressions": 38289,
+      "errors": 350457,
+      "net": 5893,
+      "p": 1.2708081744940152e-93,
+      "positive_runs": 19,
+      "negative_runs": 11,
+      "leave_one": [
+        830,
+        5979
+      ]
+    }
+  },
+  "d3_north": {
+    "shots": 1500000,
+    "simplex": 306261,
+    "posterior": 300679,
+    "neural_network_decoder_even_odd": {
+      "baseline": 298398,
+      "rescues": 18465,
+      "regressions": 16271,
+      "errors": 296204,
+      "net": 2194,
+      "p": 5.544491466666574e-32,
+      "positive_runs": 26,
+      "negative_runs": 4,
+      "leave_one": [
+        1897,
+        2207
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 299900,
+      "rescues": 26578,
+      "regressions": 22825,
+      "errors": 296147,
+      "net": 3753,
+      "p": 5.454993276245327e-64,
+      "positive_runs": 27,
+      "negative_runs": 3,
+      "leave_one": [
+        3425,
+        3815
+      ]
+    }
+  },
+  "d3_west": {
+    "shots": 1500000,
+    "simplex": 298290,
+    "posterior": 290516,
+    "neural_network_decoder_even_odd": {
+      "baseline": 290676,
+      "rescues": 17265,
+      "regressions": 15154,
+      "errors": 288565,
+      "net": 2111,
+      "p": 9.728414008307877e-32,
+      "positive_runs": 27,
+      "negative_runs": 2,
+      "leave_one": [
+        1885,
+        2119
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 286953,
+      "rescues": 14580,
+      "regressions": 14299,
+      "errors": 286672,
+      "net": 281,
+      "p": 0.09942128716163362,
+      "positive_runs": 16,
+      "negative_runs": 14,
+      "leave_one": [
+        187,
+        382
+      ]
+    }
+  },
+  "/X/": {
+    "shots": 2250000,
+    "simplex": 550923,
+    "posterior": 540983,
+    "neural_network_decoder_even_odd": {
+      "baseline": 531685,
+      "rescues": 64572,
+      "regressions": 54184,
+      "errors": 521297,
+      "net": 10388,
+      "p": 7.79526205553886e-200,
+      "positive_runs": 45,
+      "negative_runs": 0,
+      "leave_one": [
+        5780,
+        10385
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 524461,
+      "rescues": 61092,
+      "regressions": 53775,
+      "errors": 517144,
+      "net": 7317,
+      "p": 2.0681356767850808e-103,
+      "positive_runs": 32,
+      "negative_runs": 13,
+      "leave_one": [
+        2254,
+        7418
+      ]
+    }
+  },
+  "/Z/": {
+    "shots": 2250000,
+    "simplex": 428715,
+    "posterior": 419534,
+    "neural_network_decoder_even_odd": {
+      "baseline": 417949,
+      "rescues": 19450,
+      "regressions": 17566,
+      "errors": 416065,
+      "net": 1884,
+      "p": 1.2525170240021929e-22,
+      "positive_runs": 35,
+      "negative_runs": 9,
+      "leave_one": [
+        1728,
+        1897
+      ]
+    },
+    "neural_network_decoder": {
+      "baseline": 418742,
+      "rescues": 24248,
+      "regressions": 21638,
+      "errors": 416132,
+      "net": 2610,
+      "p": 3.834509220048095e-34,
+      "positive_runs": 30,
+      "negative_runs": 15,
+      "leave_one": [
+        2371,
+        2661
+      ]
+    }
+  }
+}

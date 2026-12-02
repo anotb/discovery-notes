@@ -1,0 +1,56 @@
+{
+  "neural_network_decoder_even_odd": {
+    "19": {
+      "rescues": 1825,
+      "regressions": 2052,
+      "net": -227,
+      "changed_from_recorded_duration": 21179
+    },
+    "20": {
+      "rescues": 14788,
+      "regressions": 10180,
+      "net": 4608,
+      "changed_from_recorded_duration": 0
+    },
+    "21": {
+      "rescues": 1792,
+      "regressions": 2023,
+      "net": -231,
+      "changed_from_recorded_duration": 21237
+    }
+  },
+  "neural_network_decoder": {
+    "19": {
+      "rescues": 1677,
+      "regressions": 1741,
+      "net": -64,
+      "changed_from_recorded_duration": 21647
+    },
+    "20": {
+      "rescues": 15024,
+      "regressions": 9961,
+      "net": 5063,
+      "changed_from_recorded_duration": 0
+    },
+    "21": {
+      "rescues": 1654,
+      "regressions": 1730,
+      "net": -76,
+      "changed_from_recorded_duration": 21685
+    }
+  },
+  "duration_splits": [
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    19.5,
+    20.5,
+    22.0,
+    28.0
+  ]
+}

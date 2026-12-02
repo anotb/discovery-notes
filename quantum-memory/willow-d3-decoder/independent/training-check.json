@@ -1,0 +1,15 @@
+{
+  "datasets": [
+    "dataset_0",
+    "dataset_1"
+  ],
+  "runs": 36,
+  "shots": 9216,
+  "score_max_abs_diff": [
+    4.265560127336698e-12,
+    8.67787022795774e-11,
+    1.6780055123177817e-10,
+    3.712252727439136e-12
+  ],
+  "count_features_equal": true
+}
