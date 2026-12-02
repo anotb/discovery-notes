@@ -1,0 +1,38 @@
+[
+  {
+    "name": "fig5d_raw_bitstrings_lambda_0.25.pkl",
+    "offset": 2440768062,
+    "bytes_compressed": 1140827576,
+    "bytes": 1749285659,
+    "crc32": "a59519e2",
+    "sha256": "39109b57f96651a29a3455fc91cd0d14342b03e3c0d5d9e6fb4d1f7fb359cc11",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig5.zip/content"
+  },
+  {
+    "name": "fig5d_raw_bitstrings_lambda_0.5.pkl",
+    "offset": 1297853350,
+    "bytes_compressed": 1142914335,
+    "bytes": 1749285659,
+    "crc32": "08b9caf1",
+    "sha256": "39e9a1d0bc9482727b4031151b71b935066cd59ce54ee129b10e328532353623",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig5.zip/content"
+  },
+  {
+    "name": "fig5d_raw_bitstrings_lambda_0.pkl",
+    "offset": 3581596017,
+    "bytes_compressed": 1138967189,
+    "bytes": 1749285704,
+    "crc32": "372a304f",
+    "sha256": "d9d24ce481496c2b5dde63f5088b8db595c8a1bf802944c7f6a1e457ad0e06b0",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig5.zip/content"
+  },
+  {
+    "name": "fig5d_results.pkl",
+    "offset": 4720563579,
+    "bytes_compressed": 861,
+    "bytes": 1513,
+    "crc32": "9309b932",
+    "sha256": "e303ff163bd9ff655a66146532d0db92d53a6b4db30f3168c944acb970219f71",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig5.zip/content"
+  }
+]

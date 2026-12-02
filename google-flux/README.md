@@ -4,7 +4,9 @@ At the final time and strongest matter–gauge coupling, **20.51%** of accepted 
 
 ![Measured connectivity and original-route occupation over time and across the three matter–gauge couplings.](google-hardware-connectivity.png)
 
-A separate Fig. 4 experiment tagged one link before evolution. For the qubit-23 files, changing the auxiliary bit’s position from 30 to 25 reproduces the deposited autocorrelation at two held-out electric fields. [Register-order comparison and measured traces](q23-register-order/)
+Across the six fields in Fig. 5d, increasing the pair-creation coupling caused a larger loss of connectivity near the charge resonance. The difference was 7.20 percentage points after the authors’ shot selection and 3.08 points with all shots included. [Field scan and independent replay](resonance-scan/)
+
+A separate Fig. 4 experiment tagged one link before evolution. Comparing its readout with every other link gave a spatial response map across the lattice. [All 70 acquisitions and comparison with both ideal circuits](tagged-response/) For the qubit-23 files, changing the auxiliary bit’s position from 30 to 25 reproduces the deposited autocorrelation at two held-out electric fields. [Register-order comparison and measured traces](q23-register-order/)
 
 ## What went into the count
 

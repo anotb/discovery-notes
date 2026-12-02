@@ -31,3 +31,5 @@ uv run --with numpy --with pandas python slots.py raw/fig4_results.pkl raw/fig4_
 ```
 
 [Measured counts and traces](slots.json) · [Source hashes and ZIP offsets](sources.json)
+
+A separate reduction tested all seven qubit-23 fields and the 27 later-time points with published curves. Moving the auxiliary label to slot 25 gives RMS error 0.01045 across those points. Simply swapping bits 25 and 30 gives 0.24192. The local control does not identify every remaining physical label. [Independent register-order test](independent/)
