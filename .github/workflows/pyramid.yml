@@ -9,6 +9,27 @@ on:
 permissions:
   contents: read
 jobs:
+  warped-elements:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: pyramid-cubature/warped-element
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install python-flint==0.9.0 numpy==2.5.2 scipy==1.18.1
+      - run: |
+          python controls.py
+          python independent/independent.py
+          python real_cell.py
+          python pipe_certificate.py
+          python mesh/census.py
+          python mesh/pipe.py
   proof:
     runs-on: ubuntu-24.04
     timeout-minutes: 6

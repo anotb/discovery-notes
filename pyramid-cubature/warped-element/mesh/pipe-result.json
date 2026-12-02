@@ -1,0 +1,94 @@
+{
+  "nodes": 5101,
+  "tetrahedra": 16191,
+  "pyramids": 2532,
+  "cold_nodes": 65,
+  "hot_nodes": 65,
+  "sampled_stiffness_relative_frobenius_max": 2.7253764194400764e-15,
+  "heat_rates": {
+    "2": {
+      "Gauss": {
+        "heat_rate": 0.020515743732354652,
+        "hot_terminal": 0.020515743732356456,
+        "cold_terminal": 0.020515743732353528,
+        "free_residual_inf": 8.135853102331225e-16
+      },
+      "Lobatto": {
+        "heat_rate": 0.02051709883268557,
+        "hot_terminal": 0.020517098832687708,
+        "cold_terminal": 0.02051709883268403,
+        "free_residual_inf": 5.551115123125783e-16
+      }
+    },
+    "3": {
+      "Gauss": {
+        "heat_rate": 0.020515745360324782,
+        "hot_terminal": 0.020515745360331655,
+        "cold_terminal": 0.020515745360321476,
+        "free_residual_inf": 7.979727989493313e-16
+      },
+      "Lobatto": {
+        "heat_rate": 0.020515748059224338,
+        "hot_terminal": 0.020515748059229386,
+        "cold_terminal": 0.020515748059220257,
+        "free_residual_inf": 1.0410509260205814e-15
+      }
+    },
+    "4": {
+      "Gauss": {
+        "heat_rate": 0.020515745384797418,
+        "hot_terminal": 0.020515745384798063,
+        "cold_terminal": 0.020515745384794167,
+        "free_residual_inf": 9.159339953157541e-16
+      },
+      "Lobatto": {
+        "heat_rate": 0.020515745421492013,
+        "hot_terminal": 0.02051574542149936,
+        "cold_terminal": 0.020515745421488266,
+        "free_residual_inf": 6.314393452555578e-16
+      }
+    },
+    "6": {
+      "Gauss": {
+        "heat_rate": 0.020515745385564176,
+        "hot_terminal": 0.02051574538557133,
+        "cold_terminal": 0.020515745385562934,
+        "free_residual_inf": 5.967448757360216e-16
+      },
+      "Lobatto": {
+        "heat_rate": 0.020515745385612582,
+        "hot_terminal": 0.02051574538561881,
+        "cold_terminal": 0.02051574538561027,
+        "free_residual_inf": 6.38378239159465e-16
+      }
+    },
+    "8": {
+      "Gauss": {
+        "heat_rate": 0.020515745385569703,
+        "hot_terminal": 0.02051574538557095,
+        "cold_terminal": 0.02051574538556519,
+        "free_residual_inf": 8.326672684688674e-16
+      },
+      "Lobatto": {
+        "heat_rate": 0.020515745385569512,
+        "hot_terminal": 0.020515745385571976,
+        "cold_terminal": 0.020515745385565626,
+        "free_residual_inf": 1.0243542125643046e-15
+      }
+    },
+    "12": {
+      "Gauss": {
+        "heat_rate": 0.020515745385567205,
+        "hot_terminal": 0.020515745385569675,
+        "cold_terminal": 0.02051574538556609,
+        "free_residual_inf": 7.251144129583054e-16
+      },
+      "Lobatto": {
+        "heat_rate": 0.020515745385568662,
+        "hot_terminal": 0.020515745385570147,
+        "cold_terminal": 0.020515745385566074,
+        "free_residual_inf": 6.661338147750939e-16
+      }
+    }
+  }
+}

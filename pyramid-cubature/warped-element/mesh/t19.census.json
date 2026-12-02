@@ -1,0 +1,30 @@
+{
+  "pyramids": 8017,
+  "valid": 8014,
+  "invalid": [
+    16261,
+    16352,
+    48587
+  ],
+  "nonparallelogram": 8017,
+  "nonplanar": 7239,
+  "min_jac_ratio": 0.017767899647938065,
+  "max_relative_gauss20_gauss48_difference": 1.8526619146586043e-06,
+  "max_relative_gauss48_lobatto48_gap": 5.342393194496253e-13,
+  "max_relative_gauss2_error_nodal_orthogonal_to_affine": 0.17915471116979945,
+  "max_relative_gauss2_error_single_base_basis": 0.09365849708448336,
+  "mean_relative_gauss2_error_all_fields": 0.004721825782535985,
+  "p50_p90_p99_max_worst_energy_errors": [
+    0.001819228564823797,
+    0.012754128597908738,
+    0.025661755012409786,
+    0.26477619026438703
+  ],
+  "pyramid_tags_at_max_fields_nodal_orthogonal_basis": [
+    16221,
+    47695,
+    16221
+  ],
+  "n_cells_with_worst_energy_error_gt_1pct": 1336,
+  "n_cells_with_worst_energy_error_gt_01pct": 4653
+}

@@ -1,0 +1,13 @@
+{
+  "gmsh_version": "4.15.2",
+  "gmsh_input_revision": "6f4263e60db2976a31cc163e84a8301f37def7fb",
+  "generator_threads": 1,
+  "generator_platform": "Windows x86-64",
+  "sha256": {
+    "coil.npz": "1c509c0701ad31944677e296853bd0d965c8a7c2cf7a2ee157d3880cfce7a935",
+    "t19.npz": "ade5f266445ad86bf9c23f0e1d3c21cc416ed2672775bcfe72f9f3cdbefd51eb",
+    "upstream/t19.geo": "931ae6dd195f76b03366e01bc800eecf9fa376252ce3b742ac3de7e54e9fb4c2",
+    "upstream/hybrid_mesh.geo": "b786dd0a58fdbea69580079cc1a67fd282a4b158c510053d55f2b9a3c6da30c7",
+    "upstream/LICENSE.txt": "c0458572300b8913de9fd50ffa50300cd79c381f7d83f6251abbede0cc80995c"
+  }
+}

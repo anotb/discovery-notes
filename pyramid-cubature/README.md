@@ -12,6 +12,8 @@ The formulas below give interior sample points and positive weights for integrat
 
 The comparison uses rules with all eight symmetries of the square. The new rules retain fewer symmetries. For the degree-eight rule, a function symmetric under exchange of the horizontal coordinates takes 27 evaluations, compared with 29 for the published rule using that same symmetry. [Published comparison](https://arxiv.org/html/2601.14488v1#S6)
 
+For pyramids with distorted bases, we proved that four-point Gauss integration can miss a single stiffness component and gave a certificate for its size. It reaches 26.48% of the energy in one Gmsh tutorial cell. The conductance error in a complete 5,101-node pipe test is only 0.081 ppm. [Warped cells, heat-flow test and proof](warped-element/)
+
 ## The degree-six rule
 
 This rule integrates every polynomial of total degree at most six on the reference pyramid below. The CSV gives rounded coordinates and weights for numerical use. Two interval proofs locate an exact rule near those decimals. [Nodes and weights](nodes.csv)
