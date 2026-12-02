@@ -42,6 +42,8 @@ Infineon publishes a four-mode thermal impedance for a silicon-carbide power mod
 
 If the cooling response can be **any positive mixture** of exponential modes, every fixed waveform incurs at least **11.2091%** excess in some finite network. Four equal stages at **1.086, 1.042, 0.989 and 0.883** times the required mean keep the worst-case excess below **23.4222%** across that entire class. Constant current exceeds **24.4094%** on one finite network. This settles which of those two policies has the better worst case. The best possible value for arbitrary mixtures remains between the lower and upper bounds. [Four-stage guarantee](mixture/four-stages/) · [Lower bound](mixture/math.md) · [Independent spectral calculation](audit/mixture/universal_four.py)
 
+For constant current specifically, the exact worst-case excess is **24.41130418%**. A two-rate network approaches it, and no positive spectrum can exceed it. [Sharp bound and extremal network](constant-current/)
+
 ## Replay
 
 From this directory, with Python 3, install `python-flint==0.9.0` and `mpmath==1.3.0`. The first two commands also run with the standard library alone.
