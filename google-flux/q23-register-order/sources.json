@@ -1,0 +1,56 @@
+{
+  "fig4_raw_data_he_0.4_qubit_23.pkl": {
+    "name": "fig4_raw_data_he_0.4_qubit_23.pkl",
+    "offset": 8182885766,
+    "bytes_compressed": 188619998,
+    "bytes": 284639832,
+    "crc32": "e60ea7d7",
+    "sha256": "3a309d8c9df9a1d6cbc5688b461625fdf18105a9bfcee0b709f1158941be3941",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig4.zip/content"
+  },
+  "fig4_raw_data_he_0.6_qubit_23.pkl": {
+    "name": "fig4_raw_data_he_0.6_qubit_23.pkl",
+    "offset": 10066283399,
+    "bytes_compressed": 188161731,
+    "bytes": 284639832,
+    "crc32": "8b36a60e",
+    "sha256": "8dea49abdc554a3eec9fb99cabeec1ec21c34b5dd37f0bfb0391e8b69d303446",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig4.zip/content"
+  },
+  "fig4_raw_data_he_0.8_qubit_23.pkl": {
+    "name": "fig4_raw_data_he_0.8_qubit_23.pkl",
+    "offset": 12379276059,
+    "bytes_compressed": 187806133,
+    "bytes": 284639832,
+    "crc32": "e0313d7d",
+    "sha256": "690db81daf04363e9d284a1a99e4a52135ba3bea0029e52aee7dfdeca07e83f7",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig4.zip/content"
+  },
+  "fig4_raw_data_he_1.4_qubit_23.pkl": {
+    "name": "fig4_raw_data_he_1.4_qubit_23.pkl",
+    "offset": 14473517890,
+    "bytes_compressed": 186943396,
+    "bytes": 284639832,
+    "crc32": "6984a670",
+    "sha256": "b2ae25bb1746333482014bb5cf86374824987a2fdc99dd81b37f9d8cc5e91eec",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig4.zip/content"
+  },
+  "fig4_raw_data_he_0.6_qubit_19.pkl": {
+    "name": "fig4_raw_data_he_0.6_qubit_19.pkl",
+    "offset": 9689555293,
+    "bytes_compressed": 188171511,
+    "bytes": 284639832,
+    "crc32": "930a1ad0",
+    "sha256": "fddc617cfb5ab4b8f7f2150005d32a6f0960909f6528f78053a8d4592cacf7cf",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig4.zip/content"
+  },
+  "fig4_results.pkl": {
+    "name": "fig4_results.pkl",
+    "offset": 0,
+    "bytes_compressed": 6899,
+    "bytes": 32140,
+    "crc32": "5cbaa918",
+    "sha256": "4e4f47ac730a493e0e19daa84c5482126bb21b57a18912f44206e1eeaf9db708",
+    "url": "https://zenodo.org/api/records/15008487/files/Fig4.zip/content"
+  }
+}

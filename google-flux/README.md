@@ -4,6 +4,8 @@ At the final time and strongest matter–gauge coupling, **20.51%** of accepted 
 
 ![Measured connectivity and original-route occupation over time and across the three matter–gauge couplings.](google-hardware-connectivity.png)
 
+A separate Fig. 4 experiment tagged one link before evolution. For the qubit-23 files, changing the auxiliary bit’s position from 30 to 25 reproduces the deposited autocorrelation at two held-out electric fields. [Register-order comparison and measured traces](q23-register-order/)
+
 ## What went into the count
 
 A separate calculation isolates the effect of the digital time steps in the zero-coupling, no-string preparation. Nine ideal circuit steps give **1.4382%** connectivity. The largest probability the continuous Hamiltonian can approach, even given arbitrarily long evolution, is **0.00223524%**. Both numbers are for the noiseless model. [Exact ceiling, circuit calculation and figure](continuum-ceiling/)
