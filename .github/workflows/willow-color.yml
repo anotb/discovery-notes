@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'quantum-memory/willow-color-decoder/**'
+      - 'quantum-memory/willow-syndrome-memory/**'
       - '.github/workflows/willow-color.yml'
   workflow_dispatch:
 permissions:
@@ -32,3 +33,9 @@ jobs:
           python older-experiment/check.py
           python decay/older.py older-experiment/counts.json
           python raw_replay.py --fetch --run tuned_Z_r014
+      - name: Check matched detector pairs across both experiments
+        working-directory: quantum-memory/willow-syndrome-memory
+        run: |
+          python replay.py
+          python magnitude.py
+          python independent/confidence.py

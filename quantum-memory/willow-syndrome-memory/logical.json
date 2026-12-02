@@ -1,0 +1,410 @@
+{
+  "False.traditional_calibration.X": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.0030009218480486215,
+      "p_two": 0.5140074238616745,
+      "n": 60000,
+      "overlap_shots": 47212,
+      "all_marked": 26342,
+      "all_failed": 15321
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": 0.0018737703568100824,
+      "p_two": 0.6967232854954584,
+      "n": 60000,
+      "overlap_shots": 39253,
+      "all_marked": 26342,
+      "all_failed": 15321
+    },
+    "si1000.windows": {
+      "risk_difference": 0.010181914213085118,
+      "p_two": 0.031139754120583493,
+      "n": 60000,
+      "overlap_shots": 47212,
+      "all_marked": 26342,
+      "all_failed": 16647
+    },
+    "si1000.full": {
+      "risk_difference": 0.008788248074264138,
+      "p_two": 0.07576983585484745,
+      "n": 60000,
+      "overlap_shots": 39253,
+      "all_marked": 26342,
+      "all_failed": 16647
+    }
+  },
+  "False.traditional_calibration.Z": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.00023690698678666654,
+      "p_two": 0.9583076892875867,
+      "n": 60000,
+      "overlap_shots": 47348,
+      "all_marked": 27069,
+      "all_failed": 14790
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": 0.0028390684147404158,
+      "p_two": 0.5478205121949484,
+      "n": 60000,
+      "overlap_shots": 39586,
+      "all_marked": 27069,
+      "all_failed": 14790
+    },
+    "si1000.windows": {
+      "risk_difference": -0.0021800606129595596,
+      "p_two": 0.6373133585839338,
+      "n": 60000,
+      "overlap_shots": 47348,
+      "all_marked": 27069,
+      "all_failed": 15904
+    },
+    "si1000.full": {
+      "risk_difference": 0.0003599134267783323,
+      "p_two": 0.9407408555605951,
+      "n": 60000,
+      "overlap_shots": 39586,
+      "all_marked": 27069,
+      "all_failed": 15904
+    }
+  },
+  "False.traditional_calibration.both": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.0016140192874351202,
+      "p_two": 0.6170605588567246,
+      "n": 120000,
+      "overlap_shots": 94560,
+      "all_marked": 53411,
+      "all_failed": 30111
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": 0.0023572248066206134,
+      "p_two": 0.4842395317555407,
+      "n": 120000,
+      "overlap_shots": 78839,
+      "all_marked": 53411,
+      "all_failed": 30111
+    },
+    "si1000.windows": {
+      "risk_difference": 0.003979033475803824,
+      "p_two": 0.22862029322916677,
+      "n": 120000,
+      "overlap_shots": 94560,
+      "all_marked": 53411,
+      "all_failed": 32551
+    },
+    "si1000.full": {
+      "risk_difference": 0.004567048356369996,
+      "p_two": 0.1870469517321227,
+      "n": 120000,
+      "overlap_shots": 78839,
+      "all_marked": 53411,
+      "all_failed": 32551
+    }
+  },
+  "False.traditional_calibration_and_rl_fine_tuning.X": {
+    "frequency_calibrated.windows": {
+      "risk_difference": -0.0014399322345901673,
+      "p_two": 0.7439121527630261,
+      "n": 60000,
+      "overlap_shots": 43552,
+      "all_marked": 21207,
+      "all_failed": 11913
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": -0.0011436081938151254,
+      "p_two": 0.8045519672966306,
+      "n": 60000,
+      "overlap_shots": 37271,
+      "all_marked": 21207,
+      "all_failed": 11913
+    },
+    "si1000.windows": {
+      "risk_difference": 0.0030627211240124024,
+      "p_two": 0.5007416706919448,
+      "n": 60000,
+      "overlap_shots": 43552,
+      "all_marked": 21207,
+      "all_failed": 12975
+    },
+    "si1000.full": {
+      "risk_difference": 0.0023583932647970184,
+      "p_two": 0.6202686472314503,
+      "n": 60000,
+      "overlap_shots": 37271,
+      "all_marked": 21207,
+      "all_failed": 12975
+    }
+  },
+  "False.traditional_calibration_and_rl_fine_tuning.Z": {
+    "frequency_calibrated.windows": {
+      "risk_difference": -0.00021864184744488716,
+      "p_two": 0.9601833634898316,
+      "n": 60000,
+      "overlap_shots": 42872,
+      "all_marked": 20685,
+      "all_failed": 11638
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": -0.001846766212709153,
+      "p_two": 0.6864313334367289,
+      "n": 60000,
+      "overlap_shots": 36788,
+      "all_marked": 20685,
+      "all_failed": 11638
+    },
+    "si1000.windows": {
+      "risk_difference": 0.008514083198566861,
+      "p_two": 0.05784288564973213,
+      "n": 60000,
+      "overlap_shots": 42872,
+      "all_marked": 20685,
+      "all_failed": 12480
+    },
+    "si1000.full": {
+      "risk_difference": 0.007078342135012631,
+      "p_two": 0.13026642233689237,
+      "n": 60000,
+      "overlap_shots": 36788,
+      "all_marked": 20685,
+      "all_failed": 12480
+    }
+  },
+  "False.traditional_calibration_and_rl_fine_tuning.both": {
+    "frequency_calibrated.windows": {
+      "risk_difference": -0.0008327045124627342,
+      "p_two": 0.7886906395572303,
+      "n": 120000,
+      "overlap_shots": 86424,
+      "all_marked": 41892,
+      "all_failed": 23551
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": -0.001493734166547227,
+      "p_two": 0.6459445486064141,
+      "n": 120000,
+      "overlap_shots": 74059,
+      "all_marked": 41892,
+      "all_failed": 23551
+    },
+    "si1000.windows": {
+      "risk_difference": 0.005773147906917893,
+      "p_two": 0.07081360706206602,
+      "n": 120000,
+      "overlap_shots": 86424,
+      "all_marked": 41892,
+      "all_failed": 25455
+    },
+    "si1000.full": {
+      "risk_difference": 0.004708614189574788,
+      "p_two": 0.15826826074140055,
+      "n": 120000,
+      "overlap_shots": 74059,
+      "all_marked": 41892,
+      "all_failed": 25455
+    }
+  },
+  "True.traditional_calibration.X": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.006421885428374101,
+      "p_two": 0.20847052028426538,
+      "n": 50000,
+      "overlap_shots": 39096,
+      "all_marked": 21791,
+      "all_failed": 12925
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": 0.009859359877721184,
+      "p_two": 0.0660602659476434,
+      "n": 50000,
+      "overlap_shots": 32895,
+      "all_marked": 21791,
+      "all_failed": 12925
+    },
+    "si1000.windows": {
+      "risk_difference": 0.0022310287041546043,
+      "p_two": 0.6700019975719675,
+      "n": 50000,
+      "overlap_shots": 39096,
+      "all_marked": 21791,
+      "all_failed": 13961
+    },
+    "si1000.full": {
+      "risk_difference": 0.002593221753993713,
+      "p_two": 0.6366651674024735,
+      "n": 50000,
+      "overlap_shots": 32895,
+      "all_marked": 21791,
+      "all_failed": 13961
+    }
+  },
+  "True.traditional_calibration.Z": {
+    "frequency_calibrated.windows": {
+      "risk_difference": -0.00011425173946096636,
+      "p_two": 0.9821201684556491,
+      "n": 50000,
+      "overlap_shots": 39343,
+      "all_marked": 22086,
+      "all_failed": 12651
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": -0.0016884799348843168,
+      "p_two": 0.7522806764773109,
+      "n": 50000,
+      "overlap_shots": 32363,
+      "all_marked": 22086,
+      "all_failed": 12651
+    },
+    "si1000.windows": {
+      "risk_difference": -0.003815726824614105,
+      "p_two": 0.46395229229673085,
+      "n": 50000,
+      "overlap_shots": 39343,
+      "all_marked": 22086,
+      "all_failed": 13519
+    },
+    "si1000.full": {
+      "risk_difference": -0.005194638128972853,
+      "p_two": 0.34308294376233595,
+      "n": 50000,
+      "overlap_shots": 32363,
+      "all_marked": 22086,
+      "all_failed": 13519
+    }
+  },
+  "True.traditional_calibration.both": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.00316620734500692,
+      "p_two": 0.38013692820471934,
+      "n": 100000,
+      "overlap_shots": 78439,
+      "all_marked": 43877,
+      "all_failed": 25576
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": 0.004112475112100443,
+      "p_two": 0.2776216496324695,
+      "n": 100000,
+      "overlap_shots": 65258,
+      "all_marked": 43877,
+      "all_failed": 25576
+    },
+    "si1000.windows": {
+      "risk_difference": -0.0007808862763586048,
+      "p_two": 0.8325438212192939,
+      "n": 100000,
+      "overlap_shots": 78439,
+      "all_marked": 43877,
+      "all_failed": 27480
+    },
+    "si1000.full": {
+      "risk_difference": -0.0012824756963081497,
+      "p_two": 0.7408780330340383,
+      "n": 100000,
+      "overlap_shots": 65258,
+      "all_marked": 43877,
+      "all_failed": 27480
+    }
+  },
+  "True.traditional_calibration_and_rl_fine_tuning.X": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.0009489994188109919,
+      "p_two": 0.846521852363344,
+      "n": 50000,
+      "overlap_shots": 36292,
+      "all_marked": 17756,
+      "all_failed": 10218
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": -0.001469925344339533,
+      "p_two": 0.7753539706388891,
+      "n": 50000,
+      "overlap_shots": 31095,
+      "all_marked": 17756,
+      "all_failed": 10218
+    },
+    "si1000.windows": {
+      "risk_difference": 0.004235329584225142,
+      "p_two": 0.4012379208236746,
+      "n": 50000,
+      "overlap_shots": 36292,
+      "all_marked": 17756,
+      "all_failed": 11157
+    },
+    "si1000.full": {
+      "risk_difference": 0.002489896067836506,
+      "p_two": 0.6368461250949529,
+      "n": 50000,
+      "overlap_shots": 31095,
+      "all_marked": 17756,
+      "all_failed": 11157
+    }
+  },
+  "True.traditional_calibration_and_rl_fine_tuning.Z": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.006853292600206551,
+      "p_two": 0.16113857610846127,
+      "n": 50000,
+      "overlap_shots": 35465,
+      "all_marked": 16943,
+      "all_failed": 9857
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": 0.005612712875961653,
+      "p_two": 0.27254546105576105,
+      "n": 50000,
+      "overlap_shots": 30060,
+      "all_marked": 16943,
+      "all_failed": 9857
+    },
+    "si1000.windows": {
+      "risk_difference": 0.007400424467569906,
+      "p_two": 0.14213713734894937,
+      "n": 50000,
+      "overlap_shots": 35465,
+      "all_marked": 16943,
+      "all_failed": 10688
+    },
+    "si1000.full": {
+      "risk_difference": 0.009607637812420047,
+      "p_two": 0.0673304945959449,
+      "n": 50000,
+      "overlap_shots": 30060,
+      "all_marked": 16943,
+      "all_failed": 10688
+    }
+  },
+  "True.traditional_calibration_and_rl_fine_tuning.both": {
+    "frequency_calibrated.windows": {
+      "risk_difference": 0.003852579401812921,
+      "p_two": 0.26595528666878043,
+      "n": 100000,
+      "overlap_shots": 71757,
+      "all_marked": 34699,
+      "all_failed": 20075
+    },
+    "frequency_calibrated.full": {
+      "risk_difference": 0.0020161276186785775,
+      "p_two": 0.5786683843615734,
+      "n": 100000,
+      "overlap_shots": 61155,
+      "all_marked": 34699,
+      "all_failed": 20075
+    },
+    "si1000.windows": {
+      "risk_difference": 0.005791842085423376,
+      "p_two": 0.10442206105569754,
+      "n": 100000,
+      "overlap_shots": 71757,
+      "all_marked": 34699,
+      "all_failed": 21845
+    },
+    "si1000.full": {
+      "risk_difference": 0.005993226878604361,
+      "p_two": 0.1073557933955816,
+      "n": 100000,
+      "overlap_shots": 61155,
+      "all_marked": 34699,
+      "all_failed": 21845
+    }
+  }
+}
