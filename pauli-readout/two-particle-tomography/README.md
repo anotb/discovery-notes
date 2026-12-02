@@ -4,6 +4,8 @@ Suppose a register of $m\ge4$ qubits has exactly two occupied sites. **Six setti
 
 For two spin blocks, each with two electrons or two holes and at least four orbitals, the exact minimum is **36**. The blocks can be entangled. For the twelve-qubit lithium hydride model of Bravyi and colleagues, the sector with two electrons of each spin has dimension 225. Those 36 settings recover all 50,625 operator coordinates, including the known trace, across that sector. These counts concern ideal outcome probabilities. They do not specify a shot budget. [Molecular example](https://arxiv.org/abs/1701.08213)
 
+The same counting problem has a general answer for any fixed particle number. With three particles, the optimal number that works at every register size is 30. [General formula and finite-size proofs](../fixed-filling-tomography/)
+
 ## The measurement
 
 Write $|S\rangle$ for the computational basis state whose occupied sites form the two-element set $S$. Take $c=3/5$, $s=4/5$, and let each site $i$ have a phase $z_i$ of modulus one. In setting $h=0,1,\dots,5$ measure

@@ -1,6 +1,6 @@
 # How many measurement settings does a molecular Hamiltonian need?
 
-For neutral hydrogen chloride in its known spin sector, one tilted axis on all 20 qubits suffices to read the energy. With axes restricted to X, Y and Z, four settings are necessary and sufficient. The construction also gives optimal product measurements for tomography on one-hole registers. [Hydrogen chloride, proof and shot statistics](hcl-one-setting/)
+For neutral hydrogen chloride in its known spin sector, one tilted axis on all 20 qubits suffices to read the energy. With axes restricted to X, Y and Z, four settings are necessary and sufficient. The construction also gives optimal product measurements for tomography on one-hole registers. [Hydrogen chloride, proof and shot statistics](hcl-one-setting/) · [Optimal setting counts for any fixed particle number](fixed-filling-tomography/)
 
 For the 12-qubit lithium hydride Hamiltonian in Hamamura and Imamichi's Table I, the paper bounded the number of local Pauli measurement settings between 130 and 136. **The exact answer is 131.** The corresponding answers are **202 for beryllium hydride** and **356 for water** in the same paper's Jordan–Wigner encoding. The proof uses the authors' cited Hamiltonians, including every nonconstant term. These numbers apply to those files, geometries, encodings and unrestricted product-Pauli readouts. [Original comparison, Table I](https://www.nature.com/articles/s41534-020-0284-2) · [Bravyi et al. source data](https://arxiv.org/abs/1701.08213)
 
