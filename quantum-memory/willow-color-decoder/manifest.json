@@ -1,0 +1,434 @@
+{
+  "traditional_X_r006": {
+    "circuit_ideal.stim": "f1f9d7912e229fc3fb3568d5188ebed24ee3a27417889737d408e681de4a92fe",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "91f18d290aecaf332fa1a2fef15d5a18c56c4565eaedc3222328e16943aeb873",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "81be77b21c47ec6ccdec9153486194c7acb9be902c2f4c44718aad96aab342ef",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "0bf0fa850d3d04af72f473adc31bbd4240bf1164dc48451db8ee613980955d8e",
+    "detection_events.b8": "f32d30407a19c9b8da0f01a200a345ff4c018f34fc6a26ed332bde1cb4f7210d",
+    "metadata.json": "8c1725c35bfb25775fd6f70529933734ae58a1ac8c4748be83569f1789938645",
+    "obs_flips_actual.b8": "abd88968437fee9a1720a8ae6e6f282ea755063cc00b5d2edf34daea3422b5aa"
+  },
+  "traditional_X_r010": {
+    "circuit_ideal.stim": "95d02bd2afaa904906030fe54a59af469bea2be851ba240c27362c263c9d36fc",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "946d6b22254af0605a215d661f58f2caaa172a9e7c34fb6ebeac4bf6dad6f276",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "6242f5c023de8eb3d3fd4fd01bb7bdd68f4029a7dd986a86b9342a7490adfe0a",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "06e48fb471fe3b929cb747838638dbac03aeb7b132422009400ce93bc8cd93ff",
+    "detection_events.b8": "9dcb07f2795e87bad720754da1055e515e4f5801f653ead89e3ee0df15528155",
+    "metadata.json": "f1f0ad6b501b8883affd167be9606f0fec86105734231f4145326d61033717f5",
+    "obs_flips_actual.b8": "1231e0792e8e5f7c372b8b54ce1c440769bdce7ac0be9eea6104cc7b1907fc2d"
+  },
+  "traditional_X_r014": {
+    "circuit_ideal.stim": "d74df467a9023710f432624924a9e152c5bfae9ffc7e37aaf90078be71f26932",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "cb38f24b5376b48a98ac4b4e5e8196691a5caca821fe93d5249c5adfecbbfed8",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "df872f1f5d67901954576fee3c7a367c1a0c618f59dd5eaf115db75a507efc1e",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "3191b33710ec93241319e6b582b75dd761d7f63c915923fa590b5acc34966d3c",
+    "detection_events.b8": "ca2d79b8651792fe3fd84071521ebe81f2d56fb57b2de5c8971e250f5f5bc3ef",
+    "metadata.json": "3338caa738551b7812f21dfc80e2c5e5ae627ba1bdd82af39199f856121cab86",
+    "obs_flips_actual.b8": "a6de1cfcafddde092d3e2a036730e5749f3536a75644fdc41ac6c8617c2690b8"
+  },
+  "traditional_X_r018": {
+    "circuit_ideal.stim": "a6e7ed7368feb3c60d85a5de98beb8bc31a20187324c32618470b95c08107984",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "b76d82263ba26d054d72f4e02ca3af6eb8f54cec3e2620b08d95a34d5ac58706",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "290fec967d6dd8322a58c6601c66017218b50e65ba63762bc471aa1492655d04",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "c288e6fdeb18de9eb43d9d0572814c2de1577b484c4514b9485af5d87ba7722c",
+    "detection_events.b8": "62775e796664721f1e2c68e45cad5b99bcd0f497e07e6370820a0a006a1b271d",
+    "metadata.json": "74d9446d0cf2ce7d658e745a8ddf10db17c007433424006c3877219553ee8ba0",
+    "obs_flips_actual.b8": "cb0a70d2b91d37eb7417dade84c2a47368f20374e6521e2e4496cd74b161a7d0"
+  },
+  "traditional_X_r022": {
+    "circuit_ideal.stim": "44d035361592f8012adc4e7dd0ba8a47d9ed64fb95da9b5740a056545323c0dd",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "9c78e298f0fdaaeaebc789353bd3a228f35b6e3f064b2a9364795ca87257ccc8",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "dde46b4a5a994a800c80c774cfa47bd38dc09b05317f8aa5e356923a29b249e8",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "f8c978d960a280fbfe9440e81d7dfd2d9d3fe83236ceae76c4832a6d81c3ae65",
+    "detection_events.b8": "89e95862d9a2b5c631c5bf03fa6053b4ed6e3a1c0d2ed251d16cad8947ef59bd",
+    "metadata.json": "e12b10fce1f5a3ec58752a4f28a4949fcdc3da57f404397b39cd98a88f15ce74",
+    "obs_flips_actual.b8": "f3b0c0b2b0217b1f3e8ca6459cdfceb7c598b5ac739ff776e4022f8b63acdcd2"
+  },
+  "traditional_X_r026": {
+    "circuit_ideal.stim": "30deb72c9373b9c7ee12d5d2bbf1821366632f8487e6c8f43f5027e3ce8aa926",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "91a4bd2eb632e2c985b908f260b58e974c778b22cfcc819cf04fab90ea6393b6",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "14ae4a682994ee88098891a708793f1b04d7188bd2c952e4f72219de8a33e7cd",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "83ba08ebf7c5ace1f23507fc0eecedad11f91ff5660112efdab25091d96b3402",
+    "detection_events.b8": "75249bcf83923aa8d09cc0d78ae2cacc0b8ac741fc25580c96690892ad9eb9a7",
+    "metadata.json": "2b9ce4a1a31ccb805a5fcb4e72410d4181f9f504918e0f76b2ea83f4163621db",
+    "obs_flips_actual.b8": "cf55bb04220dc7b2ffe3609ffb6db28db7914b58372cffe50c5066175eff5cd8"
+  },
+  "traditional_X_r030": {
+    "circuit_ideal.stim": "0b86841d65f2cd6e46e146de2ea7a7875bd952e26d4fa1dd3e4dd560e39328b8",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "bde910cb04d02dc4d2bc99d9025bf4576d2ad436961756d87adb788ae22890e5",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "9d38fd525a43192e98709948ee6ad53ae64383d6ccd26fd6ce04a1ba34678c8d",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "d152a5826444c7585ad8826cd850d11ac24367b7ea4efd733a40afda911eeef1",
+    "detection_events.b8": "9499c08489e8be822d39752c8c27a02cf087c045007d741abe1d0ad7796ca656",
+    "metadata.json": "a27956ef24de69c91b5c18d08b39a0ec6f04569c7f8bdb3cce296058ce6ef6f4",
+    "obs_flips_actual.b8": "d52d44fb0ff6d81796fdb7db2e68b31f7841325b969fa6b1d0ef61dc872830d3"
+  },
+  "traditional_X_r034": {
+    "circuit_ideal.stim": "f7632ce50cdff15e2cd5acc61c9da7dffcff159c030e702ab2f5ef87144d1f2c",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "2c43d3d1ec347657384abe68f63371d25306734fe9b0af6865ac5d9222ad0305",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "371f9076a40c72174be5cc4277f09052b7579a8d379658b53325369be42a3650",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "71e0a0393141b03d81dc32f9d79339c9f8bbb44d6cbd23b93560338351b5cf35",
+    "detection_events.b8": "f6f0c937bf23d763e2a2e9a5d619483c79de19442bfa666299b846e4720e40b8",
+    "metadata.json": "f862316b16b1a27499b8aa52e85e1661d089ab1e6d8a9c4df207483b4f077c01",
+    "obs_flips_actual.b8": "246b6029bb716b344575fca90b3ce956b26b681235354d0e90f537d6f1af2e61"
+  },
+  "traditional_X_r038": {
+    "circuit_ideal.stim": "52ca96c1ffb48274f803e201c92f1f69c49714ccf22ede22526195f38d1efed4",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "5efc26105730726a632c294d35da1eecced8543031eab5af0b185b55489f4f09",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "147cdcd602ccd0b791590d3955643f3646a532eb9cef3bd6f575f2843e36e9e8",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "0550a987952fd777ee17b6f3bc9036d602e1dc71939a0416058dd150098dab31",
+    "detection_events.b8": "6998d8330429ca4df65920eff66929f2c4473fe4e46c6b285ca4663e1d320f30",
+    "metadata.json": "0f5c21494310caf5d9ac99fbd3a2a78b2e5b42980ce9009c6d892cd506cdd739",
+    "obs_flips_actual.b8": "1f47039684240513e8a1ef541881ef0ee0ae5b5be5d4118ae83865b61b28081a"
+  },
+  "traditional_X_r042": {
+    "circuit_ideal.stim": "3aaa812fcdc959e098d0c6dff1cd79b356daaae6d3def7d98d8713a0ec335b8b",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "ad44729ef9c157ff9e98d3936dd4d222f496abf1d81f9feb425b5204cf9a96bf",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "178f5ef4501334329a78cdda97e8134152b1fc2f6b6c654af8171edb28a63a71",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "562d6879232046aa70d0d1f98ab8ae85443a8e1dbca6c72b02a995fa51837591",
+    "detection_events.b8": "6038d3ada90fbe63760f7197bec5b448a92ed285d9a8e5770a343bc0454a8fd0",
+    "metadata.json": "347e7a57e33a16542d1746a2b42f09346678c5b8c57e601f339e4ae04ca9c535",
+    "obs_flips_actual.b8": "6fca7bc3a8ef420dcd2e1bdca2f745b0e9abe3fab97bf03f9113932a3928b602"
+  },
+  "traditional_X_r046": {
+    "circuit_ideal.stim": "d71c60e037015455307eeaaff55205400700713a8cc218693ef5210d75fde0d2",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "4a493fe0b4c65d871cd15dd9247e62335444f06d9712110aff0b43df7092a9a1",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "0ef7c7207907aa95eab160f2d5dcf9be5a3956a540a71ecc5485d608bce11110",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "586f3a8fc664b5695430c26039d6fbeac726691b015ad59a2039db35c4245416",
+    "detection_events.b8": "45f338b8c2d5705184eb6a3ff24d0cb3009edf235a85ee8bb83562c5defc2796",
+    "metadata.json": "2c3337edd07939bba4a6dc0b00568354686705e45c66ff13a0a11f97f4f44ca0",
+    "obs_flips_actual.b8": "c0b90dc998b58ebf1c27f8b2f28617f7dc311411048b7741806faf7b080d315b"
+  },
+  "traditional_X_r050": {
+    "circuit_ideal.stim": "661f74e346644805c13a6943e4e349704b93a05e437884531044a1568a4f67da",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "9124692ab4092fe4d8a0c2600a5c54aa6fc2d26dabab785d9354b8fa71f1474b",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "2e1352f6ec41094e5aa8ce92521d8518052d405260d70c4c26d02f23c1b742ac",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "875bb48f65ae39261f710792153d6f64a034f5e64400c613e8793df926131628",
+    "detection_events.b8": "0e4f5a2bb5e9631b3aefcca19a88489f9c384607b7b829c862f65c09345abe5e",
+    "metadata.json": "82ecd65913775b2da7878e601107ea7c546c61505decbbc1fe17849283718023",
+    "obs_flips_actual.b8": "cb5b10b7dfb8a232f2c56dc6fba22e231418ec94c630ec7af0e7e3b2b02dc2ca"
+  },
+  "traditional_Z_r006": {
+    "circuit_ideal.stim": "8a3bafcb43f14ad0343c6aee45f58170b88086b06d91caaa14f3d12170428697",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "11ecf497f9a80416ca0c0b85f9af6b4df30c8766ef1ec6a43876cd3d0d125222",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "ab9ca76ae326d5437276c57da2b292affb72eb7aff937ca6f7ad6e8c01a079b3",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "e836bc0ac82cc3cedd9440c0eaf28d3831f01b45a69fc232cf19eaba2c4fe4b5",
+    "detection_events.b8": "85101d10ecc4c0b5d87f979cca144aea2447160bececf4b5f413421247cb3376",
+    "metadata.json": "99b69b8ae87c9ce2f56aaab26e7cb9885dedccfddee75e06eb5a8e6b2fc74aea",
+    "obs_flips_actual.b8": "37cc517bc184f50076a37cdddca863c9670eae1cfbcd1b4cf0dbfd133fa386d8"
+  },
+  "traditional_Z_r010": {
+    "circuit_ideal.stim": "30f85b44ec114aa08b40ad2b50bfa84d7574c6c98b84c4ac0652883b97c86256",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "4391a7f101126c11d4b462cf215d5845e981a1dc9ed336dfbe32ad6982dbeb70",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "073ba32b30c955a579a5723b181b67ba4768a832f1746fb6973174bbed30b537",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "78180b3e3b1f9210fac3ab43a1206b27c17f438cf98cb2270dbb7b2b0fea0d89",
+    "detection_events.b8": "192457ccf7f6184beb6edc8638286c2dfea375c21b3d3c769ee6d373aa03ef36",
+    "metadata.json": "60d5a45233bf4aeea5e410bf19fd4a619f33f803e280d860699a4797b3d8760b",
+    "obs_flips_actual.b8": "da1d9a2a8fa2c2cace7ce9522f74afe7bc94053e27c1489f2e266781ba20a67b"
+  },
+  "traditional_Z_r014": {
+    "circuit_ideal.stim": "b014cebdd6e59896a6ae6c6483de7327ee40470e981075ff7dc2d2ca26fc7d9d",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "d2ac98daf05616481b6392f4f1363a1e69a2bacbec2c5f96eed083f0b6e60be4",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "5e3faf425e4aa9de0c9dbbb4ca1b5d95b09aa0de0bb54da71b98dc5b903980e3",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "bfae7a93d277b013812af42a64587e3ddc92a7b20b0480e5c01ad1c78e7f0dac",
+    "detection_events.b8": "cbdb6720d5c29b7de1d714042aa4e797877f9ab3a6272c2ada03af575f35a691",
+    "metadata.json": "16dae4cf486617b7e055b3886d8d0024f94444c788f6bf3bad7c36498661e118",
+    "obs_flips_actual.b8": "6fa56eea995975dd17a68c4138e919c874decd8bc6350684d7f61fe7f8a5caa1"
+  },
+  "traditional_Z_r018": {
+    "circuit_ideal.stim": "ab0342eadd2d5e68e6a51f2724a10da85ba07ee59d43c502e7c46629ee7f8704",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "b15f9d8881b574a48c4faf1a14411615ef1dfb804f39b2a8ebc5d30d1734c1c5",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "f37d46f01aec81e8c548d3137a0cd6824ca465753aea3ad9f5d253b908beb2f6",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "b9701be7cc84562d44c6a44d8c6dceee724fc53eee0ade33d4c7898da5eb90c9",
+    "detection_events.b8": "9115174b1d0935c2b31ce1baee5a57d2d32d961027f2aeab6948e006a49c3e39",
+    "metadata.json": "2409a92434ea7a32d073ad20eb7ceb30024894da400f4b974ff121d47d6d6191",
+    "obs_flips_actual.b8": "255749e941bdb70e478ef2a4fed3f71a3ef5169b7210a3cdbb8e5c64c73aa065"
+  },
+  "traditional_Z_r022": {
+    "circuit_ideal.stim": "5505c0640c58390f494f5b348ce6950f0657e52b1aef5411a5f7705a04366228",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "b3ada4541e277c3b05b77a2a25108d4c83c240a086d51360238f7a52d90b32f0",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "53058c4ee5b850a8da5f06347790f870c64132471d9e34457d71cc1631fabb7d",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "472578f55951ae1f22d2bffca7452973c507e5e34f2cb4fbcf2d777fb7becd00",
+    "detection_events.b8": "f8bb043b0d270102b6c914b012400ef811e9bcd484a0f0f61dcb7f4e62ebffb1",
+    "metadata.json": "1e0ddc915548e532349921f8a792cadb8e6c0d54d613dc10edd59f526558f99f",
+    "obs_flips_actual.b8": "9d3537206309c5a45dad226a3caf8de142fcaa4260f92389bbe0c84cd9041aba"
+  },
+  "traditional_Z_r026": {
+    "circuit_ideal.stim": "4bde60a88b17116103dd858888456735b4693a0436002baa279ad3aca3508125",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "e31f8f5dad808b1096715317c1221c238e6b7212e9f7817c5d0175d2b2afaf1c",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "55cfc98cce61be0fff877b732cb1cb9c84e75652b4973873075052e104d5c4c0",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "410096ff37e00d2c6aa051078d8f71e4f4265af4bc805aa319d63549784b6034",
+    "detection_events.b8": "ee268b63f7817c12d4d770c95928bd3485efc4eedb28737afbe79c63cb311e3c",
+    "metadata.json": "d69ec6edb6b54fdd17b94ebec1aedf2d42f97b2fad4efb0410559ca403ac70e6",
+    "obs_flips_actual.b8": "5f9be678e8f4ed3ef34311ccf95494fdcd41cb6778b6ddb792f552ae4b9c0089"
+  },
+  "traditional_Z_r030": {
+    "circuit_ideal.stim": "4965d79721370a5670a621c0a2867b673721ced12e9539e9c174412013438614",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "80def8b5e16d33214fc3b76f3dba2e1d303c714db5d38e1135e28529c77ebd93",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "6d638417eef34269d7ae11f714ec72cb4a12dbd40bc57c216bd74859bac7c379",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "6dbc92bfabe8427808ae96cedfcb42eda1f8f38eaebd498a41f0a733717477bb",
+    "detection_events.b8": "ebc148901f5a01add8087f2b5a18a7f535c5b9458c9c9cac1c89a47078ab884d",
+    "metadata.json": "6d0cb678f4f4366b7f9e38c81685cd99feba80903ea0a559ac1e460d290123fa",
+    "obs_flips_actual.b8": "eb9570fe1cd4e812e8ab06fceee9b87259f365f95fff13472304ec9be605b07c"
+  },
+  "traditional_Z_r034": {
+    "circuit_ideal.stim": "1599f7d05e9984277eb7bf8a8de4cc893a3a2b91c533551c7d30be41f85c603d",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "4ab8b9e05331484e2a75ef537b265e63c00137525fb5c9d7e27987c3b3385b70",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "74c9534c896868413c062c7595c1f57c3cea148addaa48cd9eabf6a4dcd6814b",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "87a804b87e0f4639f82ca6af9dab15da1f7d41db2669f22eadbc2d133bb1bc05",
+    "detection_events.b8": "3fbf19b8d46463b41fe94bbf81196ae02a054e2d768b2b9adaa3eafd7dc576f4",
+    "metadata.json": "bfcf2dd6f4f27cd6f4f19f3dbd0ff07c50fda80449db1aa2ec07055ebf775737",
+    "obs_flips_actual.b8": "6fa91c53c75e458b9747ba0cb4b1004194a4a8d7a998a4a5685cc079e37ee97f"
+  },
+  "traditional_Z_r038": {
+    "circuit_ideal.stim": "e412dae557dc79697bcba81aed899b5fa23e2474b6339aca37fa03c3e0c527fd",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "ca929d958b641d421b56589315b5545ea1be6a0181951c64150b0a2f4291f86f",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "2ee5750c5094202c9259dbb582faad9604f0fdafb30f7bf4a5f857f7ac1d9f95",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "d62b02fc13b8c73dce8ab4270b5f9a303217402d442fc41be0da6a850d84b15a",
+    "detection_events.b8": "33f473baae6ef61f4efa9dde35f03ca95cebad64465d5e1a73c00bc16ffa1782",
+    "metadata.json": "8ae6ffc0b01ea045f777df6bcf383e54b601e5f789b171726c097458cd9962b4",
+    "obs_flips_actual.b8": "1e298c1829b39fb0eee8580e6f2bfc4da7d1f766e461d2fc0193c3df35c45d4d"
+  },
+  "traditional_Z_r042": {
+    "circuit_ideal.stim": "6025326cd33c015ce809165097be311882c40d956437441cbaafd97dda536446",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "a27974423d738c368c810401f1dd70e121db06775970adbe128c927e5bf009c4",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "f493d0a0d26c749787dee86a38c9edddada3cb8b06b2ac9f63aaf9c9ec5ba368",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "ac4f5d630731b2a468611fda7ef5d6b725227dfcd1fa9514880834d02c450836",
+    "detection_events.b8": "128ef9016e48aabe5ef84b2c65e9626df9a424feecb49eec90e38ad66e84b7ec",
+    "metadata.json": "b4f832e87846635a6d84574b4e66f9708bf13373615f4deba758c8ae28c9b429",
+    "obs_flips_actual.b8": "50327aaaf98d389bdea9b0e96c40445231c170100310ddade53766b767bd270c"
+  },
+  "traditional_Z_r046": {
+    "circuit_ideal.stim": "75b3dabe443aed355cfcfe6825cb7d02e91fecc377196ca96f28451d8ce9eb9f",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "efc41d11cf63044a005db18e6c4797db98e7fec1ffb506b774a5a1f2ae1779b8",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "085ab314cbc7699ca957d7dabd4e02aeff89a051c5f134234fdf1976045fa18c",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "89c6a12747deac7e17f93a051374216795540d051b6953d4d338b4f458ba0f40",
+    "detection_events.b8": "9a9f32c82d5c8735c21f8afa5ed05bba03c78148a66b1c93582520fe1c329f2a",
+    "metadata.json": "94678a6e9c813f3d98243992dc980cad3942234cb711b12c82a357815ed3b017",
+    "obs_flips_actual.b8": "77273a1d0667c58d3f74a389e12e2b2d4533952087ec7b86b8a5e1b15f5df712"
+  },
+  "traditional_Z_r050": {
+    "circuit_ideal.stim": "1f5d5e0be36384e36e2cf323b97eeaffe15b1a9e2d1731c121d126e65b9cb7cc",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "46eed406aacd6daa6dfb8ec5a85351c959b3b1ad3b8041a427eb56dfe1242c36",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "918b7f1ed7feeb167e987ca431b46def55cbc48779129596fc296dc1141631c3",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "060bdea219255a66ceeac3c45faf313b0bef3caa53ebdabe4bb84cbd9152b9e5",
+    "detection_events.b8": "020ac73192cab159aa19ff3a2960a7591be42d28a79ce1f73f4d740515c18728",
+    "metadata.json": "d1da89eba8fd4865120b42d78e04fe85d3c216883b8b219cd4ce2541735d1f08",
+    "obs_flips_actual.b8": "92719af0f90da631672583c38c46d7cfa3ac25752feae4a8ccdde01e7311954c"
+  },
+  "tuned_X_r006": {
+    "circuit_ideal.stim": "f1f9d7912e229fc3fb3568d5188ebed24ee3a27417889737d408e681de4a92fe",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "3ee5f3e73ab5018d80b019a00b981fffa30913772c4ee0e03f450d7b5760f3e4",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "16c14a4f17fe288720f5e683545549ef8e22f0cac9c5384659892546c2c6530b",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "6da9dba772808c911726c693257c0d8452c78ebe66eb8a498dbe2b23739db26d",
+    "detection_events.b8": "ecf3f2414f58ecea61ae8470189cbcf1b4a91b23a6abb0c451063018705aa53a",
+    "metadata.json": "8c1725c35bfb25775fd6f70529933734ae58a1ac8c4748be83569f1789938645",
+    "obs_flips_actual.b8": "8c84ae08a728f6af8dc6f10594b7a945a738254fd653b812b57d7acc1e78d121"
+  },
+  "tuned_X_r010": {
+    "circuit_ideal.stim": "95d02bd2afaa904906030fe54a59af469bea2be851ba240c27362c263c9d36fc",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "83d419d1ef1c8f81fd86563e9864c51eaace4beedde395cfe996820d0ad2b76d",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "52b1728c68cccdc43cbbb5d1fd61f61aca1719ab6480d2c47ef18af7217780be",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "fe65855b19ea7339465417e8ada5be81726bc93a0f8e9c8db26d99fa904beae6",
+    "detection_events.b8": "2767b5df17ef4b5647597896da542d82a71bc44267c95f67ea4be2fb51dd167a",
+    "metadata.json": "f1f0ad6b501b8883affd167be9606f0fec86105734231f4145326d61033717f5",
+    "obs_flips_actual.b8": "09726665cc9be0a673929be62a242cb374743229981f97816a14febbca74eac7"
+  },
+  "tuned_X_r014": {
+    "circuit_ideal.stim": "d74df467a9023710f432624924a9e152c5bfae9ffc7e37aaf90078be71f26932",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "268cc5388c6b10f6d87e9dc2d7eb425cd99d01a7a9c80c9d2879cfebb6b23993",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "f14dbfb4ac637af8c7706aae7eb3e56c677789a039d6db740db337bd234fb1e3",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "99089037bae0677c5144a8b6f5864e5d0a139ff37ce38baca6f6ff1fde28f1e7",
+    "detection_events.b8": "d41a9a89dccea91006981fb78917a4b00221911a008c9032758a593d9edf4d63",
+    "metadata.json": "3338caa738551b7812f21dfc80e2c5e5ae627ba1bdd82af39199f856121cab86",
+    "obs_flips_actual.b8": "108976f88477c3d6ffdba62b2483ae49c717a2dd4748bd6400481246e001c003"
+  },
+  "tuned_X_r018": {
+    "circuit_ideal.stim": "a6e7ed7368feb3c60d85a5de98beb8bc31a20187324c32618470b95c08107984",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "cec339bcd5630bb4c90940ea7ac6f5114e00ae6812630f031270ef949b0e2e6f",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "28c0bde811d0e67c43a200c225edd8c62e2d18abfb8e8d5bc6f981a8620a1fe2",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "60211543db481f794ab1857cadc812318be80e7e66b17a2ffb289e8f907f7a32",
+    "detection_events.b8": "ac6e1a0df81bb05f40eb3711871190612fb0187b06220ea00f674c06532b6fe2",
+    "metadata.json": "74d9446d0cf2ce7d658e745a8ddf10db17c007433424006c3877219553ee8ba0",
+    "obs_flips_actual.b8": "72480822afcad69a80cf2b0685afbbd437f703f63172774bdea59ccbd6d81a8d"
+  },
+  "tuned_X_r022": {
+    "circuit_ideal.stim": "44d035361592f8012adc4e7dd0ba8a47d9ed64fb95da9b5740a056545323c0dd",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "150152ee33bd3c0432d4fb714d2e8a07294723d7d9255ea75477d4fa5b458ab5",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "37f1b20984c4b046422794e18701f90b7031f4c8bc2b1cfc99ef985099d6fe1b",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "cd1643d78e6d5b615012c2b6f2df3eeb19d461fdc1416b05b4f46596916e11a8",
+    "detection_events.b8": "55d01787fe7a79927ca6ccb863707aded7b87004d27a74cf2aa72621edff3165",
+    "metadata.json": "e12b10fce1f5a3ec58752a4f28a4949fcdc3da57f404397b39cd98a88f15ce74",
+    "obs_flips_actual.b8": "ede0dc57209096f7903f8ddd10f6b7a93fd04a5ac00e6febf9beee3659efaec6"
+  },
+  "tuned_X_r026": {
+    "circuit_ideal.stim": "30deb72c9373b9c7ee12d5d2bbf1821366632f8487e6c8f43f5027e3ce8aa926",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "7032b9482eda0106a30dcc1b47c981e8080ebda02e9d1e013fda6508188586cc",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "4873532b1d3a9a7f32ef824ed8140171d7f2322e2c848fac0976071df35a042c",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "1941896b47001e9cdfa1c9cad0ac96b0426fd6ca2148c332d903beaeb2ad3656",
+    "detection_events.b8": "3f3bf1c6d1c65ea90fe36cbdf4e7761d8bd82262c9abdd87dc9cf85bf0b841c6",
+    "metadata.json": "2b9ce4a1a31ccb805a5fcb4e72410d4181f9f504918e0f76b2ea83f4163621db",
+    "obs_flips_actual.b8": "b07cf2ba5bcaeefd970314926845c4fdcdde4be0f7d5a21687f7627a5d1eed11"
+  },
+  "tuned_X_r030": {
+    "circuit_ideal.stim": "0b86841d65f2cd6e46e146de2ea7a7875bd952e26d4fa1dd3e4dd560e39328b8",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "07fa22f2c87bba99832add51a2adefd9ee571c45c1234fb355d905e197f66209",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "0cfc61f651a2f9c5cfb3b9f4a73d852e967bdb14ce9977e1c9f83b247f1475d4",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "b8d1328ea34337071ce054597819d1f4ff6f64349df320a196c0922dfab394d2",
+    "detection_events.b8": "f8a9d6447eba95b90979c8b0bb2baaf338048d6f2bb9c50783b298ddda83d882",
+    "metadata.json": "a27956ef24de69c91b5c18d08b39a0ec6f04569c7f8bdb3cce296058ce6ef6f4",
+    "obs_flips_actual.b8": "89347c3bcc9f0f3d3ef645c321c67647166090b5bf88b0c89bc52902466ae83d"
+  },
+  "tuned_X_r034": {
+    "circuit_ideal.stim": "f7632ce50cdff15e2cd5acc61c9da7dffcff159c030e702ab2f5ef87144d1f2c",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "82f0a04f8e23e38d5cb817ca3484cd41d416b534f75545d368e87e768a4d8814",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "77419b11122a2a7198fde5ac54d7d302761f43e5103f56d096efeb95e623cc68",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "99ca812cf1e8548ba8e8c8f69f987cc6b7667a926f2c68db36e12aef8a2a4be4",
+    "detection_events.b8": "2406af5626bd34fdb4f4e58fcef97db9c0b444115cfa0ff23add90ad5d1dd3c5",
+    "metadata.json": "f862316b16b1a27499b8aa52e85e1661d089ab1e6d8a9c4df207483b4f077c01",
+    "obs_flips_actual.b8": "5e73dac3b481e8c807f1550a98b4b249ca3e2bbbd28b83712e036a1d83be90d5"
+  },
+  "tuned_X_r038": {
+    "circuit_ideal.stim": "52ca96c1ffb48274f803e201c92f1f69c49714ccf22ede22526195f38d1efed4",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "033c7f58b8fe67d888f7b4ea42cb36e9b8b56dbdec6106433516ab8696e5660e",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "3dfa564d85f663388a77dd80bee5167931a45ef526590e994a1549c6c8e86c0a",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "cf869d35b3588af3a8a268d84acf9182cf17d9d0ddafba43795656d8527859f9",
+    "detection_events.b8": "b19fa941062c2c093b4e3c5bd39fccc472b1106cd2dd2b6f4b8a3115cd7b8233",
+    "metadata.json": "0f5c21494310caf5d9ac99fbd3a2a78b2e5b42980ce9009c6d892cd506cdd739",
+    "obs_flips_actual.b8": "5d2a58492f2368bcc172ce23866de08d330238612edc3402bf7099716fdb61a2"
+  },
+  "tuned_X_r042": {
+    "circuit_ideal.stim": "3aaa812fcdc959e098d0c6dff1cd79b356daaae6d3def7d98d8713a0ec335b8b",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "64396f03c86b8a3b0a1b7c55aaff7ab69cb8c617344cc8bc2fd239f7b4b7aa50",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "e160b7665dc5f4a33623e517a6af12af575bb883f67d5afaddd632f4274a8785",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "e3c15551db94be35cd9aef437178a3d980d40ab15910f76181a959afd44b8bb9",
+    "detection_events.b8": "3caf8a9145dd95b641c48da161207bc174bb1a850d7fd2012272fd5847bb61dc",
+    "metadata.json": "347e7a57e33a16542d1746a2b42f09346678c5b8c57e601f339e4ae04ca9c535",
+    "obs_flips_actual.b8": "51deda59d00432eeb364f9c773deff07cc9cca6a8fe5d6a440a4ada73b58e2f7"
+  },
+  "tuned_X_r046": {
+    "circuit_ideal.stim": "d71c60e037015455307eeaaff55205400700713a8cc218693ef5210d75fde0d2",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "5de768f72c200c8a54ebc3d36da33748f307e57b2cea14f8c42e3af091b12bf3",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "43a33c63f458eb6b3bc9b07a7a914a567e52e8c552b0de014aeaced6e786cfed",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "3ee2677b21db8a5fcddd104123b6030418dce1cf42e498025dff03a5c75e44a9",
+    "detection_events.b8": "b27d3be76f883dd4625dc20c870e1fb173ac9f4da47413c2d272aab6f1b963c0",
+    "metadata.json": "2c3337edd07939bba4a6dc0b00568354686705e45c66ff13a0a11f97f4f44ca0",
+    "obs_flips_actual.b8": "be136d40ae1df0ef9d68c48c4efbeea9df4b0f3851577252767fb3c7498c443f"
+  },
+  "tuned_X_r050": {
+    "circuit_ideal.stim": "661f74e346644805c13a6943e4e349704b93a05e437884531044a1568a4f67da",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "73f118c8577e0874d3082b52522050ee3689d36fab2ef90751d261835b77a90f",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "e459731fff0a0f30dffc00653e54951e30adc84a710886a53802015b3f5cfb3c",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "bc7fbc3b78f33b63b2ba8516be8b33fa4ef6af5472fb1459603de6da8918fca6",
+    "detection_events.b8": "01ed7d2f66280e2cb02585fb81eafd84a09eef5ce1731dc0b3abe5713daf6351",
+    "metadata.json": "82ecd65913775b2da7878e601107ea7c546c61505decbbc1fe17849283718023",
+    "obs_flips_actual.b8": "6ba853d60c95c767fcabc34091d980990ef76ea3098b7d7f37925f03e7a34dd7"
+  },
+  "tuned_Z_r006": {
+    "circuit_ideal.stim": "8a3bafcb43f14ad0343c6aee45f58170b88086b06d91caaa14f3d12170428697",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "e33c8482568907147441eeb17f03a4d5fb53d10e909f9edbb79f9ee9bc8af63f",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "3609d5be771cc511a53ffbe32a21fa2945551dab136d6a98e1bb76aa591cfbbf",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "dfa2cca01cfb04433a7aafc92652d31b9e67167bee6fe25ee7c840fd84928439",
+    "detection_events.b8": "49c25014a9c3570fc26ed0c3a56c7a2600cde6486870585f8a3c5bf8899d395e",
+    "metadata.json": "99b69b8ae87c9ce2f56aaab26e7cb9885dedccfddee75e06eb5a8e6b2fc74aea",
+    "obs_flips_actual.b8": "1d3c9576bc133813bcd9a4fd1d209ca7fd6d15e66e11e5b3f5fe2540c7205b2f"
+  },
+  "tuned_Z_r010": {
+    "circuit_ideal.stim": "30f85b44ec114aa08b40ad2b50bfa84d7574c6c98b84c4ac0652883b97c86256",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "69af9d1b9d8d25336804df6c62927e803bdf14a1e2e52c1867df342bfbcc69f1",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "373ed11e314f162407bcff969c6c69d240fdc7548f39aab3eb57481324a04288",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "b8c2d713b5d3dbfc9575c4d68b2411db28ec788d25a63fee4dd211404d2c3db3",
+    "detection_events.b8": "4cfebebb2c8453a9f95541f6879fe7f4dc9385558d996207c5acf3b20da17b25",
+    "metadata.json": "60d5a45233bf4aeea5e410bf19fd4a619f33f803e280d860699a4797b3d8760b",
+    "obs_flips_actual.b8": "962b213c3237aea67fbde4253af7805e4c346a0b812cd009e9ea6f9852cec624"
+  },
+  "tuned_Z_r014": {
+    "circuit_ideal.stim": "b014cebdd6e59896a6ae6c6483de7327ee40470e981075ff7dc2d2ca26fc7d9d",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "d51180c5f4073ea4912f29667527d1669c309318f63e4f372d1ee4e2d27eaaa3",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "3585261f8105a064fc1f3e5224cacd1ab9e704498442f0646b333a0924cb7d51",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "2cec701385a9945e1e2d4c20ae1f98de4a8be20aef5a4d35a2988f1cc29290b0",
+    "detection_events.b8": "fc5fd8812a1d551546a2fb8d07a669ca9f3478caabb025aab718da5b6d89278d",
+    "metadata.json": "16dae4cf486617b7e055b3886d8d0024f94444c788f6bf3bad7c36498661e118",
+    "obs_flips_actual.b8": "07a8e091fcfb92bc741cbce53bd1cfe05c7fb4a6c8ff919b8c73ce8efc83f979"
+  },
+  "tuned_Z_r018": {
+    "circuit_ideal.stim": "ab0342eadd2d5e68e6a51f2724a10da85ba07ee59d43c502e7c46629ee7f8704",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "17a8e9244138ab5d8bdba18131bb18c57d117d847fa9026acdcd640c976df6b1",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "c01d91bc08ce14d14ddce9da7fab974e8e81cee040a6241556c8bb782cd5a8f0",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "ff1ac8fb1904d9706585cf248afb2aa77be692f97b3b6f78a02787c6ab836535",
+    "detection_events.b8": "7cec7313f771c7a520e489c58a53006ca6f2e54cfe8d07785846a889dca08f85",
+    "metadata.json": "2409a92434ea7a32d073ad20eb7ceb30024894da400f4b974ff121d47d6d6191",
+    "obs_flips_actual.b8": "4223d8618e6d6f62e7d6a8c3cf8e425e6163e945b8926edc6969a461aa3287e7"
+  },
+  "tuned_Z_r022": {
+    "circuit_ideal.stim": "5505c0640c58390f494f5b348ce6950f0657e52b1aef5411a5f7705a04366228",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "f4859b680f33461e74a82d0e17d34b8e9f6daf5f65b5ea243c75f5ce3ba1067f",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "4accbe3afc7d74b26cc2422e4addb2f1f420ce1a38ab4194034ca3b609289609",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "95053181d050218e1b564ac99c81c7d40333885647e9f773d9914b566cd984a9",
+    "detection_events.b8": "96d4cbb0fe468e3a8b8266150adb09770e0d3fab27d4bf3a3616ce8ad8bd0e8d",
+    "metadata.json": "1e0ddc915548e532349921f8a792cadb8e6c0d54d613dc10edd59f526558f99f",
+    "obs_flips_actual.b8": "d72c6a710a58c18f1d7073ca7d477a4103f6b513b531c7c0b294612060b17d01"
+  },
+  "tuned_Z_r026": {
+    "circuit_ideal.stim": "4bde60a88b17116103dd858888456735b4693a0436002baa279ad3aca3508125",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "cff5658766b4342c7c3eb8eebbdb14fe1af83898cb0f5702932213c468d911b3",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "7b3fc8944354b89028b3f7a0f2a099f5c8c64d8d87a43e9e7053275696e96af8",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "5d62946e767c8cdd44cf84fc11a77c6098c052fff9bb22338553ebe681b1be3f",
+    "detection_events.b8": "a45e96166f08cdda5b1ccf45f28b75b7fdd34ffcfbb69eb867b580c40882b51a",
+    "metadata.json": "d69ec6edb6b54fdd17b94ebec1aedf2d42f97b2fad4efb0410559ca403ac70e6",
+    "obs_flips_actual.b8": "0ef0270e0db3fccbbd8cbe422e9cb93d7de986cf90b7d2739013da0bce1d9428"
+  },
+  "tuned_Z_r030": {
+    "circuit_ideal.stim": "4965d79721370a5670a621c0a2867b673721ced12e9539e9c174412013438614",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "7d8613be7ef4ea68d85cdb912ec92c678a7952f0803a07aee6e073d45dc8ebb8",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "f706ba3ebb64d7daeb1acc13fe81e3b26a15e3f7783f362837153ecffcc1e3ad",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "0155418dd64c8bbb02707c6e422f4e2a174b71bbf2766bfe5fd918ff4d9ffbdc",
+    "detection_events.b8": "e74ca9803648d712378899b2e747e4728c90215286334c772115de24d70676cd",
+    "metadata.json": "6d0cb678f4f4366b7f9e38c81685cd99feba80903ea0a559ac1e460d290123fa",
+    "obs_flips_actual.b8": "4f1622fec60321a847c0eaa4da816b4fd7e46a758495fc23d2d552352445b99e"
+  },
+  "tuned_Z_r034": {
+    "circuit_ideal.stim": "1599f7d05e9984277eb7bf8a8de4cc893a3a2b91c533551c7d30be41f85c603d",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "c6c72ee91b39cb286fbcabe0605f02d73d9728e0fa3099440e07947aed31377e",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "c62d27e65d97d69fa470c6f865fca72ddbfe65c3d45e4e6464cff8d8fe289d31",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "750a5c3f905e0ea320c7ba2a998e9f3bbad529d1b638a2f3cd56a5ffd204be3a",
+    "detection_events.b8": "eecd4628c6154f51ad005c680ea4ef5194a46ab6168e273d9de6a1b51dc05285",
+    "metadata.json": "bfcf2dd6f4f27cd6f4f19f3dbd0ff07c50fda80449db1aa2ec07055ebf775737",
+    "obs_flips_actual.b8": "ba88bd93c1e169679733e98863ba42f12b20ee62e89fb6d2538b685b9895339b"
+  },
+  "tuned_Z_r038": {
+    "circuit_ideal.stim": "e412dae557dc79697bcba81aed899b5fa23e2474b6339aca37fa03c3e0c527fd",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "af2a0b997f56d6ed621553058838ed09bf2bb73ec7270dfce90289d013d3b4be",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "9398c4588aa64eb743f78415ce525287a8a434096969d14490a6f134402ebd49",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "8781047421e131bf215306e8d012167443ef12b99248b3cc49060be0a057bd14",
+    "detection_events.b8": "bbfb93ba8d88ba5ad82faaa8ef457049688cc15ac938859a1d0629fc94bf659f",
+    "metadata.json": "8ae6ffc0b01ea045f777df6bcf383e54b601e5f789b171726c097458cd9962b4",
+    "obs_flips_actual.b8": "ab569286e735a366cfaadc00016bad6fb2acc911637baaaf0269dec66d1936f9"
+  },
+  "tuned_Z_r042": {
+    "circuit_ideal.stim": "6025326cd33c015ce809165097be311882c40d956437441cbaafd97dda536446",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "7e4668881faa7a6dac05aa18606589b802804917eb55b9ff3cf3c89d87ff1d4c",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "124039fb0ec29f56dbed645325431f7819a3abdeb78784b8dc2dcb9bb84da652",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "434fa616be1fcba480ee706fc6d009a3ecd39950bfd1cb215b5ebb1d0455c631",
+    "detection_events.b8": "4ead8a2cf42c2c1af3f58e36d3a31cbff3403c82dda369916caed33cbaceca1d",
+    "metadata.json": "b4f832e87846635a6d84574b4e66f9708bf13373615f4deba758c8ae28c9b429",
+    "obs_flips_actual.b8": "9a7c52c464e86421268827dbda10b217374336ab79d795c570f8f3ee3b6ba594"
+  },
+  "tuned_Z_r046": {
+    "circuit_ideal.stim": "75b3dabe443aed355cfcfe6825cb7d02e91fecc377196ca96f28451d8ce9eb9f",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "a524bf6c811528be0c4a75158a0d049eb3775596f2ae9c83422213887727cccf",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "b53a29dce4db64cb96e8a15af1d8f66c885c29b5b5d5c04a9c8753857aace30c",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "9abee95975a6d27bd214a814e8e194e519595b8e55b4b211975f114ea769336c",
+    "detection_events.b8": "88a32dcd4e02f1298e7c1766b959f668d384f33f341ed836c8657b80017ce9ff",
+    "metadata.json": "94678a6e9c813f3d98243992dc980cad3942234cb711b12c82a357815ed3b017",
+    "obs_flips_actual.b8": "562b5c6a899d9b4e3cdcb284ab6e653e882ef2de3b1152f014543b32c626f6fb"
+  },
+  "tuned_Z_r050": {
+    "circuit_ideal.stim": "1f5d5e0be36384e36e2cf323b97eeaffe15b1a9e2d1731c121d126e65b9cb7cc",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/error_model.dem": "fe446389094f736a145dad135c98d1a973c3e9124b59a0d9cc37e8d2fb6f1c70",
+    "decoding_results/tesseract_decoder_with_frequency_calibrated_prior/obs_flips_predicted.b8": "9007226bceb5b31310e044490e0711dccdc3b18c45f93aae4c79aac2b90d2576",
+    "decoding_results/tesseract_decoder_with_si1000_prior/obs_flips_predicted.b8": "036076b2855f4364a8066760edeab4d82cdad91856d141deba9e24526f46ffc0",
+    "detection_events.b8": "5d242209a024f91bd8cd8735f3c67db51b8c9f7267dffc53d5f32c4e154a3715",
+    "metadata.json": "d1da89eba8fd4865120b42d78e04fe85d3c216883b8b219cd4ce2541735d1f08",
+    "obs_flips_actual.b8": "97f1467964a57004f5c9d0c31ade3afebf1c9c62b313a832812f3db80a1ae3e1"
+  }
+}

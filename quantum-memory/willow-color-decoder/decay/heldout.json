@@ -1,0 +1,818 @@
+{
+  "threshold_disagree": 0.5,
+  "threshold_agree": 2,
+  "total": {
+    "shots": 240000,
+    "calibrated": 44781,
+    "si1000": 48580,
+    "disagreements": 26753,
+    "primary": {
+      "rescues": 1546,
+      "regressions": 1365,
+      "errors": 44600,
+      "net": 181,
+      "p": 0.000846381040849381,
+      "conditional_rescue_fraction": 0.5310889728615596,
+      "conditional_net_interval": [
+        0.00030966661047,
+        0.0011971490292868273
+      ]
+    },
+    "standalone": {
+      "rescues": 18315,
+      "regressions": 29640,
+      "errors": 56106,
+      "net": -11325,
+      "p": 0.0,
+      "conditional_rescue_fraction": 0.38192055051610885,
+      "conditional_net_interval": [
+        -0.04892653764659132,
+        -0.045442748453655875
+      ]
+    },
+    "wrapper": {
+      "rescues": 1546,
+      "regressions": 1365,
+      "errors": 44600,
+      "net": 181,
+      "p": 0.000846381040849381,
+      "conditional_rescue_fraction": 0.5310889728615596,
+      "conditional_net_interval": [
+        0.00030966661047,
+        0.0011971490292868273
+      ]
+    },
+    "unthresholded_disagreement": {
+      "rescues": 6061,
+      "regressions": 6563,
+      "errors": 45283,
+      "net": -502,
+      "p": 8.212263755533707e-06,
+      "conditional_rescue_fraction": 0.480117237008872,
+      "conditional_net_interval": [
+        -0.0030120982476081956,
+        -0.001170270311166602
+      ]
+    }
+  },
+  "runs": [
+    {
+      "run": "X/r006",
+      "shots": 10000,
+      "calibrated": 589,
+      "si1000": 679,
+      "disagreements": 336,
+      "primary": {
+        "rescues": 33,
+        "regressions": 41,
+        "errors": 597
+      },
+      "standalone": {
+        "rescues": 220,
+        "regressions": 333,
+        "errors": 702
+      },
+      "wrapper": {
+        "rescues": 33,
+        "regressions": 41,
+        "errors": 597
+      },
+      "unthresholded_disagreement": {
+        "rescues": 67,
+        "regressions": 76,
+        "errors": 598
+      }
+    },
+    {
+      "run": "X/r010",
+      "shots": 10000,
+      "calibrated": 1021,
+      "si1000": 1124,
+      "disagreements": 585,
+      "primary": {
+        "rescues": 65,
+        "regressions": 51,
+        "errors": 1007
+      },
+      "standalone": {
+        "rescues": 375,
+        "regressions": 618,
+        "errors": 1264
+      },
+      "wrapper": {
+        "rescues": 65,
+        "regressions": 51,
+        "errors": 1007
+      },
+      "unthresholded_disagreement": {
+        "rescues": 135,
+        "regressions": 137,
+        "errors": 1023
+      }
+    },
+    {
+      "run": "X/r014",
+      "shots": 10000,
+      "calibrated": 1213,
+      "si1000": 1269,
+      "disagreements": 664,
+      "primary": {
+        "rescues": 76,
+        "regressions": 57,
+        "errors": 1194
+      },
+      "standalone": {
+        "rescues": 463,
+        "regressions": 824,
+        "errors": 1574
+      },
+      "wrapper": {
+        "rescues": 76,
+        "regressions": 57,
+        "errors": 1194
+      },
+      "unthresholded_disagreement": {
+        "rescues": 177,
+        "regressions": 154,
+        "errors": 1190
+      }
+    },
+    {
+      "run": "X/r018",
+      "shots": 10000,
+      "calibrated": 1470,
+      "si1000": 1677,
+      "disagreements": 893,
+      "primary": {
+        "rescues": 67,
+        "regressions": 63,
+        "errors": 1466
+      },
+      "standalone": {
+        "rescues": 570,
+        "regressions": 1030,
+        "errors": 1930
+      },
+      "wrapper": {
+        "rescues": 67,
+        "regressions": 63,
+        "errors": 1466
+      },
+      "unthresholded_disagreement": {
+        "rescues": 202,
+        "regressions": 224,
+        "errors": 1492
+      }
+    },
+    {
+      "run": "X/r022",
+      "shots": 10000,
+      "calibrated": 1657,
+      "si1000": 1853,
+      "disagreements": 982,
+      "primary": {
+        "rescues": 62,
+        "regressions": 78,
+        "errors": 1673
+      },
+      "standalone": {
+        "rescues": 650,
+        "regressions": 1196,
+        "errors": 2203
+      },
+      "wrapper": {
+        "rescues": 62,
+        "regressions": 78,
+        "errors": 1673
+      },
+      "unthresholded_disagreement": {
+        "rescues": 200,
+        "regressions": 266,
+        "errors": 1723
+      }
+    },
+    {
+      "run": "X/r026",
+      "shots": 10000,
+      "calibrated": 1731,
+      "si1000": 1958,
+      "disagreements": 1081,
+      "primary": {
+        "rescues": 63,
+        "regressions": 68,
+        "errors": 1736
+      },
+      "standalone": {
+        "rescues": 667,
+        "regressions": 1294,
+        "errors": 2358
+      },
+      "wrapper": {
+        "rescues": 63,
+        "regressions": 68,
+        "errors": 1736
+      },
+      "unthresholded_disagreement": {
+        "rescues": 214,
+        "regressions": 261,
+        "errors": 1778
+      }
+    },
+    {
+      "run": "X/r030",
+      "shots": 10000,
+      "calibrated": 2132,
+      "si1000": 2299,
+      "disagreements": 1295,
+      "primary": {
+        "rescues": 88,
+        "regressions": 75,
+        "errors": 2119
+      },
+      "standalone": {
+        "rescues": 891,
+        "regressions": 1443,
+        "errors": 2684
+      },
+      "wrapper": {
+        "rescues": 88,
+        "regressions": 75,
+        "errors": 2119
+      },
+      "unthresholded_disagreement": {
+        "rescues": 309,
+        "regressions": 316,
+        "errors": 2139
+      }
+    },
+    {
+      "run": "X/r034",
+      "shots": 10000,
+      "calibrated": 2253,
+      "si1000": 2404,
+      "disagreements": 1353,
+      "primary": {
+        "rescues": 69,
+        "regressions": 65,
+        "errors": 2249
+      },
+      "standalone": {
+        "rescues": 933,
+        "regressions": 1533,
+        "errors": 2853
+      },
+      "wrapper": {
+        "rescues": 69,
+        "regressions": 65,
+        "errors": 2249
+      },
+      "unthresholded_disagreement": {
+        "rescues": 315,
+        "regressions": 315,
+        "errors": 2253
+      }
+    },
+    {
+      "run": "X/r038",
+      "shots": 10000,
+      "calibrated": 2406,
+      "si1000": 2708,
+      "disagreements": 1598,
+      "primary": {
+        "rescues": 67,
+        "regressions": 57,
+        "errors": 2396
+      },
+      "standalone": {
+        "rescues": 999,
+        "regressions": 1668,
+        "errors": 3075
+      },
+      "wrapper": {
+        "rescues": 67,
+        "regressions": 57,
+        "errors": 2396
+      },
+      "unthresholded_disagreement": {
+        "rescues": 333,
+        "regressions": 418,
+        "errors": 2491
+      }
+    },
+    {
+      "run": "X/r042",
+      "shots": 10000,
+      "calibrated": 2638,
+      "si1000": 2779,
+      "disagreements": 1599,
+      "primary": {
+        "rescues": 70,
+        "regressions": 62,
+        "errors": 2630
+      },
+      "standalone": {
+        "rescues": 1124,
+        "regressions": 1700,
+        "errors": 3214
+      },
+      "wrapper": {
+        "rescues": 70,
+        "regressions": 62,
+        "errors": 2630
+      },
+      "unthresholded_disagreement": {
+        "rescues": 373,
+        "regressions": 381,
+        "errors": 2646
+      }
+    },
+    {
+      "run": "X/r046",
+      "shots": 10000,
+      "calibrated": 2810,
+      "si1000": 3028,
+      "disagreements": 1870,
+      "primary": {
+        "rescues": 78,
+        "regressions": 64,
+        "errors": 2796
+      },
+      "standalone": {
+        "rescues": 1210,
+        "regressions": 1848,
+        "errors": 3448
+      },
+      "wrapper": {
+        "rescues": 78,
+        "regressions": 64,
+        "errors": 2796
+      },
+      "unthresholded_disagreement": {
+        "rescues": 417,
+        "regressions": 484,
+        "errors": 2877
+      }
+    },
+    {
+      "run": "X/r050",
+      "shots": 10000,
+      "calibrated": 2800,
+      "si1000": 3033,
+      "disagreements": 1851,
+      "primary": {
+        "rescues": 54,
+        "regressions": 47,
+        "errors": 2793
+      },
+      "standalone": {
+        "rescues": 1241,
+        "regressions": 1854,
+        "errors": 3413
+      },
+      "wrapper": {
+        "rescues": 54,
+        "regressions": 47,
+        "errors": 2793
+      },
+      "unthresholded_disagreement": {
+        "rescues": 436,
+        "regressions": 457,
+        "errors": 2821
+      }
+    },
+    {
+      "run": "Z/r006",
+      "shots": 10000,
+      "calibrated": 566,
+      "si1000": 601,
+      "disagreements": 293,
+      "primary": {
+        "rescues": 42,
+        "regressions": 30,
+        "errors": 554
+      },
+      "standalone": {
+        "rescues": 194,
+        "regressions": 304,
+        "errors": 676
+      },
+      "wrapper": {
+        "rescues": 42,
+        "regressions": 30,
+        "errors": 554
+      },
+      "unthresholded_disagreement": {
+        "rescues": 74,
+        "regressions": 58,
+        "errors": 550
+      }
+    },
+    {
+      "run": "Z/r010",
+      "shots": 10000,
+      "calibrated": 823,
+      "si1000": 921,
+      "disagreements": 438,
+      "primary": {
+        "rescues": 46,
+        "regressions": 32,
+        "errors": 809
+      },
+      "standalone": {
+        "rescues": 280,
+        "regressions": 505,
+        "errors": 1048
+      },
+      "wrapper": {
+        "rescues": 46,
+        "regressions": 32,
+        "errors": 809
+      },
+      "unthresholded_disagreement": {
+        "rescues": 98,
+        "regressions": 98,
+        "errors": 823
+      }
+    },
+    {
+      "run": "Z/r014",
+      "shots": 10000,
+      "calibrated": 1152,
+      "si1000": 1232,
+      "disagreements": 580,
+      "primary": {
+        "rescues": 58,
+        "regressions": 41,
+        "errors": 1135
+      },
+      "standalone": {
+        "rescues": 447,
+        "regressions": 662,
+        "errors": 1367
+      },
+      "wrapper": {
+        "rescues": 58,
+        "regressions": 41,
+        "errors": 1135
+      },
+      "unthresholded_disagreement": {
+        "rescues": 142,
+        "regressions": 121,
+        "errors": 1131
+      }
+    },
+    {
+      "run": "Z/r018",
+      "shots": 10000,
+      "calibrated": 1357,
+      "si1000": 1432,
+      "disagreements": 763,
+      "primary": {
+        "rescues": 64,
+        "regressions": 53,
+        "errors": 1346
+      },
+      "standalone": {
+        "rescues": 526,
+        "regressions": 915,
+        "errors": 1746
+      },
+      "wrapper": {
+        "rescues": 64,
+        "regressions": 53,
+        "errors": 1346
+      },
+      "unthresholded_disagreement": {
+        "rescues": 188,
+        "regressions": 158,
+        "errors": 1327
+      }
+    },
+    {
+      "run": "Z/r022",
+      "shots": 10000,
+      "calibrated": 1615,
+      "si1000": 1780,
+      "disagreements": 899,
+      "primary": {
+        "rescues": 76,
+        "regressions": 57,
+        "errors": 1596
+      },
+      "standalone": {
+        "rescues": 619,
+        "regressions": 1084,
+        "errors": 2080
+      },
+      "wrapper": {
+        "rescues": 76,
+        "regressions": 57,
+        "errors": 1596
+      },
+      "unthresholded_disagreement": {
+        "rescues": 198,
+        "regressions": 212,
+        "errors": 1629
+      }
+    },
+    {
+      "run": "Z/r026",
+      "shots": 10000,
+      "calibrated": 1805,
+      "si1000": 1897,
+      "disagreements": 960,
+      "primary": {
+        "rescues": 75,
+        "regressions": 52,
+        "errors": 1782
+      },
+      "standalone": {
+        "rescues": 743,
+        "regressions": 1225,
+        "errors": 2287
+      },
+      "wrapper": {
+        "rescues": 75,
+        "regressions": 52,
+        "errors": 1782
+      },
+      "unthresholded_disagreement": {
+        "rescues": 223,
+        "regressions": 216,
+        "errors": 1798
+      }
+    },
+    {
+      "run": "Z/r030",
+      "shots": 10000,
+      "calibrated": 1941,
+      "si1000": 2218,
+      "disagreements": 1129,
+      "primary": {
+        "rescues": 64,
+        "regressions": 72,
+        "errors": 1949
+      },
+      "standalone": {
+        "rescues": 785,
+        "regressions": 1350,
+        "errors": 2506
+      },
+      "wrapper": {
+        "rescues": 64,
+        "regressions": 72,
+        "errors": 1949
+      },
+      "unthresholded_disagreement": {
+        "rescues": 231,
+        "regressions": 309,
+        "errors": 2019
+      }
+    },
+    {
+      "run": "Z/r034",
+      "shots": 10000,
+      "calibrated": 2291,
+      "si1000": 2489,
+      "disagreements": 1234,
+      "primary": {
+        "rescues": 68,
+        "regressions": 60,
+        "errors": 2283
+      },
+      "standalone": {
+        "rescues": 915,
+        "regressions": 1444,
+        "errors": 2820
+      },
+      "wrapper": {
+        "rescues": 68,
+        "regressions": 60,
+        "errors": 2283
+      },
+      "unthresholded_disagreement": {
+        "rescues": 267,
+        "regressions": 319,
+        "errors": 2343
+      }
+    },
+    {
+      "run": "Z/r038",
+      "shots": 10000,
+      "calibrated": 2411,
+      "si1000": 2557,
+      "disagreements": 1392,
+      "primary": {
+        "rescues": 72,
+        "regressions": 65,
+        "errors": 2404
+      },
+      "standalone": {
+        "rescues": 1038,
+        "regressions": 1559,
+        "errors": 2932
+      },
+      "wrapper": {
+        "rescues": 72,
+        "regressions": 65,
+        "errors": 2404
+      },
+      "unthresholded_disagreement": {
+        "rescues": 333,
+        "regressions": 346,
+        "errors": 2424
+      }
+    },
+    {
+      "run": "Z/r042",
+      "shots": 10000,
+      "calibrated": 2571,
+      "si1000": 2738,
+      "disagreements": 1581,
+      "primary": {
+        "rescues": 70,
+        "regressions": 69,
+        "errors": 2570
+      },
+      "standalone": {
+        "rescues": 1082,
+        "regressions": 1644,
+        "errors": 3133
+      },
+      "wrapper": {
+        "rescues": 70,
+        "regressions": 69,
+        "errors": 2570
+      },
+      "unthresholded_disagreement": {
+        "rescues": 369,
+        "regressions": 378,
+        "errors": 2580
+      }
+    },
+    {
+      "run": "Z/r046",
+      "shots": 10000,
+      "calibrated": 2738,
+      "si1000": 2901,
+      "disagreements": 1671,
+      "primary": {
+        "rescues": 58,
+        "regressions": 56,
+        "errors": 2736
+      },
+      "standalone": {
+        "rescues": 1169,
+        "regressions": 1719,
+        "errors": 3288
+      },
+      "wrapper": {
+        "rescues": 58,
+        "regressions": 56,
+        "errors": 2736
+      },
+      "unthresholded_disagreement": {
+        "rescues": 386,
+        "regressions": 399,
+        "errors": 2751
+      }
+    },
+    {
+      "run": "Z/r050",
+      "shots": 10000,
+      "calibrated": 2791,
+      "si1000": 3003,
+      "disagreements": 1706,
+      "primary": {
+        "rescues": 61,
+        "regressions": 50,
+        "errors": 2780
+      },
+      "standalone": {
+        "rescues": 1174,
+        "regressions": 1888,
+        "errors": 3505
+      },
+      "wrapper": {
+        "rescues": 61,
+        "regressions": 50,
+        "errors": 2780
+      },
+      "unthresholded_disagreement": {
+        "rescues": 374,
+        "regressions": 460,
+        "errors": 2877
+      }
+    }
+  ],
+  "basis": {
+    "X": {
+      "shots": 120000,
+      "calibrated": 22720,
+      "si1000": 24811,
+      "disagreements": 14107,
+      "primary": {
+        "rescues": 792,
+        "regressions": 728,
+        "errors": 22656,
+        "net": 64,
+        "p": 0.1060816297645234,
+        "conditional_rescue_fraction": 0.5210526315789473,
+        "conditional_net_interval": [
+          -0.00011172452400622441,
+          0.0011763270056141407
+        ]
+      },
+      "standalone": {
+        "rescues": 9343,
+        "regressions": 15341,
+        "errors": 28718,
+        "net": -5998,
+        "p": 5.73e-322,
+        "conditional_rescue_fraction": 0.37850429427969534,
+        "conditional_net_interval": [
+          -0.05247485725333826,
+          -0.04748003658423018
+        ]
+      },
+      "wrapper": {
+        "rescues": 792,
+        "regressions": 728,
+        "errors": 22656,
+        "net": 64,
+        "p": 0.1060816297645234,
+        "conditional_rescue_fraction": 0.5210526315789473,
+        "conditional_net_interval": [
+          -0.00011172452400622441,
+          0.0011763270056141407
+        ]
+      },
+      "unthresholded_disagreement": {
+        "rescues": 3178,
+        "regressions": 3489,
+        "errors": 23031,
+        "net": -311,
+        "p": 0.00014630946826757073,
+        "conditional_rescue_fraction": 0.4766761661916904,
+        "conditional_net_interval": [
+          -0.003930788818717343,
+          -0.0012502761743540794
+        ]
+      }
+    },
+    "Z": {
+      "shots": 120000,
+      "calibrated": 22061,
+      "si1000": 23769,
+      "disagreements": 12646,
+      "primary": {
+        "rescues": 754,
+        "regressions": 637,
+        "errors": 21944,
+        "net": 117,
+        "p": 0.001859101764368501,
+        "conditional_rescue_fraction": 0.5420560747663551,
+        "conditional_net_interval": [
+          0.00035814662708605013,
+          0.0015877268503860715
+        ]
+      },
+      "standalone": {
+        "rescues": 8972,
+        "regressions": 14299,
+        "errors": 27388,
+        "net": -5327,
+        "p": 2.0206869023750388e-269,
+        "conditional_rescue_fraction": 0.38554423961153367,
+        "conditional_net_interval": [
+          -0.04681974964571678,
+          -0.04195249177696049
+        ]
+      },
+      "wrapper": {
+        "rescues": 754,
+        "regressions": 637,
+        "errors": 21944,
+        "net": 117,
+        "p": 0.001859101764368501,
+        "conditional_rescue_fraction": 0.5420560747663551,
+        "conditional_net_interval": [
+          0.00035814662708605013,
+          0.0015877268503860715
+        ]
+      },
+      "unthresholded_disagreement": {
+        "rescues": 2883,
+        "regressions": 3074,
+        "errors": 22252,
+        "net": -191,
+        "p": 0.01382028790668522,
+        "conditional_rescue_fraction": 0.4839684404901796,
+        "conditional_net_interval": [
+          -0.002858921763852087,
+          -0.00032285174294534606
+        ]
+      }
+    }
+  }
+}
