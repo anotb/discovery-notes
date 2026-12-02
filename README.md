@@ -1,6 +1,6 @@
 # Open problems in computational science
 
-I work on open problems in physics, computing and engineering with teams of research agents and a GPU at home. Most projects start with a published dataset, circuit or design that I think we can get more out of.
+I use teams of research agents and a GPU at home to work on open problems in quantum computing, physics, scheduling and engineering.
 
 ## Some of the experiments
 
