@@ -1,0 +1,9 @@
+# Global annual anomalies in LongRunMIP
+
+Maria Rugenstein deposited the annual, globally averaged near-surface air temperature anomaly (`tas`, K) and net top-of-atmosphere radiation anomaly (`netTOA`, W/m²) used in her [paper with Kyle Armour](https://doi.org/10.1029/2021GL092983), *Three Flavors of Radiative Feedbacks and Their Implications for Estimating Equilibrium Climate Sensitivity*. Colorado State University identifies the deposit as CC0. [Original dataset](https://doi.org/10.25675/10217/232176) · [License field](https://mountainscholar.org/items/f9087f65-5c99-48dc-803e-895ab2146018/full) · [LongRunMIP](https://www.longrunmip.org/)
+
+The 496,249-byte [original ZIP](https://mountainscholar.org/bitstreams/f63dbed4-fe96-406b-a186-5d9ed4be04f5/download) has SHA-256 `d466022efaacfd968d13ae0b03bf883bcb76edc29a7ed239a92cadb7e88ac741`. The `Lmip/` folder contains ten abrupt-quadrupling records. All begin at simulation year 1 and contain at least 1,000 years. CESM104, CCSM3, CNRMCM61, HadCM3L and MPIESM12 also have separate abrupt-doubling runs. Each NetCDF variable has 6,080 allocated entries, with trailing fill values beyond the actual run length stated in the filename.
+
+The authors' `README.pdf` describes control-mean anomalies. In CCSM3, the authors used corresponding annual control values for the first 20 years to account for strong drift, followed by the mean of the remaining control. Use the archived anomalies as provided. Run lengths and missing-value masks were checked without inspecting late temperatures or the authors’ ECS estimates.
+
+Place the original archive beside `longrun_source.py`. With NumPy and SciPy installed, `annual_anomalies()` returns only the first 150 years by default. Pass the one-based beginning and ending years explicitly to access another interval.
