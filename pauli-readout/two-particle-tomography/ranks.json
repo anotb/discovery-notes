@@ -1,0 +1,122 @@
+[
+  {
+    "n": 3,
+    "filling": 1,
+    "scheme": "rational",
+    "prime": 1000000009,
+    "physical_outcomes_per_basis": 8,
+    "cumulative_ranks": [
+      6,
+      9
+    ],
+    "target_dimension": 9
+  },
+  {
+    "n": 4,
+    "filling": 2,
+    "scheme": "rational",
+    "prime": 1000000009,
+    "physical_outcomes_per_basis": 16,
+    "cumulative_ranks": [
+      14,
+      24,
+      30,
+      34,
+      35,
+      36
+    ],
+    "target_dimension": 36
+  },
+  {
+    "n": 6,
+    "filling": 2,
+    "scheme": "rational",
+    "prime": 1000000009,
+    "physical_outcomes_per_basis": 64,
+    "cumulative_ranks": [
+      55,
+      104,
+      147,
+      181,
+      203,
+      225
+    ],
+    "target_dimension": 225
+  },
+  {
+    "n": 3,
+    "filling": 1,
+    "scheme": "sidon",
+    "prime": 107,
+    "physical_outcomes_per_basis": 8,
+    "cumulative_ranks": [
+      6,
+      9
+    ],
+    "target_dimension": 9
+  },
+  {
+    "n": 4,
+    "filling": 2,
+    "scheme": "sidon",
+    "prime": 823,
+    "physical_outcomes_per_basis": 16,
+    "cumulative_ranks": [
+      14,
+      24,
+      30,
+      34,
+      35,
+      36
+    ],
+    "target_dimension": 36
+  },
+  {
+    "n": 6,
+    "filling": 2,
+    "scheme": "sidon",
+    "prime": 1783,
+    "physical_outcomes_per_basis": 64,
+    "cumulative_ranks": [
+      55,
+      104,
+      147,
+      181,
+      203,
+      225
+    ],
+    "target_dimension": 225
+  },
+  {
+    "n": 4,
+    "filling": 2,
+    "scheme": "six-orbital",
+    "prime": 10091,
+    "physical_outcomes_per_basis": 16,
+    "cumulative_ranks": [
+      14,
+      24,
+      30,
+      34,
+      35,
+      36
+    ],
+    "target_dimension": 36
+  },
+  {
+    "n": 6,
+    "filling": 2,
+    "scheme": "six-orbital",
+    "prime": 10091,
+    "physical_outcomes_per_basis": 64,
+    "cumulative_ranks": [
+      55,
+      104,
+      147,
+      181,
+      210,
+      225
+    ],
+    "target_dimension": 225
+  }
+]

@@ -11,6 +11,8 @@ A setting measures one chosen X, Y or Z axis on each qubit. It covers a Pauli wo
 
 ## Verify both results
 
+The hydrogen chloride energy can also be measured directly by exploiting the known numbers of up- and down-spin electrons. In the neutral nine-plus-nine sector, one tilted basis or four local Pauli bases suffice. [Sector-specific energy measurement](../hcl-one-setting/)
+
 From this directory, run Python 3 with the standard library. Both Hamiltonians and both certificates are included.
 
 ```sh

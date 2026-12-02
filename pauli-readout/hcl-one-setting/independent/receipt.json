@@ -1,0 +1,27 @@
+{
+  "tilted_POVM": {
+    "axis": "(4X+3Z)/5",
+    "one_block_outcomes": 1024,
+    "tested_local_symmetric_observables": 55
+  },
+  "nonzero_scores": {
+    "ZZ": 100,
+    "ZX": 170,
+    "XZ": 170,
+    "XX": 593
+  },
+  "unequal_elements": 0,
+  "largest_residual": "0",
+  "witness": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "logical_coefficients": {
+    "XX": "1127692434981809/25000000000000000",
+    "XZ": "5781004136296757/250000000000000000",
+    "ZX": "5781004136296757/250000000000000000",
+    "ZZ": "179945150754639917/100000000000000000"
+  }
+}
