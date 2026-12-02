@@ -28,6 +28,10 @@ jobs:
           python replay.py
           python charge-matched/verify.py
           python preparation-match/verify.py
+          python tagged-response/verify.py
+          python q23-register-order/verify.py
+          python q23-register-order/independent/check.py
+          python resonance-scan/verify.py
       - name: Check the model graph observable and the complete zero-hopping sector
         env:
           OPENBLAS_NUM_THREADS: 1

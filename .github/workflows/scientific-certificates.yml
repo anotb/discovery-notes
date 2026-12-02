@@ -1,0 +1,50 @@
+name: Verify matrix, magnet and quantum-memory certificates
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'matrix-multiplication/**'
+      - 'pyrochlore/**'
+      - 'quantum-memory/gross-double-covers/**'
+      - 'quantum-memory/willow-disagreements/**'
+      - '.github/workflows/scientific-certificates.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.5.2 scipy==1.18.1 python-flint==0.9.0
+      - name: Check the recursive formula and the mixed 16-by-16 tensor
+        working-directory: matrix-multiplication/alphaevolve-stability
+        run: |
+          python check.py
+          python comparators.py
+          python independent/audit.py .
+          python independent/comparators.py
+          python mixed/diagonal_certificate.py
+          python mixed/compare_diagonal.py
+          python mixed/mixed_depth_two.py
+          python independent/mixed_audit.py mixed/mixed-16.json schedule.json
+      - name: Reconstruct the spin Hamiltonian and verify both positivity certificates
+        working-directory: pyrochlore
+        run: |
+          python controls.py
+          python verify.py
+          python independent/geometry_check.py
+          python independent/independent_proof.py independent/candidate.json
+      - name: Rebuild all 512 memory covers and compare with Willow decoder calls
+        run: |
+          python quantum-memory/willow-disagreements/replay.py
+          cd quantum-memory/gross-double-covers
+          python verify.py
+          cc -O3 -std=c11 distance.c -o distance.exe
+          python direct_replay.py
