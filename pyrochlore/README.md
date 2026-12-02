@@ -8,6 +8,8 @@ Péter Kránitz and Karlo Penc introduced the 18-site crown and reported a floor
 
 A separate result uses the energy to certify entanglement depth. Any state of this model below −0.470 J per spin requires groups of at least eight entangled spins. An explicit trial state crosses that threshold. [Eight-spin entanglement witness](entanglement-depth/)
 
+The same trial state bounds what a local measurement can see. Measure the total spin of a tetrahedron chosen uniformly in the ground state. The probability of spin one is at least 27.06539%, and the probability of spin two is at most 9.57324%. [Tetrahedron spin probabilities](spin-populations/)
+
 ## Replay the bound
 
 Run the following in this folder with a 64-bit Python installation, NumPy and SciPy. The verifier reads a 28-number rational certificate and reconstructs every sector of the cluster Hamiltonian. A standard CPU is sufficient. Allow about 4 GiB of available memory for the largest block. The fast path uses conventional IEEE binary64 matrix multiplication. All dot products used to accept the result have integer operands and an explicit bound below 2⁵³ on the sum of absolute products.

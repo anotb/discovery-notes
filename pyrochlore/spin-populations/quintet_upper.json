@@ -1,0 +1,138 @@
+{
+  "spin": 2,
+  "sign": -1,
+  "population_bound": [
+    52061,
+    524288
+  ],
+  "population_decimal": 0.09929847717285156,
+  "energy_upper": [
+    -30613,
+    65536
+  ],
+  "scale": 1048576,
+  "snum": 456148,
+  "wnum": [
+    -73449,
+    103741,
+    29951,
+    -314573,
+    -24217,
+    -314573,
+    97828,
+    -80162,
+    -69480,
+    -257002,
+    215234,
+    -15646,
+    69581,
+    90218,
+    79926,
+    314573,
+    79414,
+    247719,
+    -78107,
+    314573,
+    61554,
+    -54099,
+    8366,
+    -290308,
+    -314573,
+    -195719,
+    314573,
+    314573
+  ],
+  "sectors": [
+    {
+      "dimension": 20,
+      "gram_absolute_rowsum_grid": 67,
+      "slack_grid": 4194237,
+      "largest_integer_dot_bound": 1647787229602,
+      "mask": "000000"
+    },
+    {
+      "dimension": 50,
+      "gram_absolute_rowsum_grid": 167,
+      "slack_grid": 4194137,
+      "largest_integer_dot_bound": 4847280519790,
+      "mask": "000001"
+    },
+    {
+      "dimension": 132,
+      "gram_absolute_rowsum_grid": 440,
+      "slack_grid": 4193864,
+      "largest_integer_dot_bound": 11019487555820,
+      "mask": "000011"
+    },
+    {
+      "dimension": 132,
+      "gram_absolute_rowsum_grid": 439,
+      "slack_grid": 4193865,
+      "largest_integer_dot_bound": 10967045590757,
+      "mask": "000101"
+    },
+    {
+      "dimension": 358,
+      "gram_absolute_rowsum_grid": 1199,
+      "slack_grid": 4193105,
+      "largest_integer_dot_bound": 28140469478710,
+      "mask": "000111"
+    },
+    {
+      "dimension": 132,
+      "gram_absolute_rowsum_grid": 441,
+      "slack_grid": 4193863,
+      "largest_integer_dot_bound": 11935338225662,
+      "mask": "001001"
+    },
+    {
+      "dimension": 358,
+      "gram_absolute_rowsum_grid": 1201,
+      "slack_grid": 4193103,
+      "largest_integer_dot_bound": 28635569979770,
+      "mask": "001011"
+    },
+    {
+      "dimension": 988,
+      "gram_absolute_rowsum_grid": 3312,
+      "slack_grid": 4190992,
+      "largest_integer_dot_bound": 76613818806348,
+      "mask": "001111"
+    },
+    {
+      "dimension": 358,
+      "gram_absolute_rowsum_grid": 1193,
+      "slack_grid": 4193111,
+      "largest_integer_dot_bound": 28805433635526,
+      "mask": "010101"
+    },
+    {
+      "dimension": 988,
+      "gram_absolute_rowsum_grid": 3330,
+      "slack_grid": 4190974,
+      "largest_integer_dot_bound": 74534974642681,
+      "mask": "010111"
+    },
+    {
+      "dimension": 988,
+      "gram_absolute_rowsum_grid": 3338,
+      "slack_grid": 4190966,
+      "largest_integer_dot_bound": 75027885807164,
+      "mask": "011011"
+    },
+    {
+      "dimension": 2760,
+      "gram_absolute_rowsum_grid": 9477,
+      "slack_grid": 4184827,
+      "largest_integer_dot_bound": 200240160639354,
+      "mask": "011111"
+    },
+    {
+      "dimension": 7780,
+      "gram_absolute_rowsum_grid": 27443,
+      "slack_grid": 4166861,
+      "largest_integer_dot_bound": 654240386851097,
+      "mask": "111111"
+    }
+  ]
+}
