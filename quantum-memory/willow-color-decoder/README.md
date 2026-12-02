@@ -15,9 +15,15 @@ The two Tesseract answers disagreed on 26,753 shots. We changed 2,911. Among tho
 
 ![Net corrections in the twelve X and twelve Z runs. X gained 64 calls and Z gained 117. Four runs had small net losses.](heldout.png)
 
-## What changed in the paper’s per-cycle metric?
+## Transfer to six million shots from an earlier experiment
+
+We kept the 75% cutoff and applied the same calculation to a separate Willow experiment published in 2025. This archive provides Simplex predictions with the same two kinds of prior. Across **six million shots**, the rule cut errors from **1,103,626 to 1,092,682**. It helped in all four acquisitions and 117 of 120 individual runs. The even/odd neural decoder released with the older study made 1,024,353 errors overall. The transfer plan was recorded locally before opening outcomes. [Older experiment, six million decisions and raw replay](older-experiment/) · [Original Nature paper](https://www.nature.com/articles/s41586-025-09061-4)
+
+## What changed in the papers’ per-cycle metric?
 
 The authors also report a logical error per correction cycle, estimated from the decay of the stored bit as the number of cycles increases. We reproduced their plotted calibrated Tesseract fit to the precision of the published figure. Pool X and Z first, then fit log fidelity against all 12 durations with a free intercept and inverse-variance weights. The fitted error was **0.81853% per cycle** for calibrated Tesseract and **0.81667%** with our rule. This was a secondary analysis after we knew the per-shot result. A paired bootstrap within each run places the difference between **−0.00692 and +0.00323 percentage points** at 95%. These data resolve the gain in total correct decisions more clearly than a change in the decay rate. [Fit and paired bootstrap](decay/fit.py) · [Counts by run](decay/heldout.json) · [Paper, Fig. 3b](https://www.nature.com/articles/s41586-026-10759-2)
+
+In the older experiment, the Simplex improvement also shows up in the fitted per-cycle rate. On the 5.2 million shots at the durations plotted in Fig. 2c, the fitted rate fell from **1.19545% to 1.18832%**, a difference of −0.00714 percentage points (paired 95% interval −0.00922 to −0.00509). Google’s published causal AlphaQubit achieved 1.09731% on its separate comparison cohort, ahead of our 1.14500% on those same shots. [Both fits and comparisons](decay/fit-notes.md)
 
 Other groups have reported lower fitted rates on subsets of these shots. ZKSF reports 0.748% on its validation subset, against 0.815% for calibrated Tesseract on that subset. [ZKSF comparison, “The colour code”](https://zksf.org/quantum-error-correction/ranking/)
 

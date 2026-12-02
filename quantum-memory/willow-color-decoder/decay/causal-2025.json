@@ -1,0 +1,210 @@
+[
+  {
+    "basis": "X",
+    "rounds": 5,
+    "shots": 50000,
+    "errors": 3044,
+    "truth_sha256": "6b99f552b6525b6a26d89b0a51e99043217368a8ef01d3a92eef24e1737ea888",
+    "causal_prediction_sha256": "e96f6e3ee899a1f87dfac90e84b463f77926e037ede6e155c55cad96a8b1b10b"
+  },
+  {
+    "basis": "X",
+    "rounds": 7,
+    "shots": 50000,
+    "errors": 3553,
+    "truth_sha256": "1bd43f1f0ab44fcd82148dd096dcb71089e2526507546075bc7fcf6241fc576e",
+    "causal_prediction_sha256": "d929fd16ccef4c0ac7093ea211b3e57e2aa9f30e46a439ad90b2d4267bbc0418"
+  },
+  {
+    "basis": "X",
+    "rounds": 9,
+    "shots": 50000,
+    "errors": 4754,
+    "truth_sha256": "0d856813173fcab98932c2be91f9de9edb19b678deec35832d86a6aa92155c9e",
+    "causal_prediction_sha256": "090e57d378ef3254cba0f899b393f881cbb4a1568f19283258c56b72045358d5"
+  },
+  {
+    "basis": "X",
+    "rounds": 11,
+    "shots": 50000,
+    "errors": 5880,
+    "truth_sha256": "5bbd7b0631203b43e7e0072edbfbe3d2a79babf11af5de3bd7331f56633ef025",
+    "causal_prediction_sha256": "afe4244d14d70f9d28750ca39ee65925c74b8cee35beaead729b31797a86ce8b"
+  },
+  {
+    "basis": "X",
+    "rounds": 13,
+    "shots": 50000,
+    "errors": 6781,
+    "truth_sha256": "59c6aae2f4368be0a4f259d981b9f12df22558e33becf976233ff05827861600",
+    "causal_prediction_sha256": "e4454904907a18c5590dda3382d71b5f923d952b1591481b58f05267e995a9b0"
+  },
+  {
+    "basis": "X",
+    "rounds": 15,
+    "shots": 50000,
+    "errors": 7908,
+    "truth_sha256": "4833a3fe4fdaf6c670e277d1da4e57ece959b4c86422090b4f54aacb8a50c585",
+    "causal_prediction_sha256": "c667540114c05ebf7386b5855f3f6fe1d6d580a08d70936f23acb8030853a018"
+  },
+  {
+    "basis": "X",
+    "rounds": 17,
+    "shots": 50000,
+    "errors": 8375,
+    "truth_sha256": "fcdd59c2b37987cce07ea04732f0b2281ecf396cdfd5e0f3b63eea44768a8bf0",
+    "causal_prediction_sha256": "bf78d72c5213b932f4eaf848e4e09028c6056f05c8565349b223a49ff3716bdd"
+  },
+  {
+    "basis": "X",
+    "rounds": 19,
+    "shots": 50000,
+    "errors": 8227,
+    "truth_sha256": "14ae2dc53e41559c1297dde1435e49ffe3978ad46617e9949027d3c4deca825d",
+    "causal_prediction_sha256": "7911e4b633e6922d6f71e596fe7ac2613cb76beadf49be73fa61f217653558b5"
+  },
+  {
+    "basis": "X",
+    "rounds": 21,
+    "shots": 50000,
+    "errors": 9248,
+    "truth_sha256": "7afa556dce4c28fd1bdc7447bd62b43da5905c503e294193f639cddf6f810bde",
+    "causal_prediction_sha256": "0c641ea6346bb5379c3e4e10632c9a7789defa88178e902bc83a944be64e5a4d"
+  },
+  {
+    "basis": "X",
+    "rounds": 23,
+    "shots": 50000,
+    "errors": 10260,
+    "truth_sha256": "82b0cac69010e5788725e4be8df6e9cdf1de1a53028c95fe6fa620f0d2648203",
+    "causal_prediction_sha256": "69128872d37c61adf12f4588caf47c113548ef45c4c443611922f6fc32668c3d"
+  },
+  {
+    "basis": "X",
+    "rounds": 25,
+    "shots": 50000,
+    "errors": 10384,
+    "truth_sha256": "90ec3980fb9057333f418b4c127f6a622ee61149730a199587e2ac2e09ad4288",
+    "causal_prediction_sha256": "6cc1376b7cf3dcce2a1cc68490cf7bbf4c266a5b66d91f5ee155617a5eb591ac"
+  },
+  {
+    "basis": "X",
+    "rounds": 27,
+    "shots": 50000,
+    "errors": 12382,
+    "truth_sha256": "63413084656646fc5ea04d1e4977c7e39c4b36ee9e1de8aee0bbb74772bd5ff2",
+    "causal_prediction_sha256": "d54c6178eac1a8de9775a8bb86f56d395a019ece4d3d369f9560560db301a56f"
+  },
+  {
+    "basis": "X",
+    "rounds": 29,
+    "shots": 50000,
+    "errors": 12014,
+    "truth_sha256": "17ea63fb53bbaed3ae3c09ba29b0b70b30cff17efdf29a5745815101354d67c0",
+    "causal_prediction_sha256": "ea1ac1b50c359776955881bf80f8a2cfc4dcba0b874f93ea155447b899c11f50"
+  },
+  {
+    "basis": "Z",
+    "rounds": 5,
+    "shots": 50000,
+    "errors": 2777,
+    "truth_sha256": "61fde337e547ee43b02966e47bfe07a4458c181e6913e3aafbe4cfccc4a6fdb3",
+    "causal_prediction_sha256": "fe3a7965df31cb6cb03c763857d7670e4ac110daf672940ba8f75cbe7b4d8cb1"
+  },
+  {
+    "basis": "Z",
+    "rounds": 7,
+    "shots": 50000,
+    "errors": 3714,
+    "truth_sha256": "385ed358f4ea32ac23c6bdec777efd1dd34c2047250cff86d3895fdb44f4e8ed",
+    "causal_prediction_sha256": "e7140af83271bcd9b87ade30fc4b6cc8106cc6996a3eef0afdb12c3e744b43da"
+  },
+  {
+    "basis": "Z",
+    "rounds": 9,
+    "shots": 50000,
+    "errors": 4590,
+    "truth_sha256": "2eac904faf7933b5ff4a063853d71da3aa98f53732e313d2021ce8f65b1cf501",
+    "causal_prediction_sha256": "55c49692d55637ab9454a664ad20b5ebb4763475a1c49bbd81c5cc5fac70f56e"
+  },
+  {
+    "basis": "Z",
+    "rounds": 11,
+    "shots": 50000,
+    "errors": 5412,
+    "truth_sha256": "0fb1b0b7a21ee9760532983a7f9bf7d9a266c6e489cf3189ba75ff1292e492af",
+    "causal_prediction_sha256": "474dc1d3d833a68e4db506281a49ed9f3b2c195121c56824e7c8131f87e1fdd3"
+  },
+  {
+    "basis": "Z",
+    "rounds": 13,
+    "shots": 50000,
+    "errors": 6593,
+    "truth_sha256": "5fffe7d51fb40e505afb7ee9ac7e8212aa858f679c0ae3b3cb7648808f797b94",
+    "causal_prediction_sha256": "e62905d66f15dd877ee6861fed8cabe9af5a052ea70025a0cfb14bce164ecc0a"
+  },
+  {
+    "basis": "Z",
+    "rounds": 15,
+    "shots": 50000,
+    "errors": 7729,
+    "truth_sha256": "00a2835dda5ad7bc6719fe93fc8047e667eddf8e3eb379f76989f2a74499a17b",
+    "causal_prediction_sha256": "6083f44951059116d95cf00e54a803279bc2f83230f0f0a4f1e34911bcf8a0f0"
+  },
+  {
+    "basis": "Z",
+    "rounds": 17,
+    "shots": 50000,
+    "errors": 8212,
+    "truth_sha256": "85034fa4e2414e075c24cdcd6e19d74a07286a8d308b617a107488788876eeb9",
+    "causal_prediction_sha256": "3f146c0083349c03a29ce0f8c1f3c40a61d70f923494e02ba986875b262ce19c"
+  },
+  {
+    "basis": "Z",
+    "rounds": 19,
+    "shots": 50000,
+    "errors": 8672,
+    "truth_sha256": "ea58facf701ad8aadc3f18f5995545cb62228b0c1894fcc6d2a875a40cebc582",
+    "causal_prediction_sha256": "1ebd4a2892b6d5080e7c64968ed670c84294f56eb8fa79259c368d5c2c505536"
+  },
+  {
+    "basis": "Z",
+    "rounds": 21,
+    "shots": 50000,
+    "errors": 9575,
+    "truth_sha256": "ca28ef870b070bee56aa97c24cc4ecf0b68027778b3402265e7dc8acb7bd0b2f",
+    "causal_prediction_sha256": "bb0037a5698cafe3246eca82de5468228661b156cb4d9f8fec9f64f2811d9c1b"
+  },
+  {
+    "basis": "Z",
+    "rounds": 23,
+    "shots": 50000,
+    "errors": 9977,
+    "truth_sha256": "9e58018c1c6e3623f25ea0f06f4dc68705228f6ce730367d2a34fedbab4eaec9",
+    "causal_prediction_sha256": "7379c26eab8ceabd9e372a1b16aae52788aed38c53a07e834c287b64e441cc3b"
+  },
+  {
+    "basis": "Z",
+    "rounds": 25,
+    "shots": 50000,
+    "errors": 10464,
+    "truth_sha256": "ea968f92df179051099fdef59034d513d1551967acd9e8b8e8a0dfdb0f00e396",
+    "causal_prediction_sha256": "4dffaa05a95560a3a125276c2de34174e02bba6510783dd9afb1cb0a4a99c00c"
+  },
+  {
+    "basis": "Z",
+    "rounds": 27,
+    "shots": 50000,
+    "errors": 11287,
+    "truth_sha256": "c01e770b2332c77a261914e4e0374e5b8c1e34a690b093bf2da9d79c972518b6",
+    "causal_prediction_sha256": "537ca0eaf61c90d2736a6c6ea46e724e74b395ebadc237780395ce3bd9b46123"
+  },
+  {
+    "basis": "Z",
+    "rounds": 29,
+    "shots": 50000,
+    "errors": 11816,
+    "truth_sha256": "862702c667c9e88490292619f23acf44344ba1726e50b1adfcde2a23840067dc",
+    "causal_prediction_sha256": "0b9821a575c19cdf65ec9b99e4bbf44d72b4c3c2bc140cd18830b7011763190f"
+  }
+]

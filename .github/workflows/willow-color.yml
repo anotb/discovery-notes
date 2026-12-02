@@ -29,4 +29,6 @@ jobs:
       - run: |
           python verify.py
           python decay/fit.py decay/heldout.json
+          python older-experiment/check.py
+          python decay/older.py older-experiment/counts.json
           python raw_replay.py --fetch --run tuned_Z_r014
