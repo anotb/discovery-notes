@@ -1,5 +1,7 @@
 # Lower-order coils for one CoilStellaration case
 
+An adjustment of less than 0.69% to each of five currents on the shorter coil set improved its peak boundary-field fit and reduced a resonant orbit's instability measure by 99.3%. When we traced 64 field lines, 15 went at least 5 mm outside the target surface; none had gone that far with the original currents. [Vacuum field lines, cross-sections and independent orbit replay](vacuum-topology/)
+
 An order-5 design improves the boundary-field fit and the three geometric metrics on the first tight fixed-shape CoilStellaration evaluation row. It keeps the same 30 filaments, the same five independent currents, and the same vacuum boundary. The number of stored position coefficients falls from 225 to 165, a 26.7% reduction.
 
 | Metric | Published order-7 entry, re-evaluated | Order-5 design | Shorter order-5 design |
