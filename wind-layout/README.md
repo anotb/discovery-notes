@@ -1,5 +1,7 @@
 # A higher-yield layout for the IEA offshore wind benchmark
 
+We also bounded how much any layout could produce. The site's shape and turbine spacing force at least **50,966 MWh of annual wake loss** under the reference model, even if the turbines can move anywhere in the five permitted parcels. [Geometry, energy bound and independent replay](global-bound/)
+
 ![The published DEBO turbine positions and the new positions, with the annual energy gain under the reference model and eight one-at-a-time changes.](layout-comparison.png)
 
 On IEA Wind Task 37 Case Study 4, the published evaluator predicts **1,851.07 MWh more electricity per year** for this 81-turbine layout than for the DEBO design, the best of eight algorithms in Thomas et al. The gain is **0.06354%** of the DEBO layout's modeled annual generation. This is a comparison to a specific archived design. The case is inspired by Borssele III and IV, and neither measured farm production nor worldwide record status follows from the calculation. [Primary study](https://doi.org/10.5194/wes-8-865-2023) · [Archived DEBO geometry](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/blob/41d7290b8cc9bf3d90b25d844312f4790037806d/results/optimization-results/debo.yaml)

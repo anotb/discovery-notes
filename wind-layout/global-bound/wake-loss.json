@@ -1,0 +1,213 @@
+{
+  "extra_kwh": 8489811,
+  "receivers": [
+    {
+      "radius_m": 1000,
+      "receivers_with_a_neighbor_at_least": 5,
+      "extra_kwh_per_receiver": 220012
+    },
+    {
+      "radius_m": 1050,
+      "receivers_with_a_neighbor_at_least": 11,
+      "extra_kwh_per_receiver": 202726
+    },
+    {
+      "radius_m": 1100,
+      "receivers_with_a_neighbor_at_least": 16,
+      "extra_kwh_per_receiver": 187234
+    },
+    {
+      "radius_m": 1150,
+      "receivers_with_a_neighbor_at_least": 21,
+      "extra_kwh_per_receiver": 173493
+    },
+    {
+      "radius_m": 1200,
+      "receivers_with_a_neighbor_at_least": 24,
+      "extra_kwh_per_receiver": 160551
+    },
+    {
+      "radius_m": 1250,
+      "receivers_with_a_neighbor_at_least": 28,
+      "extra_kwh_per_receiver": 149286
+    },
+    {
+      "radius_m": 1300,
+      "receivers_with_a_neighbor_at_least": 32,
+      "extra_kwh_per_receiver": 138979
+    },
+    {
+      "radius_m": 1350,
+      "receivers_with_a_neighbor_at_least": 34,
+      "extra_kwh_per_receiver": 129170
+    },
+    {
+      "radius_m": 1400,
+      "receivers_with_a_neighbor_at_least": 37,
+      "extra_kwh_per_receiver": 120545
+    },
+    {
+      "radius_m": 1450,
+      "receivers_with_a_neighbor_at_least": 40,
+      "extra_kwh_per_receiver": 112807
+    },
+    {
+      "radius_m": 1500,
+      "receivers_with_a_neighbor_at_least": 42,
+      "extra_kwh_per_receiver": 105418
+    },
+    {
+      "radius_m": 1550,
+      "receivers_with_a_neighbor_at_least": 43,
+      "extra_kwh_per_receiver": 98735
+    },
+    {
+      "radius_m": 1600,
+      "receivers_with_a_neighbor_at_least": 45,
+      "extra_kwh_per_receiver": 92730
+    },
+    {
+      "radius_m": 1650,
+      "receivers_with_a_neighbor_at_least": 48,
+      "extra_kwh_per_receiver": 87270
+    },
+    {
+      "radius_m": 1700,
+      "receivers_with_a_neighbor_at_least": 49,
+      "extra_kwh_per_receiver": 82159
+    },
+    {
+      "radius_m": 1750,
+      "receivers_with_a_neighbor_at_least": 50,
+      "extra_kwh_per_receiver": 77333
+    },
+    {
+      "radius_m": 1800,
+      "receivers_with_a_neighbor_at_least": 51,
+      "extra_kwh_per_receiver": 72817
+    },
+    {
+      "radius_m": 1850,
+      "receivers_with_a_neighbor_at_least": 52,
+      "extra_kwh_per_receiver": 68662
+    },
+    {
+      "radius_m": 1900,
+      "receivers_with_a_neighbor_at_least": 54,
+      "extra_kwh_per_receiver": 64721
+    },
+    {
+      "radius_m": 1950,
+      "receivers_with_a_neighbor_at_least": 55,
+      "extra_kwh_per_receiver": 61115
+    },
+    {
+      "radius_m": 2000,
+      "receivers_with_a_neighbor_at_least": 56,
+      "extra_kwh_per_receiver": 57655
+    },
+    {
+      "radius_m": 2050,
+      "receivers_with_a_neighbor_at_least": 57,
+      "extra_kwh_per_receiver": 54388
+    },
+    {
+      "radius_m": 2100,
+      "receivers_with_a_neighbor_at_least": 58,
+      "extra_kwh_per_receiver": 51242
+    },
+    {
+      "radius_m": 2200,
+      "receivers_with_a_neighbor_at_least": 59,
+      "extra_kwh_per_receiver": 45790
+    },
+    {
+      "radius_m": 2250,
+      "receivers_with_a_neighbor_at_least": 60,
+      "extra_kwh_per_receiver": 43202
+    },
+    {
+      "radius_m": 2350,
+      "receivers_with_a_neighbor_at_least": 61,
+      "extra_kwh_per_receiver": 38615
+    },
+    {
+      "radius_m": 2400,
+      "receivers_with_a_neighbor_at_least": 62,
+      "extra_kwh_per_receiver": 36482
+    },
+    {
+      "radius_m": 2450,
+      "receivers_with_a_neighbor_at_least": 63,
+      "extra_kwh_per_receiver": 34429
+    },
+    {
+      "radius_m": 2550,
+      "receivers_with_a_neighbor_at_least": 64,
+      "extra_kwh_per_receiver": 30779
+    },
+    {
+      "radius_m": 2700,
+      "receivers_with_a_neighbor_at_least": 65,
+      "extra_kwh_per_receiver": 26030
+    },
+    {
+      "radius_m": 2800,
+      "receivers_with_a_neighbor_at_least": 66,
+      "extra_kwh_per_receiver": 23343
+    },
+    {
+      "radius_m": 2950,
+      "receivers_with_a_neighbor_at_least": 67,
+      "extra_kwh_per_receiver": 19606
+    },
+    {
+      "radius_m": 3100,
+      "receivers_with_a_neighbor_at_least": 68,
+      "extra_kwh_per_receiver": 16417
+    },
+    {
+      "radius_m": 3250,
+      "receivers_with_a_neighbor_at_least": 69,
+      "extra_kwh_per_receiver": 14079
+    },
+    {
+      "radius_m": 3400,
+      "receivers_with_a_neighbor_at_least": 70,
+      "extra_kwh_per_receiver": 12047
+    },
+    {
+      "radius_m": 3650,
+      "receivers_with_a_neighbor_at_least": 71,
+      "extra_kwh_per_receiver": 9083
+    },
+    {
+      "radius_m": 3900,
+      "receivers_with_a_neighbor_at_least": 72,
+      "extra_kwh_per_receiver": 6764
+    },
+    {
+      "radius_m": 4200,
+      "receivers_with_a_neighbor_at_least": 73,
+      "extra_kwh_per_receiver": 4723
+    },
+    {
+      "radius_m": 4600,
+      "receivers_with_a_neighbor_at_least": 74,
+      "extra_kwh_per_receiver": 2598
+    },
+    {
+      "radius_m": 5150,
+      "receivers_with_a_neighbor_at_least": 75,
+      "extra_kwh_per_receiver": 967
+    },
+    {
+      "radius_m": 5850,
+      "receivers_with_a_neighbor_at_least": 76,
+      "extra_kwh_per_receiver": 43
+    }
+  ],
+  "gross": "[3446535.4397439563254654409 +/- 5.92e-20]",
+  "upper": "[3396382.8548215979570019519 +/- 4.89e-20]",
+  "loss": "[50152.5849223583684634891 +/- 3.16e-20]"
+}
