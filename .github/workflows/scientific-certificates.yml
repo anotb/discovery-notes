@@ -41,6 +41,12 @@ jobs:
           python verify.py
           python independent/geometry_check.py
           python independent/independent_proof.py independent/candidate.json
+          python entanglement-depth/verify.py
+          python entanglement-depth/upper/verify.py
+          python entanglement-depth/upper/geometry.py
+          python entanglement-depth/independent/controls.py
+          python entanglement-depth/independent/prove.py
+          python entanglement-depth/independent/tiling_check.py
       - name: Rebuild all 512 memory covers and compare with Willow decoder calls
         run: |
           python quantum-memory/willow-disagreements/replay.py

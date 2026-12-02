@@ -1,0 +1,654 @@
+{
+  "target": "-47/100",
+  "five_producible": "-17/40",
+  "checks": [
+    {
+      "name": "(())",
+      "k": 1,
+      "dimension": 1,
+      "ritz": -0.24999999999999994,
+      "reserve_units": 524288,
+      "error_units": 5,
+      "grid": 68719476736
+    },
+    {
+      "name": "((()))",
+      "k": 2,
+      "dimension": 4,
+      "ritz": -0.4114378277661476,
+      "reserve_units": 524288,
+      "error_units": 16,
+      "grid": 68719476736
+    },
+    {
+      "name": "((()()))",
+      "k": 3,
+      "dimension": 10,
+      "ritz": -0.37360956446232346,
+      "reserve_units": 524288,
+      "error_units": 32,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((())))",
+      "k": 3,
+      "dimension": 10,
+      "ritz": -0.3986976464772036,
+      "reserve_units": 524288,
+      "error_units": 30,
+      "grid": 68719476736
+    },
+    {
+      "name": "((()()()))",
+      "k": 4,
+      "dimension": 720,
+      "ritz": -0.4031961888069186,
+      "reserve_units": 524288,
+      "error_units": 2511,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((()())))",
+      "k": 4,
+      "dimension": 720,
+      "ritz": -0.4033893832241706,
+      "reserve_units": 524288,
+      "error_units": 2502,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()))))",
+      "k": 4,
+      "dimension": 720,
+      "ritz": -0.4227517217709733,
+      "reserve_units": 524288,
+      "error_units": 2530,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((()()())))",
+      "k": 5,
+      "dimension": 1150,
+      "ritz": -0.4002273790978797,
+      "reserve_units": 524288,
+      "error_units": 3433,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((()())()))",
+      "k": 5,
+      "dimension": 1150,
+      "ritz": -0.3822777809085079,
+      "reserve_units": 524288,
+      "error_units": 3473,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((())())))",
+      "k": 5,
+      "dimension": 1150,
+      "ritz": -0.41418239186623973,
+      "reserve_units": 524288,
+      "error_units": 3429,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()()))))",
+      "k": 5,
+      "dimension": 1150,
+      "ritz": -0.400361925734682,
+      "reserve_units": 524288,
+      "error_units": 3453,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((())))))",
+      "k": 5,
+      "dimension": 1150,
+      "ritz": -0.4187220277539195,
+      "reserve_units": 524288,
+      "error_units": 3421,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((()()())()))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4187034612918115,
+      "reserve_units": 524288,
+      "error_units": 1368,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((())()())))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.43108116589198053,
+      "reserve_units": 524288,
+      "error_units": 1368,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()()()))))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.43156929503285935,
+      "reserve_units": 524288,
+      "error_units": 1350,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()())())))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4172473614656163,
+      "reserve_units": 524288,
+      "error_units": 1372,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((())(()))))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.44705954007433557,
+      "reserve_units": 524288,
+      "error_units": 1374,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((())()))))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4319035441671056,
+      "reserve_units": 524288,
+      "error_units": 1370,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()()))()))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4167836682723709,
+      "reserve_units": 524288,
+      "error_units": 1366,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((()())))))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.43038535750868095,
+      "reserve_units": 524288,
+      "error_units": 1360,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((((()))))))",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4453074979788973,
+      "reserve_units": 524288,
+      "error_units": 1368,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((()()())()()))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.41560237033934394,
+      "reserve_units": 524288,
+      "error_units": 4971,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()())()())))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4145441282675145,
+      "reserve_units": 524288,
+      "error_units": 4962,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()()())())))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.42220239189176073,
+      "reserve_units": 524288,
+      "error_units": 4958,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((())(())())))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4377474658779286,
+      "reserve_units": 524288,
+      "error_units": 4963,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((())()()))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4267945545126494,
+      "reserve_units": 524288,
+      "error_units": 4957,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()()()))()))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.41496998856196987,
+      "reserve_units": 524288,
+      "error_units": 4913,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((()()())))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.42748017439913716,
+      "reserve_units": 524288,
+      "error_units": 4904,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()())())()))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4031298691606284,
+      "reserve_units": 524288,
+      "error_units": 4960,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((()())(()))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4251189854109153,
+      "reserve_units": 524288,
+      "error_units": 4962,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((())())())))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.42465478490071784,
+      "reserve_units": 524288,
+      "error_units": 4958,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((()())()))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.414588683037124,
+      "reserve_units": 524288,
+      "error_units": 4932,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((())(())))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.43818787538733134,
+      "reserve_units": 524288,
+      "error_units": 4956,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((()()))())))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4212898861534074,
+      "reserve_units": 524288,
+      "error_units": 4940,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((((()))()))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.42624725725769297,
+      "reserve_units": 524288,
+      "error_units": 4946,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((((())())))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4342741941256475,
+      "reserve_units": 524288,
+      "error_units": 4930,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((()())))()))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4143226284018261,
+      "reserve_units": 524288,
+      "error_units": 4888,
+      "grid": 68719476736
+    },
+    {
+      "name": "((((((()()))))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.42708288616968443,
+      "reserve_units": 524288,
+      "error_units": 4878,
+      "grid": 68719476736
+    },
+    {
+      "name": "(((((((())))))))",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4403197627438991,
+      "reserve_units": 524288,
+      "error_units": 4948,
+      "grid": 68719476736
+    },
+    {
+      "name": "cycle7",
+      "k": 7,
+      "dimension": 1716,
+      "ritz": -0.4649843794111978,
+      "reserve_units": 524288,
+      "error_units": 4975,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 0/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4423022594528419,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 1/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4423067706884961,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 2/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.44213435046655236,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 3/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4415893288446545,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 4/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.44077552676132176,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 5/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.43980175723599035,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 6/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.43897577378132735,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 7/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.43835446556340496,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 8/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4400662056280904,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 9/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.44157935229738576,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 10/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.443793656511299,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 11/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.44602855527199975,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 12/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4481191865566101,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 13/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.45003537961384593,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 14/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4517469448799991,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 15/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.45382232645381776,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 16/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.45570407016326836,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 17/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4574792090313846,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 18/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.459018675875395,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 19/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.46076203909736163,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 20/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.46190058310896415,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 21/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4633519281851867,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 22/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4650037326739409,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 23/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4659562653418675,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 24/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4672548411236566,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 25/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4679922560725922,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 26/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4689397294199534,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 27/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4695130152314698,
+      "reserve_units": 524288,
+      "error_units": 1420,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 28/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4699538434458894,
+      "reserve_units": 524288,
+      "error_units": 1422,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 29/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4698107057686606,
+      "reserve_units": 524288,
+      "error_units": 1429,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 30/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.46948899485670004,
+      "reserve_units": 524288,
+      "error_units": 1455,
+      "grid": 68719476736
+    },
+    {
+      "name": "ring interval 31/32",
+      "k": 6,
+      "dimension": 472,
+      "ritz": -0.4689236162691179,
+      "reserve_units": 524288,
+      "error_units": 1657,
+      "grid": 68719476736
+    }
+  ]
+}

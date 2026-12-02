@@ -6,6 +6,8 @@ Put a spin ½ at each corner of a lattice of corner-sharing tetrahedra. Give nei
 
 Péter Kránitz and Karlo Penc introduced the 18-site crown and reported a floor of −0.549832(8) J. Relative to the published −0.489472 J variational energy of Schäfer and colleagues, the present improvement closes about 0.27% of the interval left by Pullagurla’s floor. For physicists comparing spin-liquid and valence-bond-crystal pictures of this magnet, the certificate gives a model-wide limit that is independent of either proposed wave function. The open interval is still too wide to distinguish those pictures. The ground-state energy, spin gap and phase remain open. [Kránitz and Penc, Table 1 and Sec. V](https://arxiv.org/html/2601.07800v1#S5) · [Schäfer and colleagues, Physical Review Letters](https://doi.org/10.1103/PhysRevLett.131.096702)
 
+A separate result uses the energy to certify entanglement depth. Any state of this model below −0.470 J per spin requires groups of at least eight entangled spins. An explicit trial state crosses that threshold. [Eight-spin entanglement witness](entanglement-depth/)
+
 ## Replay the bound
 
 Run the following in this folder with a 64-bit Python installation, NumPy and SciPy. The verifier reads a 28-number rational certificate and reconstructs every sector of the cluster Hamiltonian. A standard CPU is sufficient. Allow about 4 GiB of available memory for the largest block. The fast path uses conventional IEEE binary64 matrix multiplication. All dot products used to accept the result have integer operands and an explicit bound below 2⁵³ on the sum of absolute products.
