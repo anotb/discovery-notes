@@ -39,6 +39,8 @@ We compared the four-state implementation with the released formulas on 480 inpu
 
 The four-state formula had less error than AlphaEvolve on 474 of 480 pairs, Dumas v3 on 310 and Chen on 313. Classical multiplication had less error on all 480. Against the stationary version of our own root formula, the four-state schedule won 230 of 480. Its smaller worst-case coefficient-growth factor gives no general guarantee that typical inputs benefit from switching. The counts describe this implementation and these fixed inputs. [All results](float32-results.json) · [Experiment](experiment.py)
 
+On the twelve archived FeMoco orbital factorizations, the four-state formula had a smaller maximum entry error than Google’s released formula in every overlap matrix. Ordinary matrix multiplication was more accurate across all twelve. [Orbital overlaps, both error measures and the replay](femoco/)
+
 ## Cost and replay
 
 There are exactly 48 bilinear products at each node. In a straightforward unshared implementation the root needs 752 additions/subtractions and the interior needs 704, plus 624 and 720 non-unit coefficient scalings respectively. The corresponding counts are 760 and 672 for PLinOpt’s accurate source. Alternatively one can use the authors’ straight-line program with 284 additions, subtractions and scalings. Applying the four signed two-term transforms and the final output scaling costs at most 80 more, for a bound of 364 such operations per node. This count follows the usual convention in which an isolated sign change is free. A tuned BLAS kernel, memory traffic, and wall-clock speed were outside this comparison. Google’s source uses complex coefficients; for real inputs it still uses complex intermediate products.
