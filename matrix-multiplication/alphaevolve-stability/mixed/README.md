@@ -47,7 +47,7 @@ python mixed_depth_two.py
 The separate standard-library audit encloses the mixed result between **434.8874292009137 and 434.8874292009191**. It checks all 49 tensor identities. Once the source files are fetched, this command runs the independent program from this folder.
 
 ```sh
-python -c "import subprocess,sys; from pathlib import Path; sys.path.insert(0,str(Path('..').resolve())); from fetch import fetch,CACHE; fetch(); subprocess.run([sys.executable,'../independent/mixed_audit.py','mixed-16.json','../schedule.json',str(CACHE)],check=True)"
+python ../independent/mixed_audit.py mixed-16.json ../schedule.json
 ```
 
 The three local scripts look for `fetch.py`, `formulas.py`, `check.py`, `sources.json` and the original four-state `schedule.json` in the parent folder. Pass `--source-dir PATH` to use a different location for those files. The fetcher downloads pinned originals into its temporary cache and checks their SHA-256 hashes. The lower bounds here apply to the three named published formulas under the stated changes of basis. General nondiagonal changes and other rank-48 decompositions are outside that comparison.

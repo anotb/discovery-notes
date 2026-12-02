@@ -42,8 +42,10 @@ def gradient(t):
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError('Run Python without -O so every certificate assertion is checked.')
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source-dir', type=Path, default=Path(__file__).resolve().parent)
+    parser.add_argument('--source-dir', type=Path, default=Path(__file__).resolve().parent.parent)
     args=parser.parse_args()
     sys.path.insert(0,str(args.source_dir.resolve()))
     from formulas import construction,fetch

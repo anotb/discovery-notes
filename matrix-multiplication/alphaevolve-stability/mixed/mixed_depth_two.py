@@ -10,8 +10,10 @@ HERE=Path(__file__).resolve().parent
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError('Run Python without -O so every certificate assertion is checked.')
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source-dir',type=Path,default=HERE)
+    parser.add_argument('--source-dir',type=Path,default=HERE.parent)
     args=parser.parse_args()
     sys.path.insert(0,str(args.source_dir.resolve()))
     from formulas import CACHE, fetch, construction
