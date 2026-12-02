@@ -1,0 +1,40 @@
+{
+  "sectors": [
+    {
+      "num_outer_quartets": 0,
+      "dim": 70,
+      "scale": 1024,
+      "error": 1463,
+      "slack": 8387145
+    },
+    {
+      "num_outer_quartets": 1,
+      "dim": 112,
+      "scale": 512,
+      "error": 3157,
+      "slack": 2093995
+    },
+    {
+      "num_outer_quartets": 2,
+      "dim": 196,
+      "scale": 256,
+      "error": 5579,
+      "slack": 518709
+    },
+    {
+      "num_outer_quartets": 3,
+      "dim": 352,
+      "scale": 128,
+      "error": 9925,
+      "slack": 121147
+    },
+    {
+      "num_outer_quartets": 4,
+      "dim": 646,
+      "scale": 64,
+      "error": 16770,
+      "slack": 15998
+    }
+  ],
+  "margin": "55011311/3952500000"
+}

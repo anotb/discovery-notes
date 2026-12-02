@@ -49,6 +49,12 @@ jobs:
           python entanglement-depth/independent/tiling_check.py
           python spin-populations/verify_populations.py
           python spin-populations/verify_obstruction.py
+          python quintet-weight/verify.py
+          python quintet-weight/zero_weight.py
+          python quintet-weight/faces.py
+          python quintet-weight/all_energies.py
+          python quintet-weight/independent/verify.py
+          python quintet-weight/independent/stationary.py
           python spin-populations/independent/verify_population.py
       - name: Rebuild all 512 memory covers and compare with Willow decoder calls
         run: |

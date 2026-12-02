@@ -8,7 +8,7 @@ Péter Kránitz and Karlo Penc introduced the 18-site crown and reported a floor
 
 A separate result uses the energy to certify entanglement depth. Any state of this model below −0.470 J per spin requires groups of at least eight entangled spins. An explicit trial state crosses that threshold. [Eight-spin entanglement witness](entanglement-depth/)
 
-The same trial state bounds what a local measurement can see. Measure the total spin of a tetrahedron chosen uniformly in the ground state. The probability of spin one is at least 27.06539%, and the probability of spin two is at most 9.57324%. [Tetrahedron spin probabilities](spin-populations/)
+The same trial state bounds what a local measurement can see. Measure the total spin of a tetrahedron chosen uniformly in the ground state. The probability of spin one is at least 27.06539%, and the probability of spin two is at most 9.57324%. The probability of spin two is strictly positive throughout the spectrum: greater than 1 in 200,000 in every ground state, and greater than 1 in 6 million in any stationary state. [Local spin probabilities](spin-populations/) · [Why the quintet is unavoidable](quintet-weight/)
 
 ## Replay the bound
 

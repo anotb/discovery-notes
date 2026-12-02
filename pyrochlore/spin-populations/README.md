@@ -33,7 +33,7 @@ The spin-two projector on four spin halves is the projector onto completely symm
 
 ## Can the quintet probability vanish?
 
-These bounds allow zero quintet probability. There is an exact obstruction to proving a *positive* quintet population with these 28 auxiliary operators and the energy upper bound. A mixture of ten local crown states has exactly zero quintet weight, zero expectation for every auxiliary operator, and energy −0.497324919647 J per spin. That is lower than both the 12-spin trial and the published −0.489472 variational estimate.
+The two static population bounds in this calculation allow zero quintet probability. A subsequent calculation using stationarity excludes it and gives a ground-state probability greater than 1 in 200,000. [Positive quintet bound](../quintet-weight/) There is an exact obstruction to proving a *positive* quintet population with these 28 auxiliary operators and the energy upper bound. A mixture of ten local crown states has exactly zero quintet weight, zero expectation for every auxiliary operator, and energy −0.497324919647 J per spin. That is lower than both the 12-spin trial and the published −0.489472 variational estimate.
 
 Such a mixture makes any inequality with a nonnegative energy multiplier and a strictly positive proposed lower bound on $p_2$ fail already on the crown. The construction establishes a limitation of this family of proofs. Whether these local states extend consistently to a ground state of the infinite lattice is a separate question. [Ten rational states and weights](zero_quintet_mixture.json) · [Exact obstruction check](verify_obstruction.py)
 

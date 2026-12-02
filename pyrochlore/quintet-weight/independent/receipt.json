@@ -1,0 +1,51 @@
+{
+  "degree": 9,
+  "nested_commutator_norm_bound": 30743139119616,
+  "upper_energy_per_spin": "-4712161/10000000",
+  "quintet_strict_lower": "1/200000",
+  "local_constant": "97/64",
+  "static_penalty": 800,
+  "dynamic_penalty": 18,
+  "sectors": [
+    {
+      "outer_quartets": 0,
+      "dimension": 70,
+      "integer_gram_bound": 503439970251024,
+      "grid": 268435456,
+      "certified_shift": 32,
+      "max_residual": 339542432
+    },
+    {
+      "outer_quartets": 1,
+      "dimension": 112,
+      "integer_gram_bound": 2271295765846691,
+      "grid": 268435456,
+      "certified_shift": 24,
+      "max_residual": 1205296841
+    },
+    {
+      "outer_quartets": 2,
+      "dimension": 196,
+      "integer_gram_bound": 9096767608871716,
+      "grid": 268435456,
+      "certified_shift": 32,
+      "max_residual": 4083375195
+    },
+    {
+      "outer_quartets": 3,
+      "dimension": 352,
+      "integer_gram_bound": 34137837997417409,
+      "grid": 268435456,
+      "certified_shift": 4096,
+      "max_residual": 14853706046
+    },
+    {
+      "outer_quartets": 4,
+      "dimension": 646,
+      "integer_gram_bound": 127761354021645618,
+      "grid": 268435456,
+      "certified_shift": 8192,
+      "max_residual": 46248580514
+    }
+  ]
+}
