@@ -1,0 +1,180 @@
+{
+  "rule": "boost",
+  "threshold": 0.5,
+  "model_sha256": "ef10331b4e8bbe52e8c6a38f1e679d501201bd339d693fb3e3ae83cc01194cde",
+  "protocol_sha256": "4cd1cbbc08a4b91fe1236804026b30a3a969ecc1a24a9ead1008ac25e5cdd8dd",
+  "code_sha256": {
+    "rule.py": "7ed12cbdc5f21a2b49fc7d0011f28c88f9a552dddc34dfa0f6fa5bddecd9892f",
+    "predict.py": "d642525811cf5c6c0e62d969ec93a15d525f99e97c3b0efe81a67ed3d1ff9702"
+  },
+  "validation": [
+    {
+      "family": "unchanged",
+      "threshold": 2,
+      "rescues": 0,
+      "regressions": 0
+    },
+    {
+      "family": "model",
+      "threshold": 0,
+      "rescues": 166970,
+      "regressions": 178946
+    },
+    {
+      "family": "model",
+      "threshold": 0.05,
+      "rescues": 110660,
+      "regressions": 118078
+    },
+    {
+      "family": "model",
+      "threshold": 0.1,
+      "rescues": 79234,
+      "regressions": 84758
+    },
+    {
+      "family": "model",
+      "threshold": 0.2,
+      "rescues": 42419,
+      "regressions": 46875
+    },
+    {
+      "family": "model",
+      "threshold": 0.3,
+      "rescues": 23772,
+      "regressions": 29263
+    },
+    {
+      "family": "model",
+      "threshold": 0.4,
+      "rescues": 13132,
+      "regressions": 19289
+    },
+    {
+      "family": "model",
+      "threshold": 0.5,
+      "rescues": 7072,
+      "regressions": 13444
+    },
+    {
+      "family": "model",
+      "threshold": 0.6,
+      "rescues": 3586,
+      "regressions": 9321
+    },
+    {
+      "family": "model",
+      "threshold": 0.7,
+      "rescues": 2027,
+      "regressions": 7306
+    },
+    {
+      "family": "model",
+      "threshold": 0.8,
+      "rescues": 1139,
+      "regressions": 4399
+    },
+    {
+      "family": "model",
+      "threshold": 0.9,
+      "rescues": 565,
+      "regressions": 1944
+    },
+    {
+      "family": "model",
+      "threshold": 0.95,
+      "rescues": 293,
+      "regressions": 724
+    },
+    {
+      "family": "model",
+      "threshold": 0.99,
+      "rescues": 0,
+      "regressions": 0
+    },
+    {
+      "family": "boost",
+      "threshold": 0.5,
+      "rescues": 87338,
+      "regressions": 74807
+    },
+    {
+      "family": "boost",
+      "threshold": 0.51,
+      "rescues": 59984,
+      "regressions": 47728
+    },
+    {
+      "family": "boost",
+      "threshold": 0.52,
+      "rescues": 44377,
+      "regressions": 32967
+    },
+    {
+      "family": "boost",
+      "threshold": 0.53,
+      "rescues": 34011,
+      "regressions": 23535
+    },
+    {
+      "family": "boost",
+      "threshold": 0.54,
+      "rescues": 26950,
+      "regressions": 17474
+    },
+    {
+      "family": "boost",
+      "threshold": 0.55,
+      "rescues": 21508,
+      "regressions": 13024
+    },
+    {
+      "family": "boost",
+      "threshold": 0.575,
+      "rescues": 13014,
+      "regressions": 6623
+    },
+    {
+      "family": "boost",
+      "threshold": 0.6,
+      "rescues": 8131,
+      "regressions": 3494
+    },
+    {
+      "family": "boost",
+      "threshold": 0.65,
+      "rescues": 1718,
+      "regressions": 659
+    },
+    {
+      "family": "boost",
+      "threshold": 0.7,
+      "rescues": 354,
+      "regressions": 129
+    },
+    {
+      "family": "boost",
+      "threshold": 0.75,
+      "rescues": 86,
+      "regressions": 32
+    },
+    {
+      "family": "boost",
+      "threshold": 0.8,
+      "rescues": 7,
+      "regressions": 0
+    },
+    {
+      "family": "boost",
+      "threshold": 0.9,
+      "rescues": 0,
+      "regressions": 0
+    },
+    {
+      "family": "boost",
+      "threshold": 2,
+      "rescues": 0,
+      "regressions": 0
+    }
+  ]
+}

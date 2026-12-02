@@ -1,1 +1,3 @@
 protocol.md -text
+frozen.json -text
+*.cbm binary
