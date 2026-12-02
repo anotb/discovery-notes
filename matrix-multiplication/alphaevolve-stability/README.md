@@ -8,6 +8,8 @@ $$\gamma(k)=(16\sqrt{2})(14\sqrt{2})^{k-1}.$$
 
 The effective factor per level tends to **19.79899**. Chen’s stationary factor is 21.40734, the Dumas v3 stationary factor is 25.45584, and applying the same coefficient formula to the released AlphaEvolve complex arrays gives 44.67658. A single level of our construction gives 22.62742, a value already reported in Chen’s work. The contribution here is the branch schedule and its exact growth at every depth. Earlier work on Strassen established the general idea of changing algorithms at different nodes of a recursion. [Ballard et al., §5.2](https://doi.org/10.1137/15M1032168) · [Recent work on alternative-basis stability](https://doi.org/10.1007/s00211-026-01531-9)
 
+At the fixed size 16×16, a separate construction lowers the factor further to **434.88743** at the same 2,304-product count. It combines a rational variant of Chen’s outer formula with 48 individually scaled inner formulas. The floating-point tests below refer to the four-state dyadic schedule. [Mixed construction and independent checks](mixed/)
+
 ## How the schedule works
 
 For one product $r$ let $U_r,V_r,W_r$ be its two coefficient matrices and its output matrix. Define its contribution to output $j$ as $a_{jr}=|W_r[j]|\lVert U_r\rVert_F\lVert V_r\rVert_F$. The largest row sum of $a$ is the growth factor. Under recursive composition a coefficient vector is a Kronecker product along a path, so the Frobenius norms and absolute output coefficients multiply. Summing those nonnegative contributions over every path gives the growth of the flattened formula. This is equation (4) of Dumas et al. applied to a larger base algorithm.
