@@ -1,0 +1,122 @@
+{
+  "target": "-1144709/2097152",
+  "sectors": [
+    {
+      "size": 20,
+      "error_units": 57,
+      "product_units": 1,
+      "subtraction_units": 56,
+      "grid": 1099511627776,
+      "margin_units": 2097095,
+      "sector": "000000"
+    },
+    {
+      "size": 50,
+      "error_units": 161,
+      "product_units": 1,
+      "subtraction_units": 160,
+      "grid": 1099511627776,
+      "margin_units": 2096991,
+      "sector": "000001"
+    },
+    {
+      "size": 132,
+      "error_units": 477,
+      "product_units": 1,
+      "subtraction_units": 476,
+      "grid": 1099511627776,
+      "margin_units": 2096675,
+      "sector": "000011"
+    },
+    {
+      "size": 132,
+      "error_units": 479,
+      "product_units": 1,
+      "subtraction_units": 478,
+      "grid": 1099511627776,
+      "margin_units": 2096673,
+      "sector": "000101"
+    },
+    {
+      "size": 358,
+      "error_units": 1514,
+      "product_units": 6,
+      "subtraction_units": 1508,
+      "grid": 1099511627776,
+      "margin_units": 2095638,
+      "sector": "000111"
+    },
+    {
+      "size": 132,
+      "error_units": 473,
+      "product_units": 1,
+      "subtraction_units": 472,
+      "grid": 1099511627776,
+      "margin_units": 2096679,
+      "sector": "001001"
+    },
+    {
+      "size": 358,
+      "error_units": 1567,
+      "product_units": 7,
+      "subtraction_units": 1560,
+      "grid": 1099511627776,
+      "margin_units": 2095585,
+      "sector": "001011"
+    },
+    {
+      "size": 988,
+      "error_units": 5674,
+      "product_units": 42,
+      "subtraction_units": 5632,
+      "grid": 1099511627776,
+      "margin_units": 2091478,
+      "sector": "001111"
+    },
+    {
+      "size": 358,
+      "error_units": 1754,
+      "product_units": 6,
+      "subtraction_units": 1748,
+      "grid": 1099511627776,
+      "margin_units": 2095398,
+      "sector": "010101"
+    },
+    {
+      "size": 988,
+      "error_units": 5916,
+      "product_units": 40,
+      "subtraction_units": 5876,
+      "grid": 1099511627776,
+      "margin_units": 2091236,
+      "sector": "010111"
+    },
+    {
+      "size": 988,
+      "error_units": 6295,
+      "product_units": 41,
+      "subtraction_units": 6254,
+      "grid": 1099511627776,
+      "margin_units": 2090857,
+      "sector": "011011"
+    },
+    {
+      "size": 2760,
+      "error_units": 22859,
+      "product_units": 295,
+      "subtraction_units": 22564,
+      "grid": 1099511627776,
+      "margin_units": 2074293,
+      "sector": "011111"
+    },
+    {
+      "size": 7780,
+      "error_units": 90775,
+      "product_units": 2557,
+      "subtraction_units": 88218,
+      "grid": 1099511627776,
+      "margin_units": 2006377,
+      "sector": "111111"
+    }
+  ]
+}

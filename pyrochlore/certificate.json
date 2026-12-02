@@ -1,0 +1,101 @@
+{
+  "grid": 1099511627776,
+  "shift_grid": 4194304,
+  "target": [
+    -2289418,
+    4194304
+  ],
+  "sectors": [
+    {
+      "dimension": 20,
+      "gram_absolute_rowsum_grid": 69,
+      "slack_grid": 4194235,
+      "largest_integer_dot_bound": 1375929369169,
+      "mask": "000000"
+    },
+    {
+      "dimension": 50,
+      "gram_absolute_rowsum_grid": 170,
+      "slack_grid": 4194134,
+      "largest_integer_dot_bound": 4973646412177,
+      "mask": "000001"
+    },
+    {
+      "dimension": 132,
+      "gram_absolute_rowsum_grid": 450,
+      "slack_grid": 4193854,
+      "largest_integer_dot_bound": 12331249878134,
+      "mask": "000011"
+    },
+    {
+      "dimension": 132,
+      "gram_absolute_rowsum_grid": 453,
+      "slack_grid": 4193851,
+      "largest_integer_dot_bound": 11640134469339,
+      "mask": "000101"
+    },
+    {
+      "dimension": 358,
+      "gram_absolute_rowsum_grid": 1249,
+      "slack_grid": 4193055,
+      "largest_integer_dot_bound": 29766144037105,
+      "mask": "000111"
+    },
+    {
+      "dimension": 132,
+      "gram_absolute_rowsum_grid": 454,
+      "slack_grid": 4193850,
+      "largest_integer_dot_bound": 10827826503279,
+      "mask": "001001"
+    },
+    {
+      "dimension": 358,
+      "gram_absolute_rowsum_grid": 1241,
+      "slack_grid": 4193063,
+      "largest_integer_dot_bound": 30017082763362,
+      "mask": "001011"
+    },
+    {
+      "dimension": 988,
+      "gram_absolute_rowsum_grid": 3618,
+      "slack_grid": 4190686,
+      "largest_integer_dot_bound": 79199313844227,
+      "mask": "001111"
+    },
+    {
+      "dimension": 358,
+      "gram_absolute_rowsum_grid": 1257,
+      "slack_grid": 4193047,
+      "largest_integer_dot_bound": 29804749297660,
+      "mask": "010101"
+    },
+    {
+      "dimension": 988,
+      "gram_absolute_rowsum_grid": 3638,
+      "slack_grid": 4190666,
+      "largest_integer_dot_bound": 79738235084423,
+      "mask": "010111"
+    },
+    {
+      "dimension": 988,
+      "gram_absolute_rowsum_grid": 3632,
+      "slack_grid": 4190672,
+      "largest_integer_dot_bound": 76618452615061,
+      "mask": "011011"
+    },
+    {
+      "dimension": 2760,
+      "gram_absolute_rowsum_grid": 10757,
+      "slack_grid": 4183547,
+      "largest_integer_dot_bound": 209678230975352,
+      "mask": "011111"
+    },
+    {
+      "dimension": 7780,
+      "gram_absolute_rowsum_grid": 33516,
+      "slack_grid": 4160788,
+      "largest_integer_dot_bound": 644124386892247,
+      "mask": "111111"
+    }
+  ]
+}

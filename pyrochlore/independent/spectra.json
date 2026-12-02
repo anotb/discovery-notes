@@ -1,0 +1,97 @@
+{
+  "energy": -0.5458282319672945,
+  "zero_magnetization_dimension": 48620,
+  "levels": [
+    {
+      "sector": "000000",
+      "copies": 1,
+      "dimension": 20,
+      "ritz": -0.5458271537294751,
+      "residual": 2.4375179749972354e-16
+    },
+    {
+      "sector": "000001",
+      "copies": 6,
+      "dimension": 50,
+      "ritz": -0.5232933218071164,
+      "residual": 3.5566872420853773e-16
+    },
+    {
+      "sector": "000011",
+      "copies": 6,
+      "dimension": 132,
+      "ritz": -0.5245430026168177,
+      "residual": 4.932032092684206e-13
+    },
+    {
+      "sector": "000101",
+      "copies": 6,
+      "dimension": 132,
+      "ritz": -0.5441779291983042,
+      "residual": 3.141149124646894e-14
+    },
+    {
+      "sector": "000111",
+      "copies": 6,
+      "dimension": 358,
+      "ritz": -0.5379631403856195,
+      "residual": 1.445729034824031e-12
+    },
+    {
+      "sector": "001001",
+      "copies": 3,
+      "dimension": 132,
+      "ritz": -0.5268657868117147,
+      "residual": 3.932546067027967e-15
+    },
+    {
+      "sector": "001011",
+      "copies": 12,
+      "dimension": 358,
+      "ritz": -0.5378192303656805,
+      "residual": 1.2072142315955992e-13
+    },
+    {
+      "sector": "001111",
+      "copies": 6,
+      "dimension": 988,
+      "ritz": -0.541734025311902,
+      "residual": 8.716375211016801e-13
+    },
+    {
+      "sector": "010101",
+      "copies": 2,
+      "dimension": 358,
+      "ritz": -0.5458275208452027,
+      "residual": 5.455682742212446e-13
+    },
+    {
+      "sector": "010111",
+      "copies": 6,
+      "dimension": 988,
+      "ritz": -0.5447839270080386,
+      "residual": 9.53331818868965e-13
+    },
+    {
+      "sector": "011011",
+      "copies": 3,
+      "dimension": 988,
+      "ritz": -0.5458276182735435,
+      "residual": 4.5474368288766655e-13
+    },
+    {
+      "sector": "011111",
+      "copies": 6,
+      "dimension": 2760,
+      "ritz": -0.5446223930898719,
+      "residual": 1.1647927331776664e-12
+    },
+    {
+      "sector": "111111",
+      "copies": 1,
+      "dimension": 7780,
+      "ritz": -0.5458282319672945,
+      "residual": 6.600876648236758e-13
+    }
+  ]
+}

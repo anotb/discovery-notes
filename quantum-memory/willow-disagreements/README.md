@@ -1,0 +1,9 @@
+# Can three decoders overrule AlphaQubit 2?
+
+Google Quantum AI released four decoders’ predictions for the same Willow shots. We counted every combination of four binary calls on the distance-seven memory after reinforcement-learning fine-tuning. The release covers both logical bases, eight durations from 10 to 150 cycles, and 100,000 shots at each setting. [Experiment](https://doi.org/10.1038/s41586-026-10759-2) · [Google Quantum AI data, version 2](https://doi.org/10.5281/zenodo.18896801)
+
+**AlphaQubit 2 missed 90,853 of the 1.6 million released logical calls. No fixed rule that sees only the four decoder bits makes fewer mistakes on this cohort, even with the answers in hand.** In particular, when all three other decoders disagreed with AlphaQubit 2, overruling it would have fixed 13,393 mistakes and introduced 18,563. The other decoders were Tesseract with a frequency-calibrated prior, Tesseract with an SI1000 prior, and Sparse Blossom with an SI1000 prior.
+
+There are sixteen possible four-bit patterns. For each, the most accurate fixed decision on the sample is whichever true bit occurs more often. Add the smaller count in each row to get the minimum possible number of errors across all 65,536 Boolean rules. AlphaQubit 2 reaches that minimum. If a rule also sees the basis and duration, a lookup fitted in hindsight can save seven calls, all in the ten-cycle X run. These are counts of wrong logical calls per shot. The paper’s per-cycle error rate is a different measurement. Confidence scores, new syndrome decoders and future device runs are outside this calculation.
+
+Run `python replay.py` for the compact result. With the authors’ original ZIP, `python replay.py google_reinforcement_learning_qec.zip` rebuilds all sixteen contingency tables and checks the SHA-256 hashes of the 80 files. The counts aggregate predictions and observed logical bits from Google Quantum AI’s CC BY 4.0 release. [Counts by run and input hashes](counts.json)
