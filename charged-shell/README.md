@@ -9,7 +9,7 @@ Put a charge at each corner of a regular icosahedron. Put one above the center o
 | Screened Coulomb, exp(−κr)/r | 37.7112715 < κ < 37.7112716 |
 | Power law, 1/rˢ | 24.8144297 < s < 24.8144298 |
 
-At the transition itself the five curvatures vanish. The calculation leaves open what higher-order terms do there.
+At the transition itself all five curvatures vanish, but the fourth-order energy still holds the shell in place. Just beyond it, the lowest-energy nearby shapes come in a left- and right-handed pair. Two separate interval calculations establish the result for both interactions. [Mirror branches, figure and proof](critical/)
 
 ### Where the five come from
 

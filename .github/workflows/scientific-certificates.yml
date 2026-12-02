@@ -5,6 +5,7 @@ on:
     paths:
       - 'matrix-multiplication/**'
       - 'pyrochlore/**'
+      - 'charged-shell/**'
       - 'quantum-memory/gross-double-covers/**'
       - 'quantum-memory/willow-disagreements/**'
       - '.github/workflows/scientific-certificates.yml'
@@ -34,6 +35,13 @@ jobs:
           python mixed/compare_diagonal.py
           python mixed/mixed_depth_two.py
           python independent/mixed_audit.py mixed/mixed-16.json schedule.json
+      - name: Verify the nonlinear buckling and preferred mirror branches
+        working-directory: charged-shell/critical
+        run: |
+          python prove.py yukawa
+          python prove.py riesz
+          python independent/verify.py yukawa
+          python independent/verify.py riesz
       - name: Reconstruct the spin Hamiltonian and verify both positivity certificates
         working-directory: pyrochlore
         run: |

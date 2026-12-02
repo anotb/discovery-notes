@@ -18,7 +18,7 @@ I use teams of research agents and a GPU at home to work on open problems in qua
 
   *The dark dots are the two ends. Each panel shows the most common measured pattern in its group. The percentages give the whole group’s share, averaged across the 30 circuit compilations. Adapted from [Cochran and colleagues’ measurements](https://doi.org/10.5281/zenodo.15008487) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-- **When does a shell of 32 charges buckle?** David Wales and Sidika Ulker catalogued this arrangement on a sphere. Fowler and colleagues identified five ways its shortest links can flex. We included the forces between all 496 pairs and proved that, as the repulsion gets shorter in range, the shell loses stability in five directions at once. We found the transition for both screened Coulomb and power-law repulsion. [Critical values and proof](charged-shell/)
+- **When does a shell of 32 charges buckle?** David Wales and Sidika Ulker catalogued this arrangement on a sphere. Fowler and colleagues identified five ways its shortest links can flex. We included the forces between all 496 pairs and proved that, as the repulsion gets shorter in range, the shell loses stability in five directions at once. For both screened Coulomb and power-law repulsion, the two preferred shapes just past the transition are mirror images. [Critical values](charged-shell/) · [Left- and right-handed branches](charged-shell/critical/)
 
   [![A shell of 32 charges deforms in one of five unstable directions. The dot on the energy curve drops as the shell moves either way from symmetry.](charged-shell/shell-mode.gif)](charged-shell/)
 
