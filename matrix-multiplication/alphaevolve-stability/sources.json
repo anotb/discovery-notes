@@ -1,0 +1,57 @@
+[
+  {
+    "file": "4x4x4_48_accurate_L.sms",
+    "sha256": "65328684b25b23395b96c8979340083fc9d5ab7e1423ba6d75cb21e47a8bacae",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_accurate_L.sms"
+  },
+  {
+    "file": "4x4x4_48_accurate_P.sms",
+    "sha256": "e45461f1f32025ad5d289a8720c6aced5509a62ef14e6e2b4a8f49a90a0cd28b",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_accurate_P.sms"
+  },
+  {
+    "file": "4x4x4_48_accurate_R.sms",
+    "sha256": "4537935ee71daa5d3c43b315f06c9674b88ae8241206156b91d5435f838e0646",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_accurate_R.sms"
+  },
+  {
+    "file": "4x4x4_48_rational_L.sms",
+    "sha256": "8eba3256d1012fe794b90c2a1fcead5ccc0db966cc388c2a51609845406b8617",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_rational_L.sms"
+  },
+  {
+    "file": "4x4x4_48_rational_P.sms",
+    "sha256": "f67faa68030d6ac4e625e800800f60fe74722188b7189b86b34b34d8a4833f1d",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_rational_P.sms"
+  },
+  {
+    "file": "4x4x4_48_rational_R.sms",
+    "sha256": "4bc68b6dd3c8125aa59ebb7de706a54520876cfabcc83a4f5dc84ebfd60c1fe5",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_rational_R.sms"
+  },
+  {
+    "file": "mathematical_results.ipynb",
+    "sha256": "2cce2543e48c89aa3e91614272a698a0147dd2548ea11cf92f1292b7435d38ff",
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphaevolve_results/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb"
+  },
+  {
+    "file": "4x4x4_48_accurate_L.slp",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_accurate_L.slp",
+    "sha256": "af7719f288b346ae0dde8b8bf4a4a7bcf8d160ec8387c4a72d560a4bdb65f19b"
+  },
+  {
+    "file": "4x4x4_48_accurate_R.slp",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_accurate_R.slp",
+    "sha256": "c09dda6d06633b9b438683819be49151c2ff24d26bca1097c8023ad534d390fa"
+  },
+  {
+    "file": "4x4x4_48_accurate_P.slp",
+    "url": "https://raw.githubusercontent.com/jgdumas/plinopt/3f1e99dca5615e44beb32d00c9466df83468b675/data/4x4x4_48_accurate_P.slp",
+    "sha256": "d441067f8e8d5d9c374ab2f290763ecc5f4738f989e1e3570d844d8207ed042f"
+  },
+  {
+    "file": "chen.json",
+    "sha256": "dca0c00e4c00c0cb6a988938b06c81bde03a17320dd8a0a6751fe95748dbc4f4",
+    "url": "https://raw.githubusercontent.com/jeffchen006/tensor-rank-4x4/822b2281116ae29b0ca3b947dfa4544b69258c0e/agents/hmz20-B2/B2-Q-r48-growth-h636562078_768398401.json"
+  }
+]

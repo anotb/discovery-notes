@@ -1,0 +1,122 @@
+[
+  {
+    "n": 16,
+    "distribution": "Gaussian",
+    "trials": 128,
+    "median_normalized_error": {
+      "AlphaEvolve": 5.515278708169453e-08,
+      "DPS26": 3.2547600054288684e-08,
+      "Chen26": 3.481638355220464e-08,
+      "balanced_stationary": 3.2738933023455925e-08,
+      "four_state": 3.283289366061012e-08,
+      "classical": 5.198085874151303e-09
+    },
+    "four_state_wins": {
+      "AlphaEvolve": 125,
+      "DPS26": 61,
+      "Chen26": 73,
+      "balanced_stationary": 57,
+      "classical": 0
+    }
+  },
+  {
+    "n": 16,
+    "distribution": "complex Gaussian",
+    "trials": 128,
+    "median_normalized_error": {
+      "AlphaEvolve": 5.5899181497982645e-08,
+      "DPS26": 3.1318219050848774e-08,
+      "Chen26": 2.7860992027275048e-08,
+      "balanced_stationary": 2.7974366377297685e-08,
+      "four_state": 2.770977179246024e-08,
+      "classical": 4.221956309572416e-09
+    },
+    "four_state_wins": {
+      "AlphaEvolve": 128,
+      "DPS26": 101,
+      "Chen26": 68,
+      "balanced_stationary": 63,
+      "classical": 0
+    }
+  },
+  {
+    "n": 16,
+    "distribution": "inner-scaled",
+    "trials": 128,
+    "median_normalized_error": {
+      "AlphaEvolve": 5.103723353110702e-08,
+      "DPS26": 2.669616252366871e-08,
+      "Chen26": 3.438493170169546e-08,
+      "balanced_stationary": 2.4494469435188576e-08,
+      "four_state": 2.5470042686271854e-08,
+      "classical": 1.0576863788944665e-12
+    },
+    "four_state_wins": {
+      "AlphaEvolve": 125,
+      "DPS26": 75,
+      "Chen26": 100,
+      "balanced_stationary": 61,
+      "classical": 0
+    }
+  },
+  {
+    "n": 64,
+    "distribution": "Gaussian",
+    "trials": 32,
+    "median_normalized_error": {
+      "AlphaEvolve": 3.438956552093142e-08,
+      "DPS26": 1.6826442410812998e-08,
+      "Chen26": 1.5944041894421877e-08,
+      "balanced_stationary": 1.491251090962549e-08,
+      "four_state": 1.4641709431425389e-08,
+      "classical": 2.0513638862413872e-09
+    },
+    "four_state_wins": {
+      "AlphaEvolve": 32,
+      "DPS26": 24,
+      "Chen26": 22,
+      "balanced_stationary": 16,
+      "classical": 0
+    }
+  },
+  {
+    "n": 64,
+    "distribution": "complex Gaussian",
+    "trials": 32,
+    "median_normalized_error": {
+      "AlphaEvolve": 3.465474254456941e-08,
+      "DPS26": 1.3795522762950097e-08,
+      "Chen26": 1.2721426425963365e-08,
+      "balanced_stationary": 1.1732068027935508e-08,
+      "four_state": 1.1898862293274261e-08,
+      "classical": 1.3224590812321848e-09
+    },
+    "four_state_wins": {
+      "AlphaEvolve": 32,
+      "DPS26": 27,
+      "Chen26": 19,
+      "balanced_stationary": 13,
+      "classical": 0
+    }
+  },
+  {
+    "n": 64,
+    "distribution": "inner-scaled",
+    "trials": 32,
+    "median_normalized_error": {
+      "AlphaEvolve": 3.3916026220060906e-08,
+      "DPS26": 1.508389603120622e-08,
+      "Chen26": 2.100292326789419e-08,
+      "balanced_stationary": 1.3736789879136904e-08,
+      "four_state": 1.3264099815343407e-08,
+      "classical": 5.861860392182707e-13
+    },
+    "four_state_wins": {
+      "AlphaEvolve": 32,
+      "DPS26": 22,
+      "Chen26": 31,
+      "balanced_stationary": 20,
+      "classical": 0
+    }
+  }
+]
