@@ -1,0 +1,33 @@
+{
+  "raw_pauli_words": 2441,
+  "transverse_supports": 628,
+  "mixed_cut": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    12,
+    14,
+    15,
+    17,
+    18
+  ],
+  "mixed_rank": 162,
+  "spin_cut_rank": 46,
+  "prime": 1000003,
+  "nonzero_and_zero_xx_sites": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "maximum_error_lower_at_15_degrees_hartree": "0.0130717",
+  "maximum_error_lower_at_3_4_5_hartree": "0.0026269",
+  "test_leakage": "1/100000000",
+  "offdiagonal_hartree": "4378194851109854441221/250000000000000000000"
+}

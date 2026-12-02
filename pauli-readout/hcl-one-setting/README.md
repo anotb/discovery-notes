@@ -6,6 +6,8 @@ For a comparison, Hamamura and Imamichi listed **906** settings for directly mea
 
 ## How the bit strings give the energy
 
+The measurement count changes if the spin populations can leak. With total charge fixed at 18, three tilted settings are necessary and sufficient for the conditional neutral-sector energy under arbitrary spin coherences. With unknown charge, we constructed two near-ground preparations with less than 10 ppm leakage that give identical 15° and Z readouts but differ by 3.541 millihartree. [Readout counts under leakage and exact near-ground example](leakage/)
+
 Neutral HCl has nine electrons in each ten-orbital spin block. Label a computational basis state in one block by its vacant orbital $i$. Its population is $D_i=|i\rangle\langle i|$. Write $F_{ij}=|i\rangle\langle j|+|j\rangle\langle i|$ for the real coherence between different hole positions. Products of these operators across blocks reproduce every entry of the archived 100-by-100 energy matrix. This last property matters: a general two-block Hamiltonian can also contain products of imaginary coherences.
 
 Choose $A=cZ+sX$ with $c^2+s^2=1$ and $cs\ne0$. An outcome $u_i$ is either +1 or −1. On the promised sector the following single-shot scores have expectation values $\langle D_i\rangle$ and $\langle F_{ij}\rangle$:

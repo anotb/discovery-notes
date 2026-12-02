@@ -37,6 +37,10 @@ jobs:
           python noise.py ../larger/inputs/HClJW.txt
           python literal_groups.py ../larger/inputs/HClJW.txt ../larger/certificates/HClJW.json
           python independent/noise_check.py
+          python leakage/verify.py
+          python leakage/fixed-charge/check.py
+          python leakage/verify_near_ground.py
+          python leakage/independent/verify.py
   fixed-spin:
     runs-on: ubuntu-24.04
     timeout-minutes: 15

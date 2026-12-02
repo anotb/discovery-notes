@@ -1,0 +1,24 @@
+{
+  "full_total_charge_dimension": 190,
+  "mismatched_energy_or_population_entries": {
+    "tilt_dephased": 0,
+    "tilt_cycle": 0,
+    "pauli4_dephased": 0,
+    "pauli5": 0
+  },
+  "uncancelled_cross_sector_entries": {
+    "tilt": 4786,
+    "pauli4": 1186,
+    "pauli5": 0
+  },
+  "active_rectangles": 593,
+  "covered_cross_pairs": 100,
+  "least_rectangles_per_pair": 5,
+  "logical_ZZ_hartree": "179945150754639917/100000000000000000",
+  "four_pauli_correlations_hartree": {
+    "XX": "1127692434981809/25000000000000000",
+    "XZ": "5781004136296757/250000000000000000",
+    "ZX": "5781004136296757/250000000000000000",
+    "ZZ": "179945150754639917/100000000000000000"
+  }
+}
