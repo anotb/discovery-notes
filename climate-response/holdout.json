@@ -1,0 +1,1666 @@
+[
+  {
+    "model": "CCSM3",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      3.988923,
+      3.989007
+    ],
+    "high": [
+      6.274448,
+      6.274452
+    ],
+    "observed": 4.538230590820312,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 6.390949999999997,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CCSM3",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      3.988567,
+      3.989008
+    ],
+    "high": [
+      8.317646,
+      8.317654
+    ],
+    "observed": 4.898016357421875,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 8.578149999999994,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CCSM3",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      3.900574,
+      3.900668
+    ],
+    "high": [
+      6.969282,
+      6.969287
+    ],
+    "observed": 4.538230590820312,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 6.390949999999997,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CCSM3",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      3.900175,
+      3.900668
+    ],
+    "high": [
+      9.593814,
+      9.593823
+    ],
+    "observed": 4.898016357421875,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 8.578149999999994,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CCSM3",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      3.798591,
+      3.798704
+    ],
+    "high": [
+      8.121761,
+      8.121766
+    ],
+    "observed": 4.538230590820312,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 6.390949999999997,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CCSM3",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      3.798106,
+      3.798704
+    ],
+    "high": [
+      11.70856,
+      11.708569
+    ],
+    "observed": 4.898016357421875,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 8.578149999999994,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CCSM3",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      3.900575,
+      3.900668
+    ],
+    "high": [
+      6.826622,
+      6.826627
+    ],
+    "observed": 4.538230590820312,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 6.390949999999997,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CCSM3",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      3.900179,
+      3.900668
+    ],
+    "high": [
+      9.120315,
+      9.120324
+    ],
+    "observed": 4.898016357421875,
+    "point_predictions": {
+      "persistence": 3.9987,
+      "linear": 8.578149999999994,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      5.072748,
+      5.072832
+    ],
+    "high": [
+      9.091774,
+      9.091778
+    ],
+    "observed": 5.70034912109375,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 8.423149999999998,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      5.075405,
+      5.075842
+    ],
+    "high": [
+      13.060573,
+      13.06058
+    ],
+    "observed": 6.076906127929687,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 11.826349999999996,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.712803,
+      4.712896
+    ],
+    "high": [
+      9.579274,
+      9.579278
+    ],
+    "observed": 5.70034912109375,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 8.423149999999998,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.712415,
+      4.712904
+    ],
+    "high": [
+      13.948073,
+      13.94808
+    ],
+    "observed": 6.076906127929687,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 11.826349999999996,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.520904,
+      4.521016
+    ],
+    "high": [
+      10.554274,
+      10.554278
+    ],
+    "observed": 5.70034912109375,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 8.423149999999998,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.520423,
+      4.521016
+    ],
+    "high": [
+      15.723073,
+      15.723081
+    ],
+    "observed": 6.076906127929687,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 11.826349999999996,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      4.712804,
+      4.712896
+    ],
+    "high": [
+      9.330431,
+      9.330435
+    ],
+    "observed": 5.70034912109375,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 8.423149999999998,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CESM104",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      4.71242,
+      4.712904
+    ],
+    "high": [
+      13.138953,
+      13.138961
+    ],
+    "observed": 6.076906127929687,
+    "point_predictions": {
+      "persistence": 4.7009,
+      "linear": 11.826349999999996,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.642862,
+      6.643015
+    ],
+    "high": [
+      10.56635,
+      10.566359
+    ],
+    "observed": 8.268056030273437,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 9.287949999999993,
+      "exponential": 7.085121038829103
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.642206,
+      6.643018
+    ],
+    "high": [
+      14.161381,
+      14.161397
+    ],
+    "observed": 8.765675048828125,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 11.75994999999999,
+      "exponential": 7.089858148874416
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.517025,
+      6.517188
+    ],
+    "high": [
+      11.368906,
+      11.368914
+    ],
+    "observed": 8.268056030273437,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 9.287949999999993,
+      "exponential": 7.085121038829103
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.516324,
+      6.517188
+    ],
+    "high": [
+      15.652067,
+      15.652081
+    ],
+    "observed": 8.765675048828125,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 11.75994999999999,
+      "exponential": 7.089858148874416
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.388886,
+      6.389068
+    ],
+    "high": [
+      12.643782,
+      12.64379
+    ],
+    "observed": 8.268056030273437,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 9.287949999999993,
+      "exponential": 7.085121038829103
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.388099,
+      6.389068
+    ],
+    "high": [
+      18.001114,
+      18.001129
+    ],
+    "observed": 8.765675048828125,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 11.75994999999999,
+      "exponential": 7.089858148874416
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      6.517027,
+      6.517188
+    ],
+    "high": [
+      11.137038,
+      11.137046
+    ],
+    "observed": 8.268056030273437,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 9.287949999999993,
+      "exponential": 7.085121038829103
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "CNRMCM61",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      6.516333,
+      6.517188
+    ],
+    "high": [
+      14.881076,
+      14.881091
+    ],
+    "observed": 8.765675048828125,
+    "point_predictions": {
+      "persistence": 6.5842,
+      "linear": 11.75994999999999,
+      "exponential": 7.089858148874416
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.887094,
+      6.88729
+    ],
+    "high": [
+      9.386166,
+      9.38618
+    ],
+    "observed": 9.354480590820312,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 8.175999999999991,
+      "exponential": 6.989161289556185
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.88625,
+      6.88729
+    ],
+    "high": [
+      11.606816,
+      11.606842
+    ],
+    "observed": 10.166751098632812,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 9.337599999999984,
+      "exponential": 6.9891628570713955
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.819492,
+      6.819697
+    ],
+    "high": [
+      10.516618,
+      10.516631
+    ],
+    "observed": 9.354480590820312,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 8.175999999999991,
+      "exponential": 6.989161289556185
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.818605,
+      6.819697
+    ],
+    "high": [
+      13.726641,
+      13.726666
+    ],
+    "observed": 10.166751098632812,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 9.337599999999984,
+      "exponential": 6.9891628570713955
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.707797,
+      6.708023
+    ],
+    "high": [
+      12.427248,
+      12.427261
+    ],
+    "observed": 9.354480590820312,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 8.175999999999991,
+      "exponential": 6.989161289556185
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.706826,
+      6.708023
+    ],
+    "high": [
+      17.292846,
+      17.292871
+    ],
+    "observed": 10.166751098632812,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 9.337599999999984,
+      "exponential": 6.9891628570713955
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      6.819494,
+      6.819697
+    ],
+    "high": [
+      10.352422,
+      10.352435
+    ],
+    "observed": 9.354480590820312,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 8.175999999999991,
+      "exponential": 6.989161289556185
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "ECHAM5MPIOM",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      6.818616,
+      6.819697
+    ],
+    "high": [
+      13.16646,
+      13.166483
+    ],
+    "observed": 10.166751098632812,
+    "point_predictions": {
+      "persistence": 6.9055,
+      "linear": 9.337599999999984,
+      "exponential": 6.9891628570713955
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      3.487613,
+      3.487658
+    ],
+    "high": [
+      6.415199,
+      6.415202
+    ],
+    "observed": 4.132674560546875,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 4.959949999999997,
+      "exponential": 3.510406798529727
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      3.487476,
+      3.487713
+    ],
+    "high": [
+      9.106398,
+      9.106403
+    ],
+    "observed": 4.377259521484375,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 6.366349999999995,
+      "exponential": 3.510407347866987
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      3.350237,
+      3.350292
+    ],
+    "high": [
+      6.902699,
+      6.902702
+    ],
+    "observed": 4.132674560546875,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 4.959949999999997,
+      "exponential": 3.510406798529727
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      3.350003,
+      3.350292
+    ],
+    "high": [
+      9.993898,
+      9.993903
+    ],
+    "observed": 4.377259521484375,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 6.366349999999995,
+      "exponential": 3.510407347866987
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      3.221839,
+      3.221913
+    ],
+    "high": [
+      7.877699,
+      7.877702
+    ],
+    "observed": 4.132674560546875,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 4.959949999999997,
+      "exponential": 3.510406798529727
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      3.221519,
+      3.221913
+    ],
+    "high": [
+      11.768898,
+      11.768904
+    ],
+    "observed": 4.377259521484375,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 6.366349999999995,
+      "exponential": 3.510407347866987
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      3.350237,
+      3.350292
+    ],
+    "high": [
+      6.726627,
+      6.72663
+    ],
+    "observed": 4.132674560546875,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 4.959949999999997,
+      "exponential": 3.510406798529727
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "GISSE2R",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      3.350006,
+      3.350292
+    ],
+    "high": [
+      9.421395,
+      9.4214
+    ],
+    "observed": 4.377259521484375,
+    "point_predictions": {
+      "persistence": 3.4217,
+      "linear": 6.366349999999995,
+      "exponential": 3.510407347866987
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "observed": 5.520726928710937,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 5.738250000000008,
+      "exponential": null
+    },
+    "classification": "infeasible"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "observed": 5.824534301757812,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 6.741450000000015,
+      "exponential": null
+    },
+    "classification": "infeasible"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.549064,
+      4.549161
+    ],
+    "high": [
+      7.022998,
+      7.023005
+    ],
+    "observed": 5.520726928710937,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 5.738250000000008,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.548651,
+      4.549161
+    ],
+    "high": [
+      9.109396,
+      9.109409
+    ],
+    "observed": 5.824534301757812,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 6.741450000000015,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.440884,
+      4.441001
+    ],
+    "high": [
+      8.245186,
+      8.245191
+    ],
+    "observed": 5.520726928710937,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 5.738250000000008,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.440386,
+      4.441001
+    ],
+    "high": [
+      11.357585,
+      11.357594
+    ],
+    "observed": 5.824534301757812,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 6.741450000000015,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      4.549065,
+      4.549161
+    ],
+    "high": [
+      6.915028,
+      6.915036
+    ],
+    "observed": 5.520726928710937,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 5.738250000000008,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadCM3L",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      4.548656,
+      4.549161
+    ],
+    "high": [
+      8.742996,
+      8.743009
+    ],
+    "observed": 5.824534301757812,
+    "point_predictions": {
+      "persistence": 4.641,
+      "linear": 6.741450000000015,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.851711,
+      6.851859
+    ],
+    "high": [
+      11.369961,
+      11.369971
+    ],
+    "observed": 7.637420654296875,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 9.921799999999996,
+      "exponential": 7.0859680804003835
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.853392,
+      6.854169
+    ],
+    "high": [
+      15.84508,
+      15.845097
+    ],
+    "observed": 8.072113037109375,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 13.118599999999992,
+      "exponential": 7.092754739169369
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.493668,
+      6.493824
+    ],
+    "high": [
+      12.295048,
+      12.295058
+    ],
+    "observed": 7.637420654296875,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 9.921799999999996,
+      "exponential": 7.0859680804003835
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.493018,
+      6.493846
+    ],
+    "high": [
+      17.570246,
+      17.570265
+    ],
+    "observed": 8.072113037109375,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 13.118599999999992,
+      "exponential": 7.092754739169369
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      6.25837,
+      6.258545
+    ],
+    "high": [
+      13.377674,
+      13.37768
+    ],
+    "observed": 7.637420654296875,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 9.921799999999996,
+      "exponential": 7.0859680804003835
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      6.257613,
+      6.258545
+    ],
+    "high": [
+      19.551273,
+      19.551284
+    ],
+    "observed": 8.072113037109375,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 13.118599999999992,
+      "exponential": 7.092754739169369
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      6.49367,
+      6.493824
+    ],
+    "high": [
+      12.022061,
+      12.022071
+    ],
+    "observed": 7.637420654296875,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 9.921799999999996,
+      "exponential": 7.0859680804003835
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "HadGEM2",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      6.493026,
+      6.493846
+    ],
+    "high": [
+      16.64385,
+      16.643868
+    ],
+    "observed": 8.072113037109375,
+    "point_predictions": {
+      "persistence": 6.4253,
+      "linear": 13.118599999999992,
+      "exponential": 7.092754739169369
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      5.862901,
+      5.863046
+    ],
+    "high": [
+      9.73701,
+      9.73702
+    ],
+    "observed": 6.95626708984375,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 8.572049999999994,
+      "exponential": 6.620232587095099
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      5.862283,
+      5.86305
+    ],
+    "high": [
+      13.289186,
+      13.289204
+    ],
+    "observed": 7.282955932617187,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 11.104849999999988,
+      "exponential": 6.66280442229586
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      5.732319,
+      5.732474
+    ],
+    "high": [
+      10.472215,
+      10.472223
+    ],
+    "observed": 6.95626708984375,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 8.572049999999994,
+      "exponential": 6.620232587095099
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      5.731654,
+      5.732474
+    ],
+    "high": [
+      14.650881,
+      14.650894
+    ],
+    "observed": 7.282955932617187,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 11.104849999999988,
+      "exponential": 6.66280442229586
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      5.605721,
+      5.605895
+    ],
+    "high": [
+      11.738882,
+      11.73889
+    ],
+    "observed": 6.95626708984375,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 8.572049999999994,
+      "exponential": 6.620232587095099
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      5.604971,
+      5.605895
+    ],
+    "high": [
+      16.984214,
+      16.984229
+    ],
+    "observed": 7.282955932617187,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 11.104849999999988,
+      "exponential": 6.66280442229586
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      5.73232,
+      5.732474
+    ],
+    "high": [
+      10.245078,
+      10.245086
+    ],
+    "observed": 6.95626708984375,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 8.572049999999994,
+      "exponential": 6.620232587095099
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "IPSLCM5A",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      5.731662,
+      5.732474
+    ],
+    "high": [
+      13.896996,
+      13.897009
+    ],
+    "observed": 7.282955932617187,
+    "point_predictions": {
+      "persistence": 5.8018,
+      "linear": 11.104849999999988,
+      "exponential": 6.66280442229586
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      5.386644,
+      5.386752
+    ],
+    "high": [
+      8.172474,
+      8.172478
+    ],
+    "observed": 5.971765747070313,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 7.689349999999992,
+      "exponential": 6.727915565959234
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      5.404604,
+      5.405166
+    ],
+    "high": [
+      11.114073,
+      11.114081
+    ],
+    "observed": 6.291928100585937,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 10.234949999999987,
+      "exponential": 7.457385059835113
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.878025,
+      4.878141
+    ],
+    "high": [
+      8.659974,
+      8.659979
+    ],
+    "observed": 5.971765747070313,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 7.689349999999992,
+      "exponential": 6.727915565959234
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.877533,
+      4.878145
+    ],
+    "high": [
+      12.001573,
+      12.001581
+    ],
+    "observed": 6.291928100585937,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 10.234949999999987,
+      "exponential": 7.457385059835113
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.708049,
+      4.708185
+    ],
+    "high": [
+      9.634974,
+      9.634979
+    ],
+    "observed": 5.971765747070313,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 7.689349999999992,
+      "exponential": 6.727915565959234
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.707469,
+      4.708185
+    ],
+    "high": [
+      13.776573,
+      13.776582
+    ],
+    "observed": 6.291928100585937,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 10.234949999999987,
+      "exponential": 7.457385059835113
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      4.878026,
+      4.878141
+    ],
+    "high": [
+      8.469639,
+      8.469644
+    ],
+    "observed": 5.971765747070313,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 7.689349999999992,
+      "exponential": 6.727915565959234
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM11",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      4.877539,
+      4.878145
+    ],
+    "high": [
+      11.382695,
+      11.382703
+    ],
+    "observed": 6.291928100585937,
+    "point_predictions": {
+      "persistence": 4.9051,
+      "linear": 10.234949999999987,
+      "exponential": 7.457385059835113
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      5.086354,
+      5.086454
+    ],
+    "high": [
+      8.289848,
+      8.289853
+    ],
+    "observed": 5.9406890869140625,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 8.324950000000005,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.05,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      5.086161,
+      5.086685
+    ],
+    "high": [
+      11.312246,
+      11.312255
+    ],
+    "observed": 6.252711791992187,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 11.420950000000008,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.871557,
+      4.871665
+    ],
+    "high": [
+      8.954615,
+      8.954621
+    ],
+    "observed": 5.9406890869140625,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 8.324950000000005,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.1,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.87109,
+      4.871665
+    ],
+    "high": [
+      12.534881,
+      12.534891
+    ],
+    "observed": 6.252711791992187,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 11.420950000000008,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 22,
+    "low": [
+      4.73924,
+      4.739368
+    ],
+    "high": [
+      10.092074,
+      10.092079
+    ],
+    "observed": 5.9406890869140625,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 8.324950000000005,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.2,
+    "domain": "all",
+    "j": 38,
+    "low": [
+      4.738689,
+      4.739368
+    ],
+    "high": [
+      14.620873,
+      14.620882
+    ],
+    "observed": 6.252711791992187,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 11.420950000000008,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 22,
+    "low": [
+      4.871558,
+      4.871665
+    ],
+    "high": [
+      8.760005,
+      8.760011
+    ],
+    "observed": 5.9406890869140625,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 8.324950000000005,
+      "exponential": null
+    },
+    "classification": "inside"
+  },
+  {
+    "model": "MPIESM12",
+    "epsilon": 0.1,
+    "domain": "finite",
+    "j": 38,
+    "low": [
+      4.871096,
+      4.871665
+    ],
+    "high": [
+      11.888955,
+      11.888965
+    ],
+    "observed": 6.252711791992187,
+    "point_predictions": {
+      "persistence": 4.9387,
+      "linear": 11.420950000000008,
+      "exponential": null
+    },
+    "classification": "inside"
+  }
+]
