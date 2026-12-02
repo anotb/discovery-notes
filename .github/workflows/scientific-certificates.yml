@@ -43,6 +43,7 @@ jobs:
           python independent/verify.py yukawa
           python independent/verify.py riesz
           python finite_branch.py
+          python switching/ratio.py
       - name: Reconstruct the spin Hamiltonian and verify both positivity certificates
         working-directory: pyrochlore
         run: |

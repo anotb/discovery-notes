@@ -74,4 +74,6 @@ The finite-amplitude check uses the stored decimal coordinates as a seed. After 
 
 An independent implementation used explicit dual-polyhedron coordinates, a different local chart and interpolation of directional energies. It verifies the fourth-order restoring energy and the threefold preference for both interactions. [Independent proof and replay](independent/)
 
+A continuous path can switch the shell’s handedness without straightening it completely. Near onset the least barrier is 34.06% of the well depth for screened Coulomb repulsion and 31.83% for power-law repulsion. [Switching path and barrier proof](switching/)
+
 Rahil Banthia
