@@ -1,8 +1,14 @@
-# Open problems in computational science
+# Open problems in mathematics and computational science
 
-I use research agents and GPUs to work on open problems in quantum computing, physics, scheduling and engineering.
+I use research agents and GPUs to work on open problems in mathematics, SAT solving, quantum computing, physics, scheduling and engineering.
 
 ## Some of the experiments
+
+- **How long a run of integers can one remainder per prime cover?** In Erdős #687, each prime up to *x* covers one chosen remainder. We improved the upper bound on the longest covered interval, replacing a log-log saving with a fixed power of log. The argument builds on OpenAI and H. J. van Veen and also improves the bound for Jacobsthal’s function. Both results have complete Lean 4 proofs; the full #687 problem remains open. [Bounds and proofs](mathematics-and-sat/erdos-687.md)
+
+- **Can symmetry lead to a 47-product algorithm for 4×4 matrices?** DeepMind’s AlphaEvolve multiplies 4×4 complex matrices in 48 products. We proved that algorithms with the standard four-dimensional A₅ symmetry need at least 48, closing this family in the search for 47. The computer-assisted proof combines exact algebra with Lean-checked components. Whether 47 products suffice without that symmetry remains open. [The symmetry obstruction](mathematics-and-sat/a5-matrix-multiplication.md)
+
+- **Can a SAT solver recover the conflicts hidden in a timetable?** If five exams all clash and only four slots are available, no timetable exists. Our `color-clique` solver finds that kind of conflict after it has been translated into Boolean clauses, then writes a checkable proof. On the 2026 SAT Competition’s 25 graph-coloring inputs, it proved **24 impossible**, versus **12** for the Main winner on the same machine. Each solver had six seconds per problem; proofs were checked afterward. [Solver and comparison](mathematics-and-sat/sat-solving.md)
 
 - **Did Spacewatch see asteroid 2008 UB7 six days earlier?** We found a moving dot in three Kitt Peak exposures taken by R. S. McMillan and Spacewatch in 2008. One agent followed the asteroid’s predicted track while another tested nearly 15,000 wrong tracks on the same images. The first and last positions predicted the middle one to within 0.37 arcseconds. If confirmed, the images would extend the asteroid’s observed arc from 4.87 to 10.98 days. I sent the measurements to the Minor Planet Center for review. [Images and astrometry](asteroid-2008-ub7/)
 
@@ -23,6 +29,21 @@ I use research agents and GPUs to work on open problems in quantum computing, ph
 - **Can a different current pulse keep a device cooler?** Suppose the charge and the time available are fixed. We proved that even a pulse tailored to the device can lower its peak temperature rise by at most 19.62% compared with steady current, in a linear model of resistive heating with any positive mix of cooling times. A device with one very fast cooling mode and one very slow one approaches that limit. [The sharp bound](thermal-scheduling/constant-current/)
 
 ## Results by field
+
+### Mathematics and SAT solving
+
+[Explore the mathematics and SAT notes](mathematics-and-sat/) for the questions, arguments and links to the full papers, formal proofs and code.
+
+| Problem | Result |
+| --- | --- |
+| Prime coverings (Erdős #687 and Jacobsthal) | Proved *h*(*k*) ≪ *k*²/(log *k*)<sup>1/8</sup> and *Y*(*x*) ≪ *x*²/(log *x*)<sup>2+1/8</sup>, improving the log-log saving in OpenAI’s Jacobsthal bound and H. J. van Veen’s covering transfer. Both bounds are verified in Lean 4; the full #687 problem remains open. [Argument and sources](mathematics-and-sat/erdos-687.md) |
+| 4×4 complex matrix multiplication | Every exact invariant decomposition under simultaneous conjugation through the standard four-dimensional A₅ representation needs **at least 48 terms**, with arbitrary-rank matrix factors. The complete computer-assisted proof rules out every orbit configuration through length 47. [Paper and verification](mathematics-and-sat/a5-matrix-multiplication.md) |
+| Divisor chains (Erdős #696) | For almost all integers, allowing arbitrary divisors makes the longest chain asymptotically twice as long as allowing only primes: *h*(*n*) ~ ½ log\* *n*, *H*(*n*) ~ log\* *n*, and *H*(*n*)/*h*(*n*) → 2 in natural density. We completed David Turturean’s Lean proof by proving the three missing analytic estimates and matching the Formal Conjectures definitions. [The question and complete proof](mathematics-and-sat/erdos-696.md) |
+| Certified SAT solving | Across all 400 Main Track inputs, `color-clique` proved **43 impossible**. A separate SAT General R5 run found 38 solutions and proved 66 problems impossible: **104 checked answers**. Each run allowed six seconds per problem, with independent checking afterward. [Specialist and general-solver results](mathematics-and-sat/sat-solving.md) |
+
+[![Graph-coloring problems solved under the same six-second limit: color-clique 24/25 versus Satsuma-iter + Kissat 12/25.](mathematics-and-sat/sat-scorecard.png)](mathematics-and-sat/sat-solving.md)
+
+*All 25 graph-coloring inputs, paired on the same CPU with six seconds to read, solve and write a proof. Every counted proof passed independent checks afterward. [Chart source and licence](mathematics-and-sat/sat-solving.md#primary-sources).*
 
 ### Quantum computing
 
@@ -59,7 +80,7 @@ I use research agents and GPUs to work on open problems in quantum computing, ph
 
 | Problem | Result |
 | --- | --- |
-| Fast matrix multiplication | DeepMind multiplied 4×4 complex matrices in 48 products. Building on rational formulas from Dumas, Pernet and Sedoglavic, we changed which formula each recursive call uses. At 16×16, a mixed formula lowers the error-growth factor from 458.27 for repeated use of Chen’s formula to 434.89, with the same 2,304 products. [Exact construction and floating-point comparisons](matrix-multiplication/alphaevolve-stability/) |
+| Fast matrix multiplication | DeepMind multiplied 4×4 complex matrices in 48 products. Building on rational formulas from Dumas, Pernet and Sedoglavic, we changed which formula each recursive call uses. At 16×16, a mixed formula lowers the error-growth factor from 458.27 for repeated use of Chen’s formula to 434.89, with the same 2,304 products. [Exact construction and floating-point comparisons](matrix-multiplication/alphaevolve-stability/) · [Separate A₅ lower bound](mathematics-and-sat/a5-matrix-multiplication.md) |
 | Median filters | **Nine of our ten median circuits made Bert Dobbelaere’s catalogue.** For a 5×5 image window, we brought Alexander Lehmann’s 89 comparisons down to 88 at the same depth. Dobbelaere verified all ten. Samuel Shapley improved the 55-input case again. [Circuits](median-networks/) · [Catalogue decision](https://github.com/bertdobbelaere/SorterHunter/pull/19#issuecomment-7325040323) |
 | Finite elements | Six sample points exactly integrate the mass and stiffness of a five-node pyramid on an affine cell with constant material. We constructed the six-point rule and proved five cannot work. Keeping all the symmetries of the square base takes eight positive-weight points. In one distorted cell, four-point integration missed 26.48% of the energy in the most affected field. In a full pipe simulation the same rule changed conductance by just 0.081 parts per million. [Affine rule](pyramid-cubature/rational-element/) · [Related polynomial rules](pyramid-cubature/) · [Warped cells and heat flow](pyramid-cubature/warped-element/) |
 | Fast transforms | We built an eight-point Walsh–Hadamard transform with 21 adders in five layers. On the FPGA toolchain we tested, Alman and Rao’s published circuit used fewer cells and had a higher estimated clock speed. [Circuit and hardware comparison](walsh-hadamard/) |
