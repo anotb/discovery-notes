@@ -21,7 +21,7 @@ Turturean's underlying chain argument is preserved alongside the completed proof
 
 ## Verification
 
-The completed package is registered on Palomar as `PALOMAR-2026-12-05-000053` (version 1) and passed `lake comparator`, Lean, NanoDa and `con-ron` with no warnings.
+The completed package is registered on Palomar as `PALOMAR-2026-12-05-000053` (version 1) and passed `lake comparator`, Lean, NanoDa and `con-ron` with no warnings. Formal Conjectures links [`erdos_696`](https://github.com/google-deepmind/formal-conjectures/blob/685c22802e52ea374bf767145c102950cd629fd1/FormalConjectures/ErdosProblems/696.lean#L79-L81) to the Palomar proof and cites [the completed proof and report](https://github.com/google-deepmind/formal-conjectures/blob/685c22802e52ea374bf767145c102950cd629fd1/FormalConjectures/ErdosProblems/696.lean#L27-L28).
 
 ## Primary sources
 

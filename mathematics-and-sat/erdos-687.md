@@ -12,7 +12,7 @@ $$Y(x) \ll \frac{x^2}{(\log x)^{2 + 1/8}}, \qquad h(k) \ll \frac{k^2}{(\log k)^{
 
 In September 2026, [OpenAI](https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf) broke past the quadratic barrier on Jacobsthal's function with $h(k) \ll k^2 / (\log\log 3k)^2$. [H. J. van Veen](https://github.com/30k30/scholia/tree/b072c89c3edac06521868e32cc15b2bc91bd8533/erdos-687) then used the Chinese remainder theorem to deduce $Y(x) \ll x^2 / ((\log x)^2 (\log\log x)^2)$ and formalized $Y(x) = o(x^2)$ in Lean.
 
-Our transfer argument replaces the iterated-logarithm factor $(\log\log)^2$ with $(\log)^{1/8}$ in both bounds. Both theorems have complete Lean 4 proofs under the standard axioms (propositional extensionality, classical choice and quotient soundness), with no remaining analytic hypotheses.
+Our transfer argument replaces the iterated-logarithm factor $(\log\log)^2$ with $(\log)^{1/8}$ in both bounds. Both theorems have complete Lean 4 proofs under the standard axioms (propositional extensionality, classical choice and quotient soundness), with no remaining analytic hypotheses. Formal Conjectures records both bounds as [`erdos_687.variants.logarithmic_gain`](https://github.com/google-deepmind/formal-conjectures/blob/1395422585c3a28bde1474d7229bac59fa253b0c/FormalConjectures/ErdosProblems/687.lean#L204-L211) and [`erdos_970.variants.logarithmic_gain`](https://github.com/google-deepmind/formal-conjectures/blob/1395422585c3a28bde1474d7229bac59fa253b0c/FormalConjectures/ErdosProblems/970.lean#L77-L85), with the formal proof linked to the Palomar entry.
 
 ## How the proof works
 
