@@ -4,6 +4,10 @@ I use research agents and GPUs to work on open problems in mathematics, SAT solv
 
 ## Some of the experiments
 
+- **What fraction of integers can we prove reach 1 under Collatz?** Kenny Lau proved, and Axiom Math formalized, that at least 1 in every 2^2^2^163 odd integers reach 1 within 10.46 log n steps. We brought the top of that tower down to 72. A multi-step backward seed, a smaller conductor, an exact GPU computation and an explicit form of Vinogradov's method each shrink one level of the argument. The best bound with a complete Lean 4 proof is 1 in 2^2^2^87. [How the exponent comes down](mathematics-and-sat/collatz-density.md) · [Paper and proofs](https://github.com/anotb/collatz-density)
+
+  [![The exponent comes down in steps: 163 (Lau), 156, 116 and 87 in Lean 4, then 72 from a paper proof and a GPU certificate.](mathematics-and-sat/collatz-bounds.png)](mathematics-and-sat/collatz-density.md)
+
 - **How long a run of integers can one remainder per prime cover?** In Erdős #687, each prime up to *x* covers one chosen remainder. We improved the upper bound on the longest covered interval, replacing a log-log saving with a fixed power of log. The argument builds on OpenAI and H. J. van Veen and also improves the bound for Jacobsthal’s function. Both results have complete Lean 4 proofs; the full #687 problem remains open. [Bounds and proofs](mathematics-and-sat/erdos-687.md)
 
 - **Can symmetry lead to a 47-product algorithm for 4×4 matrices?** DeepMind’s AlphaEvolve multiplies 4×4 complex matrices in 48 products. We proved that algorithms with the standard four-dimensional A₅ symmetry need at least 48, closing this family in the search for 47. The computer-assisted proof combines exact algebra with Lean-checked components. Whether 47 products suffice without that symmetry remains open. [The symmetry obstruction](mathematics-and-sat/a5-matrix-multiplication.md)
