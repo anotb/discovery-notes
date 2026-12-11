@@ -6,8 +6,6 @@ I use research agents and GPUs to work on open problems in mathematics, SAT solv
 
 - **What fraction of integers can we prove reach 1 under Collatz?** Kenny Lau proved, and Axiom Math formalized, that at least 1 in every 2^2^2^163 odd integers reach 1 within 10.46 log n steps. We brought the top of that tower down to 72. A multi-step backward seed, a smaller conductor, an exact GPU computation and an explicit form of Vinogradov's method each shrink one level of the argument. The best bound with a complete Lean 4 proof is 1 in 2^2^2^87. [How the exponent comes down](mathematics-and-sat/collatz-density.md) · [Paper and proofs](https://github.com/anotb/collatz-density)
 
-  [![The exponent comes down in steps: 163 (Lau), 156, 116 and 87 in Lean 4, then 72 from a paper proof and a GPU certificate.](mathematics-and-sat/collatz-bounds.png)](mathematics-and-sat/collatz-density.md)
-
 - **How long a run of integers can one remainder per prime cover?** In Erdős #687, each prime up to *x* covers one chosen remainder. We improved the upper bound on the longest covered interval, replacing a log-log saving with a fixed power of log. The argument builds on OpenAI and H. J. van Veen and also improves the bound for Jacobsthal’s function. Both results have complete Lean 4 proofs; the full #687 problem remains open. [Bounds and proofs](mathematics-and-sat/erdos-687.md)
 
 - **Can symmetry lead to a 47-product algorithm for 4×4 matrices?** DeepMind’s AlphaEvolve multiplies 4×4 complex matrices in 48 products. We proved that algorithms with the standard four-dimensional A₅ symmetry need at least 48, closing this family in the search for 47. The computer-assisted proof combines exact algebra with Lean-checked components. Whether 47 products suffice without that symmetry remains open. [The symmetry obstruction](mathematics-and-sat/a5-matrix-multiplication.md)
@@ -40,6 +38,7 @@ I use research agents and GPUs to work on open problems in mathematics, SAT solv
 
 | Problem | Result |
 | --- | --- |
+| Explicit Collatz density | At least 1 in 2^2^2^72 odd integers reach 1 within 10.46 log n steps, improving Kenny Lau's 1 in 2^2^2^163 (formalized in Lean by Axiom Math). The best bound with a complete Lean 4 proof is 1 in 2^2^2^87, and Lean proofs also cover 116 and 156. All are unconditional. [How the exponent comes down](mathematics-and-sat/collatz-density.md) · [Paper, scripts and Lean packages](https://github.com/anotb/collatz-density) |
 | Prime coverings (Erdős #687 and Jacobsthal) | Proved *h*(*k*) ≪ *k*²/(log *k*)<sup>1/8</sup> and *Y*(*x*) ≪ *x*²/(log *x*)<sup>2+1/8</sup>, improving the log-log saving in OpenAI’s Jacobsthal bound and H. J. van Veen’s covering transfer. Both bounds are verified in Lean 4; the full #687 problem remains open. [Argument and sources](mathematics-and-sat/erdos-687.md) · [Formal Conjectures #687](https://github.com/google-deepmind/formal-conjectures/blob/1395422585c3a28bde1474d7229bac59fa253b0c/FormalConjectures/ErdosProblems/687.lean#L204-L211) · [Formal Conjectures #970](https://github.com/google-deepmind/formal-conjectures/blob/1395422585c3a28bde1474d7229bac59fa253b0c/FormalConjectures/ErdosProblems/970.lean#L77-L85) |
 | 4×4 complex matrix multiplication | Every exact invariant decomposition under simultaneous conjugation through the standard four-dimensional A₅ representation needs **at least 48 terms**, with arbitrary-rank matrix factors. The complete computer-assisted proof rules out every orbit configuration through length 47. [Paper and verification](mathematics-and-sat/a5-matrix-multiplication.md) |
 | Divisor chains (Erdős #696) | For almost all integers, allowing arbitrary divisors makes the longest chain asymptotically twice as long as allowing only primes: *h*(*n*) ~ ½ log\* *n*, *H*(*n*) ~ log\* *n*, and *H*(*n*)/*h*(*n*) → 2 in natural density. We completed David Turturean’s Lean proof by proving the three missing analytic estimates and matching the Formal Conjectures definitions. [The question and complete proof](mathematics-and-sat/erdos-696.md) · [Formal Conjectures #696](https://github.com/google-deepmind/formal-conjectures/blob/685c22802e52ea374bf767145c102950cd629fd1/FormalConjectures/ErdosProblems/696.lean#L79-L81) |
@@ -48,6 +47,10 @@ I use research agents and GPUs to work on open problems in mathematics, SAT solv
 [![Graph-coloring problems solved under the same six-second limit: color-clique 24/25 versus Satsuma-iter + Kissat 12/25.](mathematics-and-sat/sat-scorecard.png)](mathematics-and-sat/sat-solving.md)
 
 *All 25 graph-coloring inputs, paired on the same CPU with six seconds to read, solve and write a proof. Every counted proof passed independent checks afterward. [Chart source and licence](mathematics-and-sat/sat-solving.md#primary-sources).*
+
+[![The Collatz exponent comes down in steps: 163 (Lau), 156, 116 and 87 in Lean 4, then 72 from a paper proof and a GPU certificate.](mathematics-and-sat/collatz-bounds.png)](mathematics-and-sat/collatz-density.md)
+
+*Each step shrinks one level of the tower: the seed height (156), the conductor (116), and the length of the exponential sums the seed needs (87 in Lean, 72 on the hybrid profile with the level-26 GPU tables).*
 
 ### Quantum computing
 
