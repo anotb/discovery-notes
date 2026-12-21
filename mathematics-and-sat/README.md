@@ -1,20 +1,24 @@
 # Mathematics and SAT solving
 
-What fraction of integers can we prove reach 1 under the Collatz map? How long can prime residue classes cover consecutive integers? How many products does matrix multiplication need? When can a solver recognize that a timetable is impossible?
-
-These notes explain the recent results and the arguments behind them. Each links to the full paper, formal proof or solver repository.
+These notes explain the results and the arguments behind them. Each links to the full paper, formal proof or solver repository.
 
 ## Collatz: an explicit fraction that reaches 1 quickly
 
 Kenny Lau proved, and Axiom Math formalized in Lean, that at least 1 in every 2^2^2^163 odd integers reach 1 within 10.46 log n Collatz steps. We bring the top of that tower down to 72, using a multi-step backward seed, a smaller conductor, an exact level-26 GPU computation and an explicit form of the classical Vinogradov mean-value method. The best bound with a complete Lean 4 proof is 1 in 2^2^2^87, and Lean proofs also cover 116 and 156. All of them are unconditional. [Read how the exponent comes down](collatz-density.md) · [Paper, scripts and Lean packages](https://github.com/anotb/collatz-density)
 
-## Prime coverings: Erdős #687 and Jacobsthal
+## Erdős #730 (1975) · Prime divisors in Pascal’s triangle
 
-Choosing one remainder for each prime covers some integers and leaves others untouched. We improved the upper bound on how long a covered interval can be, building on OpenAI's survivor theorem and H. J. van Veen's transfer. The new bounds are
+Starting at row 2, the central binomial coefficients are 2, 6, 20, 70, 252, and so on. Their prime divisors change at every one of those steps. Further down the list, the same set can persist for as many steps as you like.
 
-$$Y(x)\ll \frac{x^2}{(\log x)^{2+1/8}},\qquad h(k)\ll \frac{k^2}{(\log k)^{1/8}}.$$
+We proved that for any fixed length, a positive fraction of starting indices give a run of that length, even if you restrict the index to numbers ending in 7. We can also prescribe which steps gain primes, lose them, do both or keep the set unchanged. [From pairs to runs](central-binomial-runs.md) · [Paper and proof](https://github.com/anotb/central-binomial-runs/releases/tag/v1.0.0)
 
-Both have complete Lean 4 proofs. The sharp growth rate in Erdős #687 remains open. [Read the argument](erdos-687.md) · [Paper and proofs](https://github.com/anotb/erdos-687-log-gain)
+## Hickerson’s conjecture (Erdős #373) · Equal products of factorials
+
+Across all $n$, there are just four ways to write $n!$ as a nonempty product of factorials with arguments from 2 to $n-2$, ignoring order. What if both sides can have as many factors as we like? We proved that one absolute bound still limits every argument, provided every argument on the left is at least two larger than every argument on the right. Through 128, exactly five primitive identities generate every solution. [The five identities](erdos-373.md) · [Papers and proofs](https://github.com/anotb/power-factorials/releases/tag/v1.2.0)
+
+## Erdős #687 and Jacobsthal’s function (#970)
+
+For each prime, choose one remainder and cross out the numbers with that remainder. A bound on how long you can keep crossing out every number tells you where at least one must survive. We proved a uniform lower bound on **how many** survive, even when you can choose the primes as well as the remainders. The bound improves an estimate of Banks, Ford and Tao. The near-linear upper bound in Erdős #687 remains open. [What the sieve leaves behind](erdos-687.md) · [Paper and proofs](https://github.com/anotb/erdos-687-log-gain/releases/tag/v0.3.0)
 
 ## Matrix multiplication: an obstruction to 47 products
 
