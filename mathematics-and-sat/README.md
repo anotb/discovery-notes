@@ -6,6 +6,18 @@ These notes explain the results and the arguments behind them. Each links to the
 
 Kenny Lau proved, and Axiom Math formalized in Lean, that at least 1 in every 2^2^2^163 odd integers reach 1 within 10.46 log n Collatz steps. We bring the top of that tower down to 72, using a multi-step backward seed, a smaller conductor, an exact level-26 GPU computation and an explicit form of the classical Vinogradov mean-value method. The best bound with a complete Lean 4 proof is 1 in 2^2^2^87, and Lean proofs also cover 116 and 156. All of them are unconditional. [Read how the exponent comes down](collatz-density.md) · [Paper, scripts and Lean packages](https://github.com/anotb/collatz-density)
 
+## Erdős #388 (1976) · Equal products of consecutive integers
+
+Seven consecutive integers starting at 8 have the same product as four starting at 63. For seven against four, that’s the only match with no overlap. What if we let both lengths vary?
+
+We proved that only finitely many pairs of disjoint runs of at least four consecutive positive integers have equal products. The same holds for any fixed positive rational ratio between the products, even for runs as short as three. [How the factors pair up](erdos-388.md) · [Paper and Lean proofs](https://github.com/anotb/equal-products/releases/tag/v1.0.0)
+
+## Singmaster’s conjecture and Erdős #849 · Repeated entries in Pascal’s triangle
+
+The number 3003 appears in four rows of Pascal’s triangle, twice in each. David Singmaster asked whether one bound limits the number of appearances of every integer greater than one. The [Singmaster Lean project](https://github.com/famininoo/singmaster-lean/releases/tag/v1.0.0) proved that it does.
+
+We found a different proof using two estimates from [Erdős #388](erdos-388.md). We also looked for another eight. From 2 through $10^{120}$, **3003 is the only number that appears more than six times**. [Four rows, eight copies](erdos-849.md) · [Paper, Lean proofs and search](https://github.com/anotb/pascal-multiplicity/releases/tag/v1.0.0)
+
 ## Erdős #730 (1975) · Prime divisors in Pascal’s triangle
 
 Starting at row 2, the central binomial coefficients are 2, 6, 20, 70, 252, and so on. Their prime divisors change at every one of those steps. Further down the list, the same set can persist for as many steps as you like.
